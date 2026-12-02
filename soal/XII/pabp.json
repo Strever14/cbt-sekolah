@@ -1,18 +1,18 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Perhatikan Q.S. al-Isra/17: 32berikut!<br><br><img src='soal/img/XII/PABP/Picture1.png'><br><br>Lafaz yang benar untuk melengkapi ayat tersebut adalah… .",
+      "pertanyaan": "Perhatikan Q.S. al-Isra/17: 32berikut!<br><br><img src='soal/img/XII/pabp/Picture1.png'><br><br>Lafaz yang benar untuk melengkapi ayat tersebut adalah… .",
       "opsi": [
-        "<img src='soal/img/XII/PABP/Picture2.png'>",
-        "<img src='soal/img/XII/PABP/Picture3.png'>",
-        "<img src='soal/img/XII/PABP/Picture4.png'>",
-        "<img src='soal/img/XII/PABP/Picture5.png'>",
-        "<img src='soal/img/XII/PABP/Picture6.png'>"
+        "<img src='soal/img/XII/pabp/Picture2.png'>",
+        "<img src='soal/img/XII/pabp/Picture3.png'>",
+        "<img src='soal/img/XII/pabp/Picture4.png'>",
+        "<img src='soal/img/XII/pabp/Picture5.png'>",
+        "<img src='soal/img/XII/pabp/Picture6.png'>"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Perhatikan bacaan Q.S. al-Hujurāt/49: 10 berikut ini!<br><br><img src='soal/img/XII/PABP/Picture7.png'><br><br>Pernyataan berikut merupakan contoh perilaku yang mencerminkan ayat tersebut yaitu ......",
+      "pertanyaan": "Perhatikan bacaan Q.S. al-Hujurāt/49: 10 berikut ini!<br><br><img src='soal/img/XII/pabp/Picture7.png'><br><br>Pernyataan berikut merupakan contoh perilaku yang mencerminkan ayat tersebut yaitu ......",
       "opsi": [
         "Memiliki sikap empati terhadap permasalahan yang dihadapi",
         "Menolong orang yang membutuhkan pertolongan",
@@ -23,7 +23,7 @@
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Perhatikan tabel Q.S. Al-Hujurat /49: 10 berikut dengan cermat!<br><br><table border='1'><tr><th>No</th><th>Potongan Ayat</th><th>Huruf</th><th>Arti ayat</th></tr><tr><td>1</td><td><img src='soal/img/XII/PABP/Picture8.png'></td><td>a</td><td>karena itu damaikanlah antara kedua saudaramu (yang berselisih)</td></tr><tr><td>2</td><td><img src='soal/img/XII/PABP/Picture9.png'></td><td>b</td><td>agar kamu mendapat rahmat</td></tr><tr><td>3</td><td><img src='soal/img/XII/PABP/Picture10.png'></td><td>c</td><td>sesungguhnya orang-orang mukmin itu bersaudara</td></tr><tr><td>4</td><td><img src='soal/img/XII/PABP/Picture11.png'></td><td>d</td><td>dan bertakwalah kepada Allah</td></tr></table><br>Pasangan potongan ayat dan arti ayat yang benar sebagaimana tertera dalam tabel di atas terdapat pada nomor … .",
+      "pertanyaan": "Perhatikan tabel Q.S. Al-Hujurat /49: 10 berikut dengan cermat!<br><br><table border='1'><tr><th>No</th><th>Potongan Ayat</th><th>Huruf</th><th>Arti ayat</th></tr><tr><td>1</td><td><img src='soal/img/XII/pabp/Picture8.png'></td><td>a</td><td>karena itu damaikanlah antara kedua saudaramu (yang berselisih)</td></tr><tr><td>2</td><td><img src='soal/img/XII/pabp/Picture9.png'></td><td>b</td><td>agar kamu mendapat rahmat</td></tr><tr><td>3</td><td><img src='soal/img/XII/pabp/Picture10.png'></td><td>c</td><td>sesungguhnya orang-orang mukmin itu bersaudara</td></tr><tr><td>4</td><td><img src='soal/img/XII/pabp/Picture11.png'></td><td>d</td><td>dan bertakwalah kepada Allah</td></tr></table><br>Pasangan potongan ayat dan arti ayat yang benar sebagaimana tertera dalam tabel di atas terdapat pada nomor … .",
       "opsi": [
         "1=a, 2=b, 3=c, dan 4=d",
         "1=b, 2=c, 3=d, dan 4=a",
@@ -133,7 +133,7 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Perhatikanlah kutipan Q.S. an-Nisa/4: 59 di bawah ini!<br><br><img src='soal/img/XII/PABP/Picture12.png'><br><br>Pernyataan berikut yang merupakan isi kandungan ayat tersebut adalah ... .",
+      "pertanyaan": "Perhatikanlah kutipan Q.S. an-Nisa/4: 59 di bawah ini!<br><br><img src='soal/img/XII/pabp/Picture12.png'><br><br>Pernyataan berikut yang merupakan isi kandungan ayat tersebut adalah ... .",
       "opsi": [
         "menjaga tali silaturahmi dengan kedua orang tua",
         "bermusyawarah dalam menyelesaikan masalah",
@@ -144,7 +144,7 @@
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Perhatikan tabel penggalan Q.S. Yūnus/10: 40-41 dan artinya berikut ini!<br><br><table border='1'><tr><th>No</th><th>Lafal/Kalimat</th><th>No</th><th>Arti</th></tr><tr><td>1</td><td><img src='soal/img/XII/PABP/Picture13.png'></td><td>a</td><td>dan jika mereka (tetap) mendustakanmu (Muhammad), maka katakanlah, “Bagiku pekerjaanku dan bagimu pekerjaanmu</td></tr><tr><td>2</td><td><img src='soal/img/XII/PABP/Picture14.png'></td><td>b</td><td>dan aku pun tidak bertanggung jawab terhadap apa yang kamu kerjakan</td></tr><tr><td>3</td><td><img src='soal/img/XII/PABP/Picture15.png'></td><td>c</td><td>dan di antara mereka ada orang-orang yang beriman kepadanya (Al-Qur'an), dan di antaranya ada (pula) orang-orang yang tidak beriman kepadanya</td></tr><tr><td>4</td><td><img src='soal/img/XII/PABP/Picture16.png'></td><td>d</td><td>sedangkan Tuhanmu lebih mengetahui tentang orang-orang yang berbuat kerusakan.</td></tr><tr><td>5</td><td><img src='soal/img/XII/PABP/Picture17.png'></td><td>e</td><td>Kamu tidak bertanggung jawab terhadap apa yang aku kerjakan</td></tr></table><br>Berdasarkan tabel tersebut, pasangan lafal/kalimat dan arti yang benar adalah … .",
+      "pertanyaan": "Perhatikan tabel penggalan Q.S. Yūnus/10: 40-41 dan artinya berikut ini!<br><br><table border='1'><tr><th>No</th><th>Lafal/Kalimat</th><th>No</th><th>Arti</th></tr><tr><td>1</td><td><img src='soal/img/XII/pabp/Picture13.png'></td><td>a</td><td>dan jika mereka (tetap) mendustakanmu (Muhammad), maka katakanlah, “Bagiku pekerjaanku dan bagimu pekerjaanmu</td></tr><tr><td>2</td><td><img src='soal/img/XII/pabp/Picture14.png'></td><td>b</td><td>dan aku pun tidak bertanggung jawab terhadap apa yang kamu kerjakan</td></tr><tr><td>3</td><td><img src='soal/img/XII/pabp/Picture15.png'></td><td>c</td><td>dan di antara mereka ada orang-orang yang beriman kepadanya (Al-Qur'an), dan di antaranya ada (pula) orang-orang yang tidak beriman kepadanya</td></tr><tr><td>4</td><td><img src='soal/img/XII/pabp/Picture16.png'></td><td>d</td><td>sedangkan Tuhanmu lebih mengetahui tentang orang-orang yang berbuat kerusakan.</td></tr><tr><td>5</td><td><img src='soal/img/XII/pabp/Picture17.png'></td><td>e</td><td>Kamu tidak bertanggung jawab terhadap apa yang aku kerjakan</td></tr></table><br>Berdasarkan tabel tersebut, pasangan lafal/kalimat dan arti yang benar adalah … .",
       "opsi": [
         "1 = a, 2=b, 3 = c, 4= d, 5 = e",
         "1 = b, 2 = c, 3 =d, 4 = e, 5 = a",
@@ -265,7 +265,7 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "PerhatikanQ.S. Ali Imran/3: 190 berikut !<br><br><img src='soal/img/XII/PABP/Picture18.png'><br><br>Perilaku yang mencerminkan sikap sesuai dengan kandungan ayat tersebut yaitu ... .",
+      "pertanyaan": "PerhatikanQ.S. Ali Imran/3: 190 berikut !<br><br><img src='soal/img/XII/pabp/Picture18.png'><br><br>Perilaku yang mencerminkan sikap sesuai dengan kandungan ayat tersebut yaitu ... .",
       "opsi": [
         "Bersikap obyektif dalam mengambil keputusan",
         "Berpikir kritis dalam memahami fenomena alam",
@@ -276,7 +276,7 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perhatikan Q.S. Luqman/31: 13 berikut !<br><br><img src='soal/img/XII/PABP/Picture19.png'><br><br>Pernyataan berikut merupakan perilaku yang sesuai dengan isi kandungan ayat tersebut yaitu ... .",
+      "pertanyaan": "Perhatikan Q.S. Luqman/31: 13 berikut !<br><br><img src='soal/img/XII/pabp/Picture19.png'><br><br>Pernyataan berikut merupakan perilaku yang sesuai dengan isi kandungan ayat tersebut yaitu ... .",
       "opsi": [
         "Saling menyayangi dan saling menghormati berlaku dalam segala urusan",
         "Mengajak manusia berbuat baik dengan lisan yang fasih sebagai sikap syukur",
@@ -287,7 +287,7 @@
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Amati penggalanQ.S. al-Baqarah/3: 83 di bawah ini!<br><br>1) <img src='soal/img/XII/PABP/Picture20.png'><br>2) <img src='soal/img/XII/PABP/Picture21.png'><br>3) <img src='soal/img/XII/PABP/Picture22.png'><br>4) <img src='soal/img/XII/PABP/Picture23.png'><br>5) <img src='soal/img/XII/PABP/Picture24.png'><br><br>Susunan yang benar ayat tersebut ditandai nomor ... .",
+      "pertanyaan": "Amati penggalanQ.S. al-Baqarah/3: 83 di bawah ini!<br><br>1) <img src='soal/img/XII/pabp/Picture20.png'><br>2) <img src='soal/img/XII/pabp/Picture21.png'><br>3) <img src='soal/img/XII/pabp/Picture22.png'><br>4) <img src='soal/img/XII/pabp/Picture23.png'><br>5) <img src='soal/img/XII/pabp/Picture24.png'><br><br>Susunan yang benar ayat tersebut ditandai nomor ... .",
       "opsi": [
         "1), 2), 3), 4), dan 5)",
         "1), 2), 4), 3), dan 5)",
