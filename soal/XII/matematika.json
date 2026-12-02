@@ -1,293 +1,348 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Sebuah toko kue selama 8 hari dapat membuat 240 kue. Banyak kue yang dapat dibuat oleh toko tersebut selama 12 hari adalah ...",
+      "pertanyaan": "Suatu pekerjaan dapat diselesaikan oleh 3 pekerja selama 15 hari. Tentukan banyak pekerjaan yang harus ditambahkan agar pekerjaan dapat diselesaikan dalam waktu 5 hari adalah ...",
       "opsi": [
-        "130 kue",
-        "160 kue",
-        "260 kue",
-        "360 kue",
-        "460 kue"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Nilai dari $\\left(16\\right)^{\\frac{2}{4}} + \\left(49\\right)^{\\frac{1}{2}} - \\left(216\\right)^{\\frac{2}{3}}$ adalah ...",
-      "opsi": [
-        "-29",
-        "-25",
-        "25",
-        "29",
-        "47"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Nilai dari $\\log 2 + \\log 200 - \\log 6 + \\log 5 - \\log 3 + \\log 18 - \\log 2$ adalah ...",
-      "opsi": [
-        "3",
-        "4",
-        "5",
-        "6",
-        "7"
+        "6 orang",
+        "7 orang",
+        "8 orang",
+        "9 orang",
+        "10 orang"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Diketahui: $\\log p = A$ dan $\\log q = B$ maka nilai $\\log p^3 q^2$ adalah ...",
+      "pertanyaan": "Suatu bengkel membeli 5 liter oli dengan harga Rp. 25.000,00 per liter. Bengkel tersebut juga membeli 3 unit filter oli dengan harga Rp. 15.500,00 per unit. Biaya yang harus dibayar bengkel tersebut adalah ...",
       "opsi": [
-        "3A + 2B",
-        "2A + 3B",
-        "A + 3B",
-        "2A + B",
-        "2A + 2B"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perhatikan matriks berikut!<br><br>$S = \\begin{bmatrix} 4 & -2 \\\\ -3 & 2 \\end{bmatrix}$<br><br>Invers dari matriks S adalah ...",
-      "opsi": [
-        "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 2 \\end{bmatrix}$",
-        "$\\begin{bmatrix} -1 & 0 \\\\ 0 & -2 \\end{bmatrix}$",
-        "$\\begin{bmatrix} 2 & \\frac{1}{2} \\\\ 1 & 1 \\end{bmatrix}$",
-        "$\\begin{bmatrix} -\\frac{1}{2} & \\frac{3}{2} \\\\ 1 & -2 \\end{bmatrix}$",
-        "$\\begin{bmatrix} 1 & 1 \\\\ \\frac{3}{2} & 2 \\end{bmatrix}$"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Nilai dari $\\lim_{x \\to 2} \\frac{x^2 + x - 6}{x^2 - 2x} = ...$",
-      "opsi": [
-        "0",
-        "$\\frac{1}{2}$",
-        "$\\frac{3}{2}$",
-        "$\\frac{5}{2}$",
-        "$\\frac{7}{2}$"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Empat suku pertama dari barisan bilangan dengan rumus umum $U_n = 2n^2 - n + 1$ adalah ...",
-      "opsi": [
-        "2, 4, 7, 16",
-        "2, 7, 16, 29",
-        "2, 7, 24, 32",
-        "4, 8, 24, 32",
-        "4, 8, 32, 64"
+        "Rp. 171.000,00",
+        "Rp. 171.500,00",
+        "Rp. 172.000,00",
+        "Rp. 172.500,00",
+        "Rp. 173.000,00"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Diketahui suatu barisan aritmetika dengan $U_5 = 17$ dan $U_9 = 32$. Maka suku ke-20 tersebut adalah ...",
+      "pertanyaan": "Diketahui $^3\\log 2 = P$ dan $^3\\log 5 = q$ maka $^3\\log 250$ adalah ...",
       "opsi": [
-        "61",
-        "62",
-        "63",
-        "64",
-        "65"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Suku ke-3 dan ke-6 dari barisan geometri berturut-turut adalah 32 dan 4, maka suku ke-8 dari barisan tersebut adalah ...",
-      "opsi": [
-        "2",
-        "1",
-        "$\\frac{1}{2}$",
-        "$\\frac{1}{4}$",
-        "$\\frac{1}{8}$"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Seorang pekerja bangunan membeli 2 kaleng cat dan 3 kuas seharga Rp 101.500,00. Esok harinya pekerja itu membeli 1 kaleng cat dan 2 kuas yang sama seharga Rp 53.500,00. Harga 1 kaleng cat dan 1 kuas adalah ...",
-      "opsi": [
-        "Rp 46.000,00",
-        "Rp 48.000,00",
-        "Rp 49.000,00",
-        "Rp 51.000,00",
-        "Rp 53.000,00"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Daerah yang diarsir pada gambar di samping ini merupakan himpunan penyelesaian dari sistem pertidaksamaan...<br><br><img src='soal/img/XII/matematika/Picture1.jpg' width='300'>",
-      "opsi": [
-        "$4x + 3y \\leq 12; x + y \\leq 6; x \\geq 0; y \\geq 0$",
-        "$3x + 4y \\leq 12; x + y \\leq 6; x \\geq 0; y \\geq 0$",
-        "$3x + 4y \\leq 12; x + y \\geq 6; x \\geq 0; y \\geq 0$",
-        "$3x + 4y \\geq 12; x + y \\leq 6; x \\geq 0; y \\geq 0$",
-        "$3x + 4y \\geq 12; x + y \\geq 6; x \\geq 0; y \\geq 0$"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Perhatikan diagram berikut!<br><br><img src='soal/img/XII/matematika/Picture2.jpg' width='300'><br><br>Diagram lingkaran tersebut menyajikan jenis ekstrakulikuler yang diikuti oleh 360 siswa. Banyak siswa yang mengikuti ekstrakulikuler olahraga adalah ...",
-      "opsi": [
-        "35 orang",
-        "126 orang",
-        "135 orang",
-        "150 orang",
-        "165 orang"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Hasil dari perkalian matriks ...",
-      "opsi": [
-        "$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 3 & 6 \\\\ 9 & 12 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & 8 \\\\ 12 & 16 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 5 & 10 \\\\ 15 & 20 \\end{pmatrix}$"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Jika $x_1$ dan $x_2$ akar-akar dari persamaan $x^2 + 4x + 3 = 0$, Tentukanlah $x_1 + x_2$ dan $x_1 \\cdot x_2$ adalah…",
-      "opsi": [
-        "-4 dan 3",
-        "4 dan -3",
-        "-4 dan -3",
-        "4 dan 3",
-        "-3 dan 4"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Diketahui persamaan kuadrat $x^2 - 2x + 5 = 0$ mempunyai akar-akar p dan q. Nilai $p^2q + pq^2$ adalah ...",
-      "opsi": [
-        "2",
-        "5",
-        "10",
-        "20",
-        "40"
+        "$3P + Q$",
+        "$3(P+Q)$",
+        "$P+3Q$",
+        "$P+Q$",
+        "$3PQ$"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Diketahui $f(x) = \\frac{2x-5}{3x-4}$ dan $f'(x)$ adalah turunan pertama dari $f(x)$. Nilai $f'(1)$ adalah ...",
+      "pertanyaan": "Tentukan pangkat dari $10^{6} \\times 100^{2} \\times 1000^{-4} \\times 3,33^{0}$",
       "opsi": [
-        "-22",
-        "-12",
-        "-2",
-        "7",
-        "22"
+        "$10^{-2}$",
+        "$10^{-3}$",
+        "$10^{-4}$",
+        "$10^{-5}$",
+        "$10^{-6}$"
       ],
-      "jawaban": "D"
+      "jawaban": "A"
     },
     {
-      "pertanyaan": "Tentukan nilai $\\lim_{x \\to 0} \\frac{\\sqrt{1+2x} - \\sqrt{1-2x}}{x} = ...$",
+      "pertanyaan": "Diketahui barisan aritmatika $1, 7, 13, 19, 25, ...$ Tentukan suku ke-100 dari barisan tersebut adalah ...",
       "opsi": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tentukan nilai $\\lim_{x \\to \\infty} \\frac{2x}{x-1} = ...$",
-      "opsi": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "6"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tentukan nilai $\\lim_{x \\to 5} (3x - 4) = \\ldots$",
-      "opsi": [
-        "3",
-        "4",
-        "5",
-        "10",
-        "11"
+        "565",
+        "570",
+        "580",
+        "590",
+        "595"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Tentukan turunan dari $f(x) = -10x^3$ adalah ...",
+      "pertanyaan": "Diketahui deret aritmatika dengan $U_{3} = 6$ dan $U_{8} = -4$, jumlah 12 suku pertamanya adalah ...",
       "opsi": [
-        "$30x^3$",
-        "$-30x^2$",
-        "$-30x^3$",
-        "$40x^3$",
-        "$30$"
+        "-24",
+        "-12",
+        "12",
+        "24",
+        "264"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Hasil dari $\\int (x-1)^2 dx$ adalah ...",
+      "pertanyaan": "Tentukan rasio dan suku pertama barisan geometri dari suku ke-4 = 81 dan suku ke-6 = 729 adalah ....",
       "opsi": [
-        "$\\frac{1}{2}x^3 + x^2 + x + C$",
-        "$\\frac{1}{2}x^3 - x^2 + x + C$",
-        "$\\frac{1}{3}x^3 + x^2 + x + C$",
-        "$\\frac{1}{3}x^3 - x^2 + x + C$",
-        "$\\frac{1}{3}x^3 - x^2 - x + C$"
+        "$a = 2$ dan $r = 1$",
+        "$a = 3$ dan $r = 2$",
+        "$a = 3$ dan $r = 3$",
+        "$a = 4$ dan $r = 3$",
+        "$a = 5$ dan $r = 3$"
       ],
-      "jawaban": "D"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "Hasil dari $\\int (8x^3 - x^2 + 4)dx$ adalah ...",
+      "pertanyaan": "Tentukan 2 suku pertama dari barisan aritmatika $5, -11, 17, -23, ...., ....$",
       "opsi": [
-        "$2x^4 - \\frac{1}{3}x^3 + 4x + C$",
-        "$2x^4 - \\frac{1}{2}x^3 + 4x + C$",
-        "$3x^4 - \\frac{1}{3}x^3 + 4x + C$",
-        "$2x^4 + \\frac{1}{3}x^3 + 4x + C$",
-        "$3x^4 + \\frac{1}{3}x^3 + 4x + C$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Hasil dari $\\int (x^2 + 4)dx$ adalah ...",
-      "opsi": [
-        "$\\frac{1}{3}x^3 + 4x + C$",
-        "$\\frac{1}{2}x^3 + 4x + C$",
-        "$\\frac{1}{3}x^3 + 4x$",
-        "$\\frac{1}{3}x^3 + 4 + C$",
-        "$\\frac{1}{3}x^3 + 4 - x - C$"
+        "29,-35",
+        "-35,40",
+        "-29,35",
+        "35,-40",
+        "29,35"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Hasil dari $\\int 4x(2x^2 - 4x + 2)dx = ...$",
+      "pertanyaan": "Diketahui $x = 2$, $y = \\frac{1}{3}$, dan $z = 3,5$. Nilai $\\frac{x+y}{z}.x$ adalah ...",
       "opsi": [
-        "$2x^4 + \\frac{16}{3}x^3 + 4x^2 + C$",
-        "$2x^4 - \\frac{16}{3}x^3 + 4x^2 + C$",
-        "$2x^4 + \\frac{16}{3}x^3 - 4x^2 + C$",
-        "$2x^4 + 16x^3 + 4x^2 + C$",
-        "$2x^4 - 16x^3 + 4x^2 + C$"
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$",
+        "$1$",
+        "$3$",
+        "$5$"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Diketahui $z = 16^{\\frac{1}{2}} . 5^{-1} . 4 . 64^{\\frac{5}{6}} . 27^{-\\frac{2}{3}}$. Nilai Z adalah ...",
+      "opsi": [
+        "$\\frac{16}{39}$",
+        "$\\frac{160}{9}$",
+        "$\\frac{150}{9}$",
+        "$\\frac{145}{9}$",
+        "$\\frac{140}{9}$"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Perhatikan matriks berikut !<br><br>$F = \\begin{pmatrix} 2 & 0 \\\\ 0 & \\frac{1}{2} \\end{pmatrix}$<br><br>Invers dari matriks F adalah ...",
+      "opsi": [
+        "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -1 & 0 \\\\ 0 & -2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -\\frac{1}{2} & 0 \\\\ 0 & -2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} \\frac{1}{2} & 0 \\\\ 0 & 2 \\end{pmatrix}$"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Perhatikan tabel berikut .<br><br><table border='1'><tr><th>Data</th><th>Frekuensi</th></tr><tr><td>40 - 44</td><td>14</td></tr><tr><td>45 – 49</td><td>16</td></tr><tr><td>50 - 54</td><td>25</td></tr><tr><td>55 - 59</td><td>12</td></tr><tr><td>60 - 64</td><td>10</td></tr><tr><td>65 - 69</td><td>7</td></tr><tr><td>Jumlah</td><td>84</td></tr></table><br>Besar kuartil atas ($Q_{3}$) data kelompok tersebut adalah ...",
+      "opsi": [
+        "56, 63",
+        "57, 23",
+        "57, 83",
+        "58, 92",
+        "59, 53"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Perhatikan tabel data hasil penjualan sekelompok petani kelapa sawit berikut.<br><br><table border='1'><tr><th>Hasil</th><th>Frekuensi</th></tr><tr><td>25-27</td><td>3</td></tr><tr><td>28-30</td><td>5</td></tr><tr><td>31-33</td><td>15</td></tr><tr><td>34-36</td><td>8</td></tr><tr><td>37-39</td><td>6</td></tr><tr><td>40-42</td><td>3</td></tr></table><br>Desil ke-7 dari data tersebut adalah ...",
+      "opsi": [
+        "34,784",
+        "35,372",
+        "35,375",
+        "35,427",
+        "36,023"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Hasil dari deret geometri $1 + 2 + 4 + 8 + ...$ (Sampai 10 suku) Adalah ...",
+      "opsi": [
+        "1.022",
+        "1.023",
+        "1.024",
+        "1.025",
+        "1.026"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Hasil dari $\\int (6x^2 - 2x^3 + 2x + 4)dx$ adalah ...",
+      "pertanyaan": "Hasil dari turunan $f(x) = 2x^{5} + 6x$ adalah ...",
       "opsi": [
-        "$2x^3 - \\frac{1}{3}x^4 + x^2 + 4x + C$",
-        "$2x^3 - \\frac{1}{3}x^4 + x^3 + 4x + C$",
-        "$4x^3 - \\frac{1}{3}x^4 + x^2 + 4x + C$",
-        "$2x^3 - \\frac{1}{3}x^4 + x^2 + 4x$",
-        "$2x^3 + \\frac{1}{3}x^4 + x^2 + 4x + C$"
+        "$10x^{4} + 6$",
+        "$10x^{4} - 6$",
+        "$10x^{5} - 6$",
+        "$10x^{5} + 6$",
+        "$10x^{6} + 6$"
       ],
       "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Hasil dari turunan $f(x) = -4x^{3}$ adalah",
+      "opsi": [
+        "$-6x$",
+        "$-6$",
+        "$-8x$",
+        "$-9x$",
+        "$-9$"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Hasil dari turunan $f(x) = 7x^{2} - 10x + 6$ adalah ...",
+      "opsi": [
+        "$14x - 10$",
+        "$15x - 10$",
+        "$15x + 10$",
+        "$14x + 10$",
+        "$16x - 10$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Hasil dari turunan $f(x) = \\frac{2x - 4}{x + 1}$ adalah ...",
+      "opsi": [
+        "$\\frac{6}{(x+1)^{2}}$",
+        "$\\frac{7}{(x+1)^{2}}$",
+        "$\\frac{6}{(x-1)^{2}}$",
+        "$\\frac{8}{(x+1)^{2}}$",
+        "$\\frac{-6}{(x+1)^{2}}$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Hasil dari $\\lim_{x \\rightarrow 2} (x^{2} - 3x + 1)$ adalah ...",
+      "opsi": [
+        "-1",
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Hasil dari $\\lim_{x \\rightarrow 0} \\frac{3x^{2} - 2x}{5x}$ adalah ...",
+      "opsi": [
+        "$-\\frac{2}{5}$",
+        "$-\\frac{3}{5}$",
+        "$-\\frac{6}{5}$",
+        "$-2$",
+        "$-5$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Nilai dari $\\lim_{x \\rightarrow 3} \\frac{x^{3} - 3x^{2} + 2x + 1}{5 + 3x - 9x^{2}}$ adalah ...",
+      "opsi": [
+        "$-\\frac{7}{67}$",
+        "$-\\frac{6}{67}$",
+        "$\\frac{6}{76}$",
+        "$\\frac{7}{67}$",
+        "$\\frac{7}{76}$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Hasil dari $\\int (2x^{3} - 6x^{2} + 8x + 2) \\, dx$ adalah ...",
+      "opsi": [
+        "$\\frac{1}{2}x^{4} - 2x^{3} + 4x^{2} + 2x + C$",
+        "$\\frac{1}{3}x^{4} - 2x^{3} - 4x^{2} + 2x + C$",
+        "$\\frac{1}{2}x^{4} - 2x^{3} - 4x^{2} + 2x + C$",
+        "$\\frac{1}{2}x^{4} - 2x^{3} + 4x^{2} - 2x + C$",
+        "$\\frac{1}{2}x^{4} + 2x^{3} + 4x^{2} + 2x + C$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Hasil dari $\\int_{-1}^{1} (2x^{2} + 5x - 3) \\, dx$ adalah ...",
+      "opsi": [
+        "$-\\frac{45}{3}$",
+        "$-\\frac{43}{2}$",
+        "$-\\frac{42}{3}$",
+        "$\\frac{42}{3}$",
+        "$\\frac{43}{2}$"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Diketahui sistem persamaan $2x - y = 4$, $2x + 3z = 14$, dan $2y - z + 8 = 0$. Berdasarkan sistem persamaan tersebut, persamaan berikut yang bernilai paling besar adalah ...",
+      "opsi": [
+        "$x + 2y$",
+        "$2y + z$",
+        "$2x - 3z$",
+        "$3y + z$",
+        "$3x - z$"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Nilai kebenaran dari pernyataan : $(\\sim p \\leftrightarrow q) \\lor (\\sim p \\land q)$ adalah ...",
+      "opsi": [
+        "BBSB",
+        "BSSB",
+        "BBBS",
+        "SSBB",
+        "SBBS"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Simpangan kuartil dari data. $3, 2, 8, 8, 7, 5, 4, 9, 8, 4, 6, 6, 5, 7, 7, 9, 3, 5, 9$ adalah ...",
+      "opsi": [
+        "1",
+        "1,5",
+        "2",
+        "3",
+        "3,5"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Tentukan nilai $x$ dari persamaan berikut $\\frac{5x+2}{2} - 2x = 13$ adalah ...",
+      "opsi": [
+        "0",
+        "1",
+        "3",
+        "4",
+        "5"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Persamaan garis yang melalui titik $A(-5, 2)$ dan $B(3, 1)$ adalah ...",
+      "opsi": [
+        "$3x - 8y + 1 = 0$",
+        "$3x + 8y - 1 = 0$",
+        "$3x + 8y + 1 = 0$",
+        "$8x + 3y + 1 = 0$",
+        "$10x + 3y + 8 = 0$"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dari seperangkat kartu bridge yang berjumlah 52 kartu diambil satu kartu secara acak . peluang terambil kartu jenis QUEEN adalah ...",
+      "opsi": [
+        "$\\frac{5}{52}$",
+        "$\\frac{1}{13}$",
+        "$\\frac{3}{52}$",
+        "$\\frac{1}{26}$",
+        "$\\frac{1}{52}$"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Persamaan kuadrat yang akar-akarnya 4 dan -6 adalah ...",
+      "opsi": [
+        "$x^{2} - 10x - 24 = 0$",
+        "$x^{2} + 10x - 24 = 0$",
+        "$x^{2} + 2x - 24 = 0$",
+        "$x^{2} - 2x - 24 = 0$",
+        "$x^{2} + 2x - 24 = 0$"
+      ],
+      "jawaban": "C"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Tentukan $\\lim_{x \\to 2} \\frac{x^2 + 5x + 6}{x^3 - x - 10} = ...$"
+      "pertanyaan": "Bentuk sederhana dari $\\left( \\frac{3x^{3}}{4yz^{3}} \\right)^{2} \\times \\dots$ adalah ..."
     },
     {
-      "pertanyaan": "Nilai x yang memenuhi persamaan eksponen berikut ini $2^x = 32$"
+      "pertanyaan": "Jika $f'(x)$ adalah turunan pertama dari $f(x) = x^{3} - 6x^{2} - 63x + 68$ maka $f'(-1) = ...$"
     },
     {
-      "pertanyaan": "Tentukan turunan pertama dari $f(x) = x^4 - 6x^2 + 35x + 40$, maka $f'(-1)$ adalah ..."
+      "pertanyaan": "Hasil dari $\\int_{1}^{4} (9x^{2} - 4x) \\, dx =$ adalah ..."
     },
     {
-      "pertanyaan": "Tentukan Integral dari<br><br>a. $\\int |x+1| |x-3| dx = ...$<br>b. $\\int \\frac{1}{x^3} dx = ...$"
+      "pertanyaan": "Tentukan<br>a. Nilai $\\lim_{x \\rightarrow 3} \\frac{x^{2} + 3x - 18}{x^{2} - 3x}$ adalah ...<br>b. Nilai $\\lim_{x \\rightarrow \\infty} \\frac{2x^{4} - 5x^{3} + 2x^{2} + 1}{4x^{4} - 2x - 5}$ adalah ..."
     }
   ]
 }
