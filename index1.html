@@ -216,6 +216,63 @@
     .timeout-modal .modal-icon {
       color: #ff9800;
     }
+
+    /* --- Perbaikan Tampilan Tabel & Gambar di Layar Smartphone --- */
+    .soal-text, .option-text {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    /* Membatasi ukuran gambar soal agar tidak melebihi layar HP */
+    .soal-text img, .option-text img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 10px 0;
+    }
+
+    /* Wadah scroll horizontal khusus untuk tabel */
+    .table-responsive-wrapper {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; /* Scroll halus di iOS/Safari */
+      margin: 12px 0;
+      border-radius: 6px;
+      border: 1px solid #e0e0e0;
+    }
+
+    .table-responsive-wrapper table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 450px; /* Mencegah kolom terlalu sempit/gepeng */
+      font-size: 14px;
+    }
+
+    .table-responsive-wrapper th,
+    .table-responsive-wrapper td {
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .table-responsive-wrapper th {
+      background-color: #f4f6f8;
+      font-weight: bold;
+    }
+
+    /* Penyesuaian ukuran font & padding di layar HP */
+    @media (max-width: 600px) {
+      .table-responsive-wrapper table {
+        font-size: 13px;
+      }
+      .table-responsive-wrapper th,
+      .table-responsive-wrapper td {
+        padding: 6px 8px;
+      }
+    }
   </style>
 
 </head>
@@ -372,10 +429,15 @@
       
         document.getElementById("content").innerHTML = html;
 
-        // Render ulang konten HTML untuk memastikan gambar dan MathJax terbaca
-        document.querySelectorAll('.soal-text').forEach(element => {
-          const htmlContent = element.innerHTML;
-          element.innerHTML = htmlContent;
+       // Bungkus semua tabel di dalam soal maupun opsi jawaban agar bisa di-scroll di HP
+        document.querySelectorAll('#content table').forEach(table => {
+          // Cegah pembungkusan ganda jika fungsi terpanggil ulang
+          if (!table.parentElement.classList.contains('table-responsive-wrapper')) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'table-responsive-wrapper';
+            table.parentNode.insertBefore(wrapper, table);
+            wrapper.appendChild(table);
+          }
         });
 
         // Tunggu MathJax siap lalu render formula matematika
