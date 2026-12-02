@@ -273,6 +273,153 @@
         padding: 6px 8px;
       }
     }
+
+    /* 1. Mencegah halaman bergeser ke samping (Horizontal Overflow) */
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f8f9fa;
+      color: #222;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 15px 15px 90px 15px; /* Padding bawah ekstra agar tidak tertutup timer melayang */
+      box-sizing: border-box;
+    }
+
+    /* 2. Membuat Timer Melayang (Sticky) di Atas Layar HP */
+    .timer {
+      position: fixed;
+      top: 10px;
+      right: 15px;
+      background: #1e293b;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      z-index: 900;
+      font-size: 15px;
+      font-weight: bold;
+    }
+    .timer h4 {
+      margin: 0;
+    }
+
+    /* 3. Biodata Peserta Lebih Rapi */
+    #bio {
+      background: #ffffff;
+      padding: 12px 15px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+    #bio p {
+      margin: 5px 0;
+    }
+
+    /* 4. Kartu Soal & Opsi Pilihan Ganda Ramah Jari (Touch-Friendly) */
+    #content ol {
+      padding-left: 18px;
+    }
+    #content ol > li {
+      background: #ffffff;
+      padding: 15px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      border: 1px solid #e2e8f0;
+    }
+
+    .soal-text {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    /* Mengubah setiap pilihan A, B, C, D, E menjadi kotak lebar yang mudah ditekan */
+    #content label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    #content label:active,
+    #content label:has(input:checked) {
+      background: #e0f2fe;
+      border-color: #0284c7;
+      font-weight: 500;
+    }
+
+    #content input[type="radio"] {
+      margin-top: 3px;
+      transform: scale(1.2); /* Memperbesar lingkaran radio button */
+      accent-color: #0284c7;
+      flex-shrink: 0;
+    }
+
+    /* 5. Rumus Matematika (MathJax) agar bisa di-scroll jika terlalu panjang */
+    mjx-container {
+      max-width: 100% !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      padding: 4px 0;
+    }
+
+    /* 6. Kotak Jawaban Essay Lebar Penuh */
+    #content textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1.5px solid #cbd5e1;
+      font-size: 15px;
+      font-family: inherit;
+      resize: vertical;
+      margin-top: 8px;
+    }
+    #content textarea:focus {
+      outline: none;
+      border-color: #0284c7;
+    }
+
+    /* 7. Penyesuaian Modal Konfirmasi di Layar Kecil */
+    @media (max-width: 480px) {
+      .modal-content {
+        padding: 20px 15px;
+        width: 92%;
+      }
+      .modal-title {
+        font-size: 20px;
+      }
+      .modal-message {
+        font-size: 14px;
+      }
+      .modal-buttons {
+        flex-direction: column-reverse; /* Tombol menumpuk vertikal agar mudah ditekan */
+        gap: 10px;
+      }
+      .modal-btn {
+        width: 100%;
+        padding: 12px;
+      }
+    }
+    
   </style>
 
 </head>
