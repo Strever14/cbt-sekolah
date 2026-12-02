@@ -243,7 +243,7 @@
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/KK AKL/Picture1.jpg' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela ….",
+      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/kk-akl/Picture1.png' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela ….",
       "opsi": [
         "Banking -> Spend Money",
         "Account -> Record Journal Entry",
@@ -265,7 +265,7 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/KK AKL/Picture2.jpg' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela ….",
+      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/kk-akl/Picture2.png' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela ….",
       "opsi": [
         "Banking -> Spend Money",
         "Purchases -> Pay Bills",
@@ -309,7 +309,7 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/KK AKL/Picture3.jpg' width='500'><br><br>Jika menggunakan MYOB, maka jurnal yang tepat untuk transaksi di atas adalah …..",
+      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/kk-akl/Picture3.png' width='500'><br><br>Jika menggunakan MYOB, maka jurnal yang tepat untuk transaksi di atas adalah …..",
       "opsi": [
         "Petty Cash (D)<br>Bank Mandiri Loan (K)<br>Interest Expense (K)",
         "Bank Mandiri Loan (D)<br>Interest Revenue (D)<br>Petty Cash (K)",
@@ -375,7 +375,7 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/KK AKL/Picture4.jpg' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela ….",
+      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/kk-akl/Picture4.png' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela ….",
       "opsi": [
         "Banking -> Spend Money",
         "Purchases -> Pay Bills",
@@ -397,7 +397,7 @@
       "pertanyaan": "Jelaskan perbedaan penghasilan bruto dan penghasilan neto!"
     },
     {
-      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/KK AKL/Picture5.jpg' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela …."
+      "pertanyaan": "Perhatikan gambar berikut ini !<br><br><img src='soal/img/XII/kk-akl/Picture5.png' width='500'><br><br>Jika menggunakan MYOB, maka langkah awal untuk mencatat transaksi tersebut yaitu melalui jendela …."
     },
     {
       "pertanyaan": "Pada saat membuat file perusahaan baru, seorang siswa memasukkan saldo awal akun Kas sebesar Rp15.000.000, Piutang Usaha Rp8.000.000, dan Utang Usaha Rp5.000.000. Setelah diperiksa, ternyata neraca saldo awal tidak seimbang. Menurut pendapatmu, apa kemungkinan penyebabnya dan bagaimana langkah penyelesaiannya di MYOB?"
