@@ -331,76 +331,77 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Peluang usaha adalah kesempatan yang dapat dimanfaatkan seseorang untuk...",
+      "pertanyaan": "Dalam HAKI, hak moral memiliki karakteristik yang berbeda dengan hak ekonomi. Pernyataan yang paling tepat mengenai hak moral adalah ....",
       "opsi": [
-        "Mendapatkan keuntungan melalui suatu usaha",
-        "Mengurangi jumlah konsumen",
-        "Menghindari risiko usaha",
-        "Menghindari persaingan",
-        "Menambah pengeluaran"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Salah satu sumber peluang usaha yang berasal dari lingkungan sekitar adalah...",
-      "opsi": [
-        "Larangan pemerintah",
-        "Persaingan yang ketat",
-        "Kenaikan biaya produksi",
-        "Penurunan daya beli",
-        "Kebutuhan masyarakat"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Salah satu komponen penting dalam perencanaan usaha adalah perencanaan pemasaran. Perencanaan tersebut berkaitan dengan...",
-      "opsi": [
-        "Cara memperkenalkan dan menjual produk kepada konsumen",
-        "Cara mengurangi kualitas produk",
-        "Cara menghindari konsumen",
-        "Cara menghentikan produksi",
-        "Cara menghabiskan bahan baku"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perencanaan keuangan dalam usaha diperlukan untuk...",
-      "opsi": [
-        "Mengatur pemasukan, pengeluaran, modal, dan keuntungan usaha",
-        "Menentukan jumlah pesaing",
-        "Mengurangi jumlah konsumen",
-        "Menghindari kegiatan pemasaran",
-        "Menghapus semua biaya produksi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Sebelum memproduksi suatu barang, seorang pengusaha perlu menentukan bahan baku, alat, tenaga kerja, dan jumlah produksi. Hal tersebut termasuk perencanaan...",
-      "opsi": [
-        "Pemasaran",
-        "Produksi",
-        "Promosi",
-        "Distribusi",
-        "Keuangan"
+        "Dapat diperjualbelikan secara bebas kepada siapa saja.",
+        "Melindungi hubungan pribadi pencipta dengan ciptaannya..",
+        "berlaku selama pencipta memperoleh keuntungan.",
+        "Dapat dialihkan sepenuhnya kepada perusahaan.",
+        "Hanya dimiliki oleh perusahaan besar."
       ],
       "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang penulis menerbitkan buku hasil karyanya sendiri. Kemudian, seseorang menggandakan dan menjual buku tersebut tanpa izin untuk memperoleh keuntungan. Pelanggaran tersebut termasuk ....",
+      "opsi": [
+        "Pelanggaran hak merek",
+        "Pelanggaran hak paten",
+        "Pelanggaran hak cipta",
+        "Pelanggaran desain industri",
+        "Pelanggaran rahasia dagang"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Salah satu alasan suatu penemuan tidak dapat memperoleh perlindungan paten adalah ....",
+      "opsi": [
+        "Penemuan memiliki unsur kebaruan.",
+        "Penemuan dapat diterapkan dalam industri.",
+        "Penemuan mengandung langkah inventif.",
+        "Penemuan tidak memenuhi persyaratan kebaruan.",
+        "Penemuan memberikan manfaat bagi masyarakat."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Sebuah produk kopi berasal dari daerah tertentu dan memiliki kualitas serta reputasi yang berkaitan dengan daerah asalnya. Jenis perlindungan HAKI yang paling tepat adalah ....",
+      "opsi": [
+        "Hak cipta",
+        "Hak paten",
+        "Rahasia dagang",
+        "Indikasi geografis",
+        "Desain industry"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Mengapa perlindungan HAKI dianggap penting dalam perkembangan ekonomi kreatif dan inovasi?",
+      "opsi": [
+        "Agar semua hasil karya dapat digunakan secara bebas tanpa izin.",
+        "Agar pencipta tidak perlu mengembangkan karya baru.",
+        "Agar hanya perusahaan besar yang memperoleh keuntungan.",
+        "Agar persaingan usaha dapat dihilangkan sepenuhnya.",
+        "Agar pencipta memperoleh perlindungan hukum dan penghargaan ekonomi atas hasil kreativitasnya."
+      ],
+      "jawaban": "E"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Kelompok siswa ingin membuat usaha makanan berupa keripik pisang dengan berbagai varian rasa. Lakukan analisis SWOT terhadap usaha tersebut dan jelaskan hasilnya!<br><br>- Strengths (Kekuatan):<br>- Weaknesses (Kelemahan):<br>- Opportunities (Peluang):<br>- Threats (Ancaman):"
+      "pertanyaan": "Anelka adalah alumnus SMK jurusan Akuntansi dan Atsuka alumnus SMK jurusan TJKT, mereka bersepakat membuka usaha industrI aneka souvenir dengan nama SAHABAT GEMBIRA, bagaimana bentuk promosi pemasaran terkait tindakan promosi produk untuk menarik konsumen minimal 3 tindakan …..?"
     },
     {
-      "pertanyaan": "Apa yang dimaksud dengan peluang usaha? Jelaskan dan berikan satu contohnya....?"
+      "pertanyaan": "Proposal merupakan dokumen berisi gambaran pengembangan suatu bisnis, apa fungsi dan mafaat proposl usaha…?"
     },
     {
-      "pertanyaan": "Sebutkan 4 hal yang perlu diperhatikan dalam membuat perencanaan usaha....?"
+      "pertanyaan": "jelaskan apa yang dimaksud dengan Hak Kekayaan Intelektual (HAKI) dan sebutkan 2 manfaatnya....?"
     },
     {
-      "pertanyaan": "Sebutkan unsur-unsur biaya produksi, menurut objek pengeluarannya...?"
+      "pertanyaan": "Sebutkan unsur-unsur biaya produksi, menurut objek pengeluarannya…?"
     },
     {
-      "pertanyaan": "Usaha service computer, memiliki data....<br><br><blockquote>- Harga service per unit Rp 150.000<br>- Biaya suku cadang Rp 60.000<br>- Biaya tenaga kerja langsung Rp 30.000<br>- Sewa tempat Rp 4.500.000<br>- Gaji staff tetap per bulan Rp 1.500.000</blockquote><br>Hitunglah:<br><br>a. Total biaya tetap<br>b. Biaya Variabel per unit<br>c. BEP unit & BEP rupiah"
+      "pertanyaan": "Sebuah usaha produksi Tas, memiliki data….<br><ul><li>Harga jual per tas Rp 150.000</li><li>Biaya bahan baku per tas Rp 60.000</li><li>Biaya tenaga kerja langsung per tas Rp 30.000</li><li>Sewa tempat Rp 4.500.000</li><li>Gaji staff tetap per bulan Rp 1.500.000</li></ul>Hitunglah :<br>a. Total biaya tetap<br>b. Biaya Variabel per unit<br>c. BEP unit & BEP rupiah"
     }
   ]
 }
+```[cite: 9]
