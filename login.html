@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Ujian CBT - Portal Utama</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 10% 20%, rgba(37, 117, 252, 0.15) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, rgba(106, 17, 203, 0.2) 0%, transparent 40%),
+                  linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311b92 100%);
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Ambient Lighting Background Effect */
+    .bg-glow {
+      position: absolute;
+      width: 350px;
+      height: 350px;
+      background: rgba(37, 117, 252, 0.25);
+      filter: blur(100px);
+      border-radius: 50%;
+      top: 10%;
+      left: 15%;
+      z-index: 0;
+    }
+
+    .bg-glow-2 {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(255, 153, 102, 0.2);
+      filter: blur(90px);
+      border-radius: 50%;
+      bottom: 10%;
+      right: 15%;
+      z-index: 0;
+    }
+
+    /* Top Susulan Toggle Header */
+    .susulan-toggle {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 8px 16px;
+      border-radius: 50px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      z-index: 10;
+      transition: all 0.3s ease;
+    }
+
+    .susulan-toggle:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .susulan-label {
+      font-size: 13px;
+      color: #e2e8f0;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 44px;
+      height: 24px;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(255, 255, 255, 0.2);
+      transition: .3s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 30px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #ffffff;
+      transition: .3s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    input:checked + .slider {
+      background: linear-gradient(135deg, #ff9966, #ff5e62);
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(20px);
+    }
+
+    /* Card Container */
+    .container {
+      position: relative;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 40px 32px;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      width: 100%;
+      max-width: 380px;
+      text-align: center;
+      z-index: 1;
+      animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo-wrapper {
+      margin-bottom: 16px;
+      display: inline-block;
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .logo-wrapper img {
+      display: block;
+      max-width: 90px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 24px;
+    }
+
+    .mode-indicator {
+      background: linear-gradient(135deg, rgba(255, 153, 102, 0.2), rgba(255, 94, 98, 0.2));
+      color: #ffb380;
+      padding: 10px 14px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      border: 1px solid rgba(255, 153, 102, 0.4);
+      display: none;
+      text-transform: uppercase;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+
+    /* Form Fields */
+    .input-group {
+      position: relative;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .input-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94a3b8;
+      pointer-events: none;
+      transition: color 0.3s;
+    }
+
+    input[type="email"],
+    input[type="password"],
+    input[type="text"] {
+      width: 100%;
+      padding: 14px 14px 14px 44px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(15, 23, 42, 0.6);
+      color: #ffffff;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      border-color: #38bdf8;
+      background: rgba(15, 23, 42, 0.8);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.15);
+    }
+
+    input:focus + .input-icon {
+      color: #38bdf8;
+    }
+
+    input::placeholder {
+      color: #64748b;
+    }
+
+    /* Password Toggle Icon */
+    .toggle-pwd {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #64748b;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+      width: auto;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .toggle-pwd:hover {
+      color: #cbd5e1;
+    }
+
+    /* Primary Button */
+    .btn-submit {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+      background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+    }
+
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    #error {
+      color: #f87171;
+      font-size: 13px;
+      margin-top: 14px;
+      font-weight: 500;
+      min-height: 18px;
+    }
+
+    /* Footer */
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      margin-top: 24px;
+      color: #94a3b8;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    /* Modal Styling */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      animation: fadeInModal 0.2s ease-out;
+    }
+
+    @keyframes fadeInModal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal-content {
+      background: #1e293b;
+      margin: 15vh auto;
+      padding: 30px 24px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 360px;
+      text-align: center;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes scaleUp {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal h3 {
+      font-size: 18px;
+      color: #ffffff;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .modal p {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 18px;
+    }
+
+    .modal-input {
+      padding-left: 16px !important;
+    }
+
+    .modal-buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .modal-buttons button {
+      flex: 1;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .modal-cancel {
+      background: rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+    }
+
+    .modal-cancel:hover {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+    }
+
+    .modal-confirm {
+      background: linear-gradient(135deg, #ff9966, #ff5e62);
+      color: white;
+    }
+
+    .modal-confirm:hover {
+      opacity: 0.9;
+    }
+
+    .modal-error {
+      color: #f87171;
+      font-size: 13px;
+      margin-top: 10px;
+      min-height: 18px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 480px) {
+      .susulan-toggle {
+        top: 16px;
+        right: 16px;
+        padding: 6px 12px;
+      }
+      .susulan-label {
+        font-size: 11px;
+      }
+      .container {
+        padding: 32px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Toggle Switch Mode Susulan -->
+  <div class="susulan-toggle">
+    <span class="susulan-label">Mode Susulan</span>
+    <label class="toggle-switch">
+      <input type="checkbox" id="susulanMode">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Modal Password Susulan -->
+  <div id="passwordModal" class="modal">
+    <div class="modal-content">
+      <h3>🔑 Akses Mode Susulan</h3>
+      <p>Masukkan password otorisasi untuk melanjutkan ke mode susulan:</p>
+      <div class="input-group">
+        <input type="password" id="susulanPassword" class="modal-input" placeholder="Password susulan" />
+      </div>
+      <div id="modalError" class="modal-error"></div>
+      <div class="modal-buttons">
+        <button id="cancelSusulan" class="modal-cancel">Batal</button>
+        <button id="confirmSusulan" class="modal-confirm">Konfirmasi</button>
+      </div>
+    </div>
+  </div>
+  
+  <div class="container">
+    <div class="logo-wrapper">
+      <img src="logo.png" alt="Logo CBT Sekolah" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3429/3429149.png'" />
+    </div>
+    <h2>Login Peserta</h2>
+    <p class="subtitle">Computer Based Test System</p>
+    
+    <!-- Indikator Mode Susulan -->
+    <div id="modeIndicator" class="mode-indicator">
+      ⚡ MODE SUSULAN AKTIF
+    </div>
+
+    <div class="input-group">
+      <svg class="input-icon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207" /></svg>
+      <input type="email" id="email" placeholder="Email (contoh: siswa@itikurih.id)" autocomplete="email" />
+    </div>
+
+    <div class="input-group">
+      <svg class="input-icon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+      <input type="password" id="password" placeholder="Password" />
+      <button type="button" class="toggle-pwd" id="togglePwdBtn" aria-label="Toggle Password Visibility">
+        <svg id="eyeIcon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+      </button>
+    </div>
+
+    <button id="loginBtn" class="btn-submit">
+      <span>Masuk Ujian</span>
+    </button>
+    <p id="error"></p>
+  </div>
+
+  <footer>
+    &copy; 2025 CBT Sekolah. Developed by <a href="#">@ilmann.art</a>
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-auth.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCzo1O4TnJuFm0xlK7flbnSUci547mTBlo",
+      authDomain: "cbt-sekolah-7795d.firebaseapp.com",
+      databaseURL: "https://cbt-sekolah-7795d-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "cbt-sekolah-7795d",
+      storageBucket: "cbt-sekolah-7795d.appspot.com",
+      messagingSenderId: "734436129747",
+      appId: "1:734436129747:web:fc87ab73b2578af5f78d26",
+      measurementId: "G-T6KXRTZSMR"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+
+    // DOM Elements
+    const loginBtn = document.getElementById("loginBtn");
+    const susulanMode = document.getElementById("susulanMode");
+    const modeIndicator = document.getElementById("modeIndicator");
+    const passwordModal = document.getElementById("passwordModal");
+    const susulanPassword = document.getElementById("susulanPassword");
+    const modalError = document.getElementById("modalError");
+    const cancelSusulan = document.getElementById("cancelSusulan");
+    const confirmSusulan = document.getElementById("confirmSusulan");
+    const passwordInput = document.getElementById("password");
+    const togglePwdBtn = document.getElementById("togglePwdBtn");
+
+    const SUSULAN_PASSWORD = "susulan2026";
+
+    // Toggle Password Visibility
+    togglePwdBtn.addEventListener("click", () => {
+      const type = passwordInput.getAttribute("type") === "password" ? "text" : "password";
+      passwordInput.setAttribute("type", type);
+    });
+
+    // Susulan Toggle Listener
+    susulanMode.addEventListener("change", function() {
+      if (this.checked) {
+        showPasswordModal();
+      } else {
+        disableSusulanMode();
+      }
+    });
+
+    function showPasswordModal() {
+      passwordModal.style.display = "block";
+      susulanPassword.value = "";
+      modalError.textContent = "";
+      susulanPassword.focus();
+    }
+
+    function hidePasswordModal() {
+      passwordModal.style.display = "none";
+    }
+
+    function enableSusulanMode() {
+      modeIndicator.style.display = "block";
+      loginBtn.innerHTML = "<span>Login Mode Susulan</span>";
+      loginBtn.style.background = "linear-gradient(135deg, #ff9966, #ff5e62)";
+      loginBtn.style.boxShadow = "0 4px 15px rgba(255, 94, 98, 0.4)";
+      hidePasswordModal();
+    }
+
+    function disableSusulanMode() {
+      susulanMode.checked = false;
+      modeIndicator.style.display = "none";
+      loginBtn.innerHTML = "<span>Masuk Ujian</span>";
+      loginBtn.style.background = "linear-gradient(135deg, #10b981 0%, #059669 100%)";
+      loginBtn.style.boxShadow = "0 4px 15px rgba(16, 185, 129, 0.3)";
+    }
+
+    confirmSusulan.addEventListener("click", function() {
+      const enteredPassword = susulanPassword.value.trim();
+      if (!enteredPassword) {
+        modalError.textContent = "Password harus diisi!";
+        return;
+      }
+      if (enteredPassword === SUSULAN_PASSWORD) {
+        enableSusulanMode();
+      } else {
+        modalError.textContent = "Password salah!";
+        susulanPassword.value = "";
+        susulanPassword.focus();
+      }
+    });
+
+    cancelSusulan.addEventListener("click", function() {
+      disableSusulanMode();
+      hidePasswordModal();
+    });
+
+    susulanPassword.addEventListener("keypress", function(e) {
+      if (e.key === "Enter") confirmSusulan.click();
+    });
+
+    window.addEventListener("click", function(e) {
+      if (e.target === passwordModal) {
+        disableSusulanMode();
+        hidePasswordModal();
+      }
+    });
+
+    // Login Handler
+    loginBtn.addEventListener("click", () => {
+      const email = document.getElementById("email").value.trim();
+      const password = passwordInput.value.trim();
+      const isSusulanMode = susulanMode.checked;
+      const errorEl = document.getElementById("error");
+
+      if (!email || !password) {
+        errorEl.innerText = "Email dan password harus diisi!";
+        return;
+      }
+
+      errorEl.innerText = "";
+      loginBtn.disabled = true;
+      loginBtn.style.opacity = "0.7";
+      loginBtn.innerHTML = "<span>Memverifikasi...</span>";
+
+      signInWithEmailAndPassword(auth, email, password)
+        .then((userCredential) => {
+          const user = userCredential.user;
+          localStorage.setItem("uid", user.uid);
+          localStorage.setItem("email", user.email);
+          localStorage.setItem("susulanMode", isSusulanMode);
+          
+          if (isSusulanMode) {
+            window.location.href = "pilih-mapel-susulan.html";
+          } else {
+            window.location.href = "pilih-mapel.html";
+          }
+        })
+        .catch((error) => {
+          loginBtn.disabled = false;
+          loginBtn.style.opacity = "1";
+          loginBtn.innerHTML = isSusulanMode ? "<span>Login Mode Susulan</span>" : "<span>Masuk Ujian</span>";
+          errorEl.innerText = "Login gagal: Email/password tidak valid.";
+          console.error(error.message);
+        });
+    });
+
+    passwordInput.addEventListener("keypress", function(e) {
+      if (e.key === "Enter") loginBtn.click();
+    });
+  </script>
+</body>
+</html>

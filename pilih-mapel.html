@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konfirmasi Token Ujian CBT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 10% 20%, rgba(37, 117, 252, 0.15) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, rgba(106, 17, 203, 0.2) 0%, transparent 40%),
+                  linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311b92 100%);
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 36px 28px;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      width: 100%;
+      max-width: 380px;
+      text-align: center;
+      animation: fadeIn 0.5s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .icon-header {
+      width: 60px;
+      height: 60px;
+      background: rgba(56, 189, 248, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px auto;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 20px;
+    }
+
+    /* Profile Badge Info */
+    .profile-card {
+      background: rgba(15, 23, 42, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .profile-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: #38bdf8;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .profile-detail {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 2px;
+    }
+
+    /* Input & Select */
+    .field-group {
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    select, input[type="text"] {
+      width: 100%;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(15, 23, 42, 0.7);
+      color: #ffffff;
+      font-size: 15px;
+      outline: none;
+      transition: all 0.3s ease;
+      appearance: none;
+    }
+
+    select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2394a3b8' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 40px;
+    }
+
+    input[type="text"] {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    input:focus, select:focus {
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.15);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+      background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+    }
+
+    #error {
+      color: #f87171;
+      font-size: 13px;
+      margin-top: 14px;
+      font-weight: 500;
+      min-height: 20px;
+    }
+
+    .status-loading {
+      font-size: 13px;
+      color: #94a3b8;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon-header">
+      <svg width="28" height="28" fill="none" stroke="#38bdf8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+    </div>
+    <h2>Mulai Ujian CBT</h2>
+
+    <!-- Ringkasan Profil Peserta -->
+    <div class="profile-card" id="profileCard">
+      <div class="profile-name" id="dispNama">Memuat data peserta...</div>
+      <div class="profile-detail" id="dispDetail">Harap tunggu sejenak</div>
+    </div>
+
+    <div class="field-group">
+      <label for="siteSelect">Mata Pelajaran Aktif</label>
+      <select id="siteSelect">
+        <option id="select1" value="1">Memuat Jadwal...</option>
+      </select>
+    </div>
+
+    <div class="field-group">
+      <label for="tokenInput">Token Ujian</label>
+      <input type="text" id="tokenInput" placeholder="ENTER TOKEN" maxlength="5" autocomplete="off" />
+    </div>
+
+    <button onclick="checkToken()">Mulai Kerjakan</button>
+    <p id="error"></p>
+  </div>
+
+  <script>
+    const namaEmail = localStorage.getItem("email");
+    const uid = localStorage.getItem("uid");
+
+    let mapel;
+    let tingkatan;
+    let jurusan;
+    let kelas;
+    let mapelKe;
+
+    let hari = new Date().getDay();
+    if (hari === 0) hari = 1;
+
+    async function loadMapelKe() {
+      try {
+        const API_KEY = "AIzaSyBhLPNX7e0sA8VIy_jlvBKzl1qHYURHDnY";
+        const SHEET_ID = "1LGn80ScYTUMXiTeH-Q-69Cd-RHZRJjf7q9c_GkV4tsk";
+        const RANGE = "statusUjian!A1:B2";
+        const url = `https://sheets.googleapis.com/v4/spreadsheets/${SHEET_ID}/values/${RANGE}?key=${API_KEY}`;
+
+        const response = await fetch(url);
+        const data = await response.json();
+
+        mapelKe = data.values[1][0];
+      } catch (err) {
+        console.error("Error:", err);
+      }
+    }
+    loadMapelKe();
+
+    async function loadBio() {
+      try {
+        const API_KEY = "AIzaSyBhLPNX7e0sA8VIy_jlvBKzl1qHYURHDnY";
+        const SHEET_ID = "1LGn80ScYTUMXiTeH-Q-69Cd-RHZRJjf7q9c_GkV4tsk";
+        const RANGE = "listsiswa!A1:H328";
+        const url = `https://sheets.googleapis.com/v4/spreadsheets/${SHEET_ID}/values/${RANGE}?key=${API_KEY}`;
+
+        const response = await fetch(url);
+        const data = await response.json();
+
+        for (let row = 0; row < data.values.length; row++) {
+          if (data.values[row][2] === namaEmail) {
+            const noPeserta = data.values[row][0] || "Kelas Tidak Diketahui";
+            const nama = data.values[row][1] || "Nama Tidak Diketahui";
+            tingkatan = data.values[row][3] || "Kelas Tidak Diketahui";
+            jurusan = data.values[row][4] || "Kelas Tidak Diketahui";
+            kelas = data.values[row][5] || "Kelas Tidak Diketahui";
+            const ruangan = data.values[row][6] || "Kelas Tidak Diketahui";
+
+            // Update Tampilan Profil
+            document.getElementById("dispNama").innerText = nama;
+            document.getElementById("dispDetail").innerText = `${kelas} • ${noPeserta}`;
+
+            loadMapel();
+
+            localStorage.setItem("noPeserta", noPeserta);
+            localStorage.setItem("nama", nama);
+            localStorage.setItem("tingkatan", tingkatan);
+            localStorage.setItem("jurusan", jurusan);
+            localStorage.setItem("kelas", kelas);
+            localStorage.setItem("ruangan", ruangan);
+            break;
+          }
+        }
+      } catch (err) {
+        console.error("Error:", err);
+        document.getElementById("dispNama").innerText = "Gagal memuat profil";
+      }
+    }
+    loadBio();
+
+    async function loadMapel() {
+      const API_KEY = "AIzaSyBhLPNX7e0sA8VIy_jlvBKzl1qHYURHDnY";
+      const SHEET_ID = "1LGn80ScYTUMXiTeH-Q-69Cd-RHZRJjf7q9c_GkV4tsk";
+      const RANGE = tingkatan+"!A1:D17";
+      const url = `https://sheets.googleapis.com/v4/spreadsheets/${SHEET_ID}/values/${RANGE}?key=${API_KEY}`;
+
+      fetch(url)
+        .then(response => response.json())
+        .then(data => {
+          if(jurusan === "TJKT"){
+            mapel = data.values[hari+1][mapelKe];
+          } else if (jurusan === "AKL"){
+            mapel = data.values[hari+10][mapelKe];
+          }
+
+          localStorage.setItem("mapel", mapel);
+          document.getElementById("select1").innerHTML = mapel.replace("_", " ").toUpperCase();
+        })
+        .catch(error => {
+          console.error("Error:", error);
+          document.getElementById("select1").innerHTML = "Gagal memuat mapel";
+        });
+    }
+
+    function generateToken(site) {
+      let now = Math.floor(Date.now() / (1000 * 60 * 5));
+      let chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      let token = "";
+      for (let i = 0; i < 5; i++) {
+        let index = (now + i * (site === 1 ? 7 : 11)) % chars.length;
+        token += chars[index];
+      }
+      return token;
+    }
+
+    function checkToken() {
+      const site = parseInt(document.getElementById("siteSelect").value);
+      const inputToken = document.getElementById("tokenInput").value.trim().toUpperCase();
+      const expectedToken = generateToken(site);
+      const errorText = document.getElementById("error");
+
+      if (inputToken === expectedToken) {
+        localStorage.setItem("isLoggedIn", "true");
+        localStorage.setItem("mapel", mapel);
+        window.location.href = "index1.html";
+      } else {
+        errorText.innerText = "❌ Token salah atau sudah kedaluwarsa.";
+      }
+    }
+  </script>
+</body>
+</html>

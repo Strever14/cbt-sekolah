@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Lembar Ujian CBT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Script Pencegah Flash Tema saat Reload -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('cbt_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <!-- MathJax untuk Formula Matematika -->
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$']],
+        processEscapes: true
+      },
+      svg: { fontCache: 'global' },
+      startup: { typeset: false }
+    };
+  </script>
+  <script type="text/javascript" id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+  </script>
+
+  <!-- Firebase Realtime Monitoring -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-analytics.js";
+    import { getDatabase, ref, set, onValue, remove, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-database.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCzo1O4TnJuFm0xlK7flbnSUci547mTBlo",
+      authDomain: "cbt-sekolah-7795d.firebaseapp.com",
+      databaseURL: "https://cbt-sekolah-7795d-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "cbt-sekolah-7795d",
+      storageBucket: "cbt-sekolah-7795d.appspot.com",
+      messagingSenderId: "734436129747",
+      appId: "1:734436129747:web:fc87ab73b2578af5f78d26",
+      measurementId: "G-T6KXRTZSMR"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    try { getAnalytics(app); } catch(e) {}
+    const db = getDatabase(app);
+
+    const uid = localStorage.getItem("uid");
+    const nama = localStorage.getItem("nama");
+    const noPeserta = localStorage.getItem("noPeserta");
+    const namaEmail = localStorage.getItem("email");
+    const kelas = localStorage.getItem("kelas");
+    const ruangan = localStorage.getItem("ruangan");
+
+    if (uid) {
+      set(ref(db, "peserta/" + uid), {
+        nama: nama,
+        noPeserta: noPeserta,
+        email: namaEmail,
+        kelas: kelas,
+        status: "online",
+        waktuMasuk: serverTimestamp(),
+        ruangan: ruangan
+      });
+
+      onValue(ref(db, "peserta/" + uid + "/status"), (snapshot) => {
+        if (snapshot.exists() && snapshot.val() === "keluar") {
+          showOutModal();
+          remove(ref(db, "peserta/" + uid)).catch(()=>{});
+          localStorage.clear();
+        }
+      }, (err) => {
+        console.error("onValue error:", err);
+      });
+
+      window.addEventListener("beforeunload", () => {
+        remove(ref(db, "peserta/" + uid)).catch(()=>{});
+      });
+    }
+
+    window.loadBioHeader = function() {
+      document.getElementById("headerNama").innerText = nama || "Siswa CBT";
+      document.getElementById("headerDetail").innerText = `${kelas || '-'} • No: ${noPeserta || '-'}`;
+      document.getElementById("bioHiddenFields").innerHTML = `
+        <input type="hidden" name="no peserta" value="${noPeserta || ''}">
+        <input type="hidden" name="nama" value="${nama || ''}">
+        <input type="hidden" name="kelas" value="${kelas || ''}">
+      `;
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-body: #0f172a;
+      --bg-header: rgba(15, 23, 42, 0.9);
+      --bg-card: rgba(30, 41, 59, 0.85);
+      --bg-input: rgba(15, 23, 42, 0.6);
+      --bg-modal: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-heading: #38bdf8;
+      --border-color: rgba(255, 255, 255, 0.1);
+      --option-hover: rgba(56, 189, 248, 0.08);
+      --option-selected-bg: rgba(16, 185, 129, 0.15);
+      --option-selected-border: #10b981;
+      --timer-bg: rgba(30, 41, 59, 0.9);
+      --shadow-color: rgba(0, 0, 0, 0.3);
+      --btn-nav-bg: #334155;
+    }
+
+    [data-theme="light"] {
+      --bg-body: #f1f5f9;
+      --bg-header: rgba(255, 255, 255, 0.9);
+      --bg-card: #ffffff;
+      --bg-input: #f8fafc;
+      --bg-modal: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --text-heading: #0284c7;
+      --border-color: rgba(0, 0, 0, 0.08);
+      --option-hover: rgba(2, 132, 199, 0.05);
+      --option-selected-bg: rgba(16, 185, 129, 0.08);
+      --option-selected-border: #10b981;
+      --timer-bg: #e2e8f0;
+      --shadow-color: rgba(0, 0, 0, 0.05);
+      --btn-nav-bg: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding-top: 70px;
+      padding-bottom: 80px;
+    }
+
+    .sticky-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 60px;
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 12px;
+      z-index: 500;
+    }
+
+    .user-info { display: flex; flex-direction: column; max-width: 55%; }
+    .user-name { font-size: 13px; font-weight: 700; color: var(--text-heading); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .user-detail { font-size: 10px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .header-right { display: flex; align-items: center; gap: 8px; }
+
+    .theme-toggle {
+      background: var(--timer-bg);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .timer-badge {
+      background: var(--timer-bg);
+      border: 1px solid var(--border-color);
+      padding: 6px 10px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .timer-text { font-size: 12px; font-weight: 800; color: var(--text-main); font-variant-numeric: tabular-nums; }
+    .timer-warning { border-color: #f87171 !important; background: rgba(239, 68, 68, 0.15) !important; animation: pulseWarning 1s infinite alternate; }
+    .timer-warning .timer-text { color: #f87171 !important; }
+
+    @keyframes pulseWarning { from { opacity: 1; } to { opacity: 0.6; } }
+
+    .container { max-width: 600px; margin: 0 auto; padding: 12px 12px 0 12px; }
+    .subject-title { font-size: 16px; font-weight: 800; color: var(--text-main); margin-bottom: 12px; text-align: center; }
+
+    .question-grid-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px var(--shadow-color);
+    }
+
+    .grid-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .question-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      max-height: 105px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .grid-btn {
+      height: 34px;
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-input);
+      color: var(--text-main);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .grid-btn.active {
+      border-color: var(--text-heading);
+      background: var(--text-heading);
+      color: #ffffff;
+      box-shadow: 0 0 6px rgba(56, 189, 248, 0.4);
+    }
+
+    .grid-btn.answered {
+      background: #10b981;
+      border-color: #10b981;
+      color: #ffffff;
+    }
+
+    .grid-btn.ragu {
+      background: #f59e0b !important;
+      border-color: #f59e0b !important;
+      color: #ffffff !important;
+    }
+
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 4px 15px var(--shadow-color);
+      display: none;
+    }
+
+    .question-card.active {
+      display: block;
+      animation: fadeIn 0.15s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(2px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .question-header { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+    .question-number { background: var(--text-heading); color: #ffffff; font-weight: 800; font-size: 11px; padding: 3px 8px; border-radius: 6px; flex-shrink: 0; }
+    .soal-text { font-size: 14px; line-height: 1.5; color: var(--text-main); flex: 1; word-break: break-word; }
+    .soal-text img { max-width: 100%; height: auto; border-radius: 8px; margin-top: 8px; }
+
+    .options-group { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+    .option-item {
+      display: flex;
+      align-items: center;
+      background: var(--bg-input);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 12px;
+      cursor: pointer;
+      position: relative;
+      min-height: 48px;
+    }
+    .option-item:active { background: var(--option-hover); }
+    .option-item input[type="radio"] { position: absolute; opacity: 0; cursor: pointer; }
+    .option-custom-radio { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--text-muted); margin-right: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .option-item input[type="radio"]:checked + .option-custom-radio { border-color: #10b981; background: #10b981; }
+    .option-item input[type="radio"]:checked + .option-custom-radio::after { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #ffffff; }
+    .option-item.selected { background: var(--option-selected-bg); border-color: var(--option-selected-border); }
+    .option-text { font-size: 13px; color: var(--text-main); line-height: 1.3; }
+
+    textarea { width: 100%; background: var(--bg-input); border: 1px solid var(--border-color); border-radius: 10px; padding: 12px; color: var(--text-main); font-size: 13px; outline: none; resize: vertical; margin-top: 8px; }
+
+    .navigation-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 65px;
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 12px;
+      z-index: 500;
+    }
+
+    .btn-nav {
+      height: 42px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--border-color);
+      background: var(--btn-nav-bg);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 12px;
+      flex: 1;
+      max-width: 31%;
+    }
+
+    .btn-nav:disabled { opacity: 0.3; cursor: not-allowed; }
+    .btn-ragu { background: rgba(245, 158, 11, 0.15); border-color: rgba(245, 158, 11, 0.4); color: #f59e0b; }
+    .btn-ragu.active { background: #f59e0b; color: #ffffff; }
+    .btn-next { background: var(--text-heading); color: #ffffff; border: none; }
+    .btn-submit-exam { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: none; }
+
+    .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 1000; justify-content: center; align-items: center; padding: 16px; }
+    .modal-content { background: var(--bg-modal); padding: 24px 18px; border-radius: 16px; box-shadow: 0 15px 30px var(--shadow-color); text-align: center; max-width: 360px; width: 100%; border: 1px solid var(--border-color); animation: modalAppear 0.2s ease-out; }
+    @keyframes modalAppear { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+    .modal-icon { font-size: 32px; margin-bottom: 8px; }
+    .modal-title { font-size: 16px; font-weight: 700; color: var(--text-main); margin-bottom: 6px; }
+    .modal-message { font-size: 12px; color: var(--text-muted); margin-bottom: 18px; line-height: 1.4; }
+    .unanswered-alert { background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.3); color: #fbbf24; padding: 8px 10px; border-radius: 8px; font-size: 11px; font-weight: 600; margin-bottom: 12px; text-align: left; }
+    .modal-buttons { display: flex; gap: 8px; justify-content: center; }
+    .modal-btn { flex: 1; padding: 10px; border: none; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .modal-btn-confirm { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; }
+    .modal-btn-cancel { background: var(--border-color); color: var(--text-main); }
+    .modal-btn-ok { background: var(--text-heading); color: #ffffff; font-weight: 700; }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Mobile Header -->
+  <header class="sticky-header">
+    <div class="user-info">
+      <span class="user-name" id="headerNama">Peserta CBT</span>
+      <span class="user-detail" id="headerDetail">Memuat profil...</span>
+    </div>
+
+    <div class="header-right">
+      <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Ubah Tema">
+        <svg id="sunIcon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="display:none;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        <svg id="moonIcon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+      </button>
+
+      <div class="timer-badge" id="timerContainer">
+        <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span class="timer-text" id="timer">--:--</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <form id="my-form" method="POST" action="https://script.google.com/macros/s/AKfycbwetImozOr2g0f5kL3W7lEAqWOHSBrqvnMw7iA3dyhy7XwSOkEN3MNCjAQrxboBgkkh/exec">
+      <div id="bioHiddenFields"></div>
+
+      <h2 class="subject-title" id="subjectTitle">Memuat Soal...</h2>
+
+      <!-- Navigasi Grid Nomor Soal -->
+      <div class="question-grid-container">
+        <div class="grid-title">
+          <span>Nomor Soal</span>
+          <span id="progressStatus">0 / 0 Terjawab</span>
+        </div>
+        <div class="question-grid" id="questionGrid"></div>
+      </div>
+
+      <!-- Container Card Soal -->
+      <div id="content">
+        <p style="text-align: center; color: var(--text-muted); padding: 30px 0; font-size: 13px;">Sedang menyiapkan lembar soal ujian...</p>
+      </div>
+
+      <!-- Floating Bottom Nav Bar -->
+      <div class="navigation-bar">
+        <button type="button" class="btn-nav" id="btnPrev" onclick="navigateQuestion(-1)">
+          ‹ Kembali
+        </button>
+        <button type="button" class="btn-nav btn-ragu" id="btnRagu" onclick="toggleRagu()">
+          🗹 Ragu
+        </button>
+        <button type="button" class="btn-nav btn-next" id="btnNext" onclick="navigateQuestion(1)">
+          Lanjut ›
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Modals -->
+  <div id="confirmationModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-icon">📝</div>
+      <div class="modal-title">Pengiriman Jawaban</div>
+      <div id="unansweredWarning"></div>
+      <div class="modal-message">Apakah Anda yakin telah selesai dan ingin mengirim jawaban?</div>
+      <div class="modal-buttons">
+        <button class="modal-btn modal-btn-cancel" id="btnCancelSubmit" onclick="hideConfirmationModal()">Periksa Lagi</button>
+        <button class="modal-btn modal-btn-confirm" id="btnConfirmSubmit" onclick="submitForm()">Ya, Kirim</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="successModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-icon">✅</div>
+      <div class="modal-title">Terima Kasih!</div>
+      <div class="modal-message">Jawaban ujian Anda berhasil tersimpan.</div>
+      <div class="modal-buttons">
+        <button class="modal-btn modal-btn-ok" onclick="goToLogin()">Selesai</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="outModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-icon">⚠️</div>
+      <div class="modal-title">Sesi Dihentikan</div>
+      <div class="modal-message">Status ujian Anda dihentikan oleh pengawas.</div>
+      <div class="modal-buttons">
+        <button class="modal-btn modal-btn-ok" onclick="goToLogin()">Mengerti</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="timeoutModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-icon">⏰</div>
+      <div class="modal-title">Waktu Habis!</div>
+      <div class="modal-message">Waktu pengerjaan selesai. Jawaban Anda otomatis dikirim.</div>
+      <div class="modal-buttons">
+        <button class="modal-btn modal-btn-ok" onclick="autoSubmitAndRedirect()">Kirim</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+
+    let currentQuestionIndex = 0;
+    let totalQuestionsCount = 0;
+    let raguState = {};
+    let timeLeft = 90 * 60;
+    let timerInterval;
+    let isAutoSubmitted = false;
+    let isSubmitting = false; // Flag anti-spam submit
+
+    // Theme Switcher
+    function updateThemeUI(theme) {
+      document.getElementById('sunIcon').style.display = theme === 'light' ? 'block' : 'none';
+      document.getElementById('moonIcon').style.display = theme === 'light' ? 'none' : 'block';
+    }
+
+    window.toggleTheme = function() {
+      const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('cbt_theme', newTheme);
+      updateThemeUI(newTheme);
+    };
+    updateThemeUI(localStorage.getItem('cbt_theme') || 'dark');
+
+    async function loadSoal() {
+      try {
+        const mapel = localStorage.getItem("mapel") || "";
+        const tingkatan = localStorage.getItem("tingkatan") || "";
+        
+        let resSoal = await fetch(`../soal/${tingkatan}/${mapel}.json`);
+        let data = await resSoal.json();
+
+        let formattedSubject = mapel.replace("_", " ").toUpperCase();
+        document.getElementById("subjectTitle").innerText = formattedSubject;
+
+        let contentEl = document.getElementById("content");
+        contentEl.innerHTML = `
+          <input type="hidden" name="sheetName" value="${formattedSubject}">
+          <input type="hidden" name="mapel" value="${formattedSubject}">
+        `;
+
+        let qIndex = 0;
+
+        // Pilihan Ganda
+        if (data.pilihan_ganda && data.pilihan_ganda.length > 0) {
+          let pgList = data.pilihan_ganda.slice(0, 40);
+          pgList.forEach((q, i) => {
+            qIndex++;
+            let card = document.createElement("div");
+            card.className = `question-card ${qIndex === 1 ? 'active' : ''}`;
+            card.id = `questionCard_${qIndex}`;
+
+            let abjad = ["A", "B", "C", "D", "E"];
+            let opsiHtml = q.opsi.map((o, j) => {
+              let nilai = (abjad[j] === q.jawaban) ? 1 : 0;
+              return `
+                <label class="option-item" onclick="selectOption(this, ${qIndex})">
+                  <input type="radio" name="pg${i}" value="${nilai}" data-qindex="${qIndex}">
+                  <span class="option-custom-radio"></span>
+                  <span class="option-text"><strong>${abjad[j]}.</strong> ${o}</span>
+                </label>`;
+            }).join('');
+
+            card.innerHTML = `
+              <div class="question-header">
+                <span class="question-number">#${qIndex}</span>
+                <div class="soal-text">${q.pertanyaan}</div>
+              </div>
+              <div class="options-group">${opsiHtml}</div>
+            `;
+            contentEl.appendChild(card);
+          });
+        }
+
+        // Essay
+        if (data.essay && data.essay.length > 0) {
+          let essayList = data.essay.slice(0, 5);
+          essayList.forEach((q, i) => {
+            qIndex++;
+            let card = document.createElement("div");
+            card.className = `question-card ${qIndex === 1 ? 'active' : ''}`;
+            card.id = `questionCard_${qIndex}`;
+
+            card.innerHTML = `
+              <div class="question-header">
+                <span class="question-number">E${i+1}</span>
+                <div class="soal-text">${q.pertanyaan}</div>
+              </div>
+              <textarea rows="4" name="essay${i}" placeholder="Tuliskan jawaban Anda..." oninput="onInputAnswer(${qIndex})"></textarea>
+            `;
+            contentEl.appendChild(card);
+          });
+        }
+
+        totalQuestionsCount = qIndex;
+        renderGridNav();
+        showQuestion(1);
+
+        if (window.loadBioHeader) window.loadBioHeader();
+        if (window.MathJax && window.MathJax.typesetPromise) {
+          window.MathJax.typesetPromise().catch(err => console.error(err));
+        }
+
+      } catch (err) {
+        document.getElementById("content").innerHTML = "<p style='text-align:center; color:#f87171; padding:30px 0; font-size: 13px;'>Gagal memuat soal. Refresh halaman.</p>";
+        console.error(err);
+      }
+    }
+
+    // Grid Nomor Soal
+    function renderGridNav() {
+      const grid = document.getElementById("questionGrid");
+      grid.innerHTML = "";
+      for (let i = 1; i <= totalQuestionsCount; i++) {
+        let btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `grid-btn ${i === 1 ? 'active' : ''}`;
+        btn.id = `gridBtn_${i}`;
+        btn.innerText = i;
+        btn.onclick = () => showQuestion(i);
+        grid.appendChild(btn);
+      }
+    }
+
+    // Navigasi Tampil Soal
+    function showQuestion(index) {
+      if (index < 1 || index > totalQuestionsCount) return;
+
+      document.querySelectorAll('.question-card').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('.grid-btn').forEach(b => b.classList.remove('active'));
+
+      currentQuestionIndex = index;
+      document.getElementById(`questionCard_${index}`).classList.add('active');
+      
+      const activeGridBtn = document.getElementById(`gridBtn_${index}`);
+      activeGridBtn.classList.add('active');
+      activeGridBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      // Update Nav Buttons
+      document.getElementById("btnPrev").disabled = (index === 1);
+      
+      const btnNext = document.getElementById("btnNext");
+      if (index === totalQuestionsCount) {
+        btnNext.innerText = "Selesai";
+        btnNext.className = "btn-nav btn-submit-exam";
+        btnNext.onclick = validateAndConfirmSubmit;
+      } else {
+        btnNext.innerText = "Lanjut ›";
+        btnNext.className = "btn-nav btn-next";
+        btnNext.onclick = () => navigateQuestion(1);
+      }
+
+      // Update State Ragu
+      const btnRagu = document.getElementById("btnRagu");
+      if (raguState[index]) {
+        btnRagu.classList.add("active");
+      } else {
+        btnRagu.classList.remove("active");
+      }
+    }
+
+    function navigateQuestion(step) {
+      showQuestion(currentQuestionIndex + step);
+    }
+
+    window.toggleRagu = function() {
+      raguState[currentQuestionIndex] = !raguState[currentQuestionIndex];
+      const gridBtn = document.getElementById(`gridBtn_${currentQuestionIndex}`);
+      
+      if (raguState[currentQuestionIndex]) {
+        gridBtn.classList.add("ragu");
+      } else {
+        gridBtn.classList.remove("ragu");
+      }
+
+      showQuestion(currentQuestionIndex);
+    };
+
+    window.selectOption = function(labelEl, qIndex) {
+      const radio = labelEl.querySelector('input[type="radio"]');
+      if (radio) {
+        radio.checked = true;
+        const group = labelEl.closest('.options-group');
+        group.querySelectorAll('.option-item').forEach(opt => opt.classList.remove('selected'));
+        labelEl.classList.add('selected');
+        
+        onInputAnswer(qIndex);
+      }
+    };
+
+    window.onInputAnswer = function(qIndex) {
+      const gridBtn = document.getElementById(`gridBtn_${qIndex}`);
+      gridBtn.classList.add("answered");
+      updateProgressCount();
+    };
+
+    function updateProgressCount() {
+      let count = 0;
+      for (let i = 1; i <= totalQuestionsCount; i++) {
+        const card = document.getElementById(`questionCard_${i}`);
+        if (!card) continue;
+        const radioChecked = card.querySelector('input[type="radio"]:checked');
+        const textareaVal = card.querySelector('textarea')?.value.trim();
+        
+        if (radioChecked || (textareaVal && textareaVal.length > 0)) {
+          count++;
+        }
+      }
+      document.getElementById("progressStatus").innerText = `${count} / ${totalQuestionsCount} Terjawab`;
+    }
+
+    window.validateAndConfirmSubmit = function() {
+      const unanswered = [];
+      for (let i = 1; i <= totalQuestionsCount; i++) {
+        const card = document.getElementById(`questionCard_${i}`);
+        const radioChecked = card.querySelector('input[type="radio"]:checked');
+        const textareaVal = card.querySelector('textarea')?.value.trim();
+        
+        if (!radioChecked && (!textareaVal || textareaVal.length === 0)) {
+          unanswered.push(i);
+        }
+      }
+
+      const warningEl = document.getElementById("unansweredWarning");
+      if (unanswered.length > 0) {
+        warningEl.innerHTML = `
+          <div class="unanswered-alert">
+            ⚠️ <strong>Ada ${unanswered.length} soal belum diisi:</strong><br>
+            <span style="font-size:10px; opacity:0.9;">(No: ${unanswered.slice(0, 6).join(', ')}${unanswered.length > 6 ? '...' : ''})</span>
+          </div>`;
+      } else {
+        warningEl.innerHTML = '';
+      }
+
+      showConfirmationModal();
+    };
+
+    // Timer
+    function updateTimer() {
+      const minutes = Math.floor(timeLeft / 60);
+      const seconds = timeLeft % 60;
+      document.getElementById('timer').textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+
+      if (timeLeft <= 600) {
+        document.getElementById('timerContainer').classList.add('timer-warning');
+      }
+
+      localStorage.setItem('remainingTime', timeLeft);
+      
+      if (timeLeft > 0) {
+        timeLeft--;
+      } else {
+        clearInterval(timerInterval);
+        handleTimeout();
+      }
+    }
+
+    function handleTimeout() {
+      if (!isAutoSubmitted) {
+        isAutoSubmitted = true;
+        showTimeoutModal();
+        setTimeout(() => { autoSubmitAndRedirect(); }, 4000);
+      }
+    }
+
+    function startTimer() {
+      const savedTime = localStorage.getItem('remainingTime');
+      const startTime = localStorage.getItem('timerStartTime');
+
+      if (savedTime && startTime) {
+        const elapsedTime = Math.floor((Date.now() - parseInt(startTime)) / 1000);
+        timeLeft = Math.max(0, parseInt(savedTime) - elapsedTime);
+        if (timeLeft <= 0) {
+          handleTimeout();
+          return;
+        }
+      } else {
+        timeLeft = 90 * 60;
+        localStorage.setItem('timerStartTime', Date.now().toString());
+        localStorage.setItem('remainingTime', timeLeft.toString());
+      }
+
+      timerInterval = setInterval(updateTimer, 1000);
+    }
+
+    // Modal Controls
+    window.showConfirmationModal = () => document.getElementById('confirmationModal').style.display = 'flex';
+    window.hideConfirmationModal = () => document.getElementById('confirmationModal').style.display = 'none';
+    window.showSuccessModal = () => document.getElementById('successModal').style.display = 'flex';
+    window.showOutModal = () => document.getElementById('outModal').style.display = 'flex';
+    window.showTimeoutModal = () => document.getElementById('timeoutModal').style.display = 'flex';
+
+    window.goToLogin = function() {
+      localStorage.clear();
+      window.location.href = "login.html";
+    };
+
+    window.autoSubmitAndRedirect = function() {
+      submitForm();
+    };
+
+    // Handling Pengiriman Jawaban + Anti-Spam
+    window.submitForm = function() {
+      if (isSubmitting) return;
+
+      isSubmitting = true;
+
+      const btnConfirm = document.getElementById('btnConfirmSubmit');
+      const btnCancel = document.getElementById('btnCancelSubmit');
+
+      if (btnConfirm) {
+        btnConfirm.disabled = true;
+        btnConfirm.innerText = "Mengirim...";
+        btnConfirm.style.opacity = "0.6";
+        btnConfirm.style.cursor = "not-allowed";
+      }
+
+      if (btnCancel) {
+        btnCancel.disabled = true;
+        btnCancel.style.opacity = "0.5";
+        btnCancel.style.cursor = "not-allowed";
+      }
+
+      const form = document.getElementById('my-form');
+      const data = new FormData(form);
+
+      fetch(form.action, { method: 'POST', body: data })
+      .then(() => {
+        hideConfirmationModal();
+        showSuccessModal();
+        localStorage.clear();
+        setTimeout(() => { goToLogin(); }, 3000);
+      })
+      .catch(err => {
+        console.error(err);
+        alert("Gagal mengirim jawaban, cek jaringan Anda.");
+
+        isSubmitting = false;
+        if (btnConfirm) {
+          btnConfirm.disabled = false;
+          btnConfirm.innerText = "Ya, Kirim";
+          btnConfirm.style.opacity = "1";
+          btnConfirm.style.cursor = "pointer";
+        }
+        if (btnCancel) {
+          btnCancel.disabled = false;
+          btnCancel.style.opacity = "1";
+          btnCancel.style.cursor = "pointer";
+        }
+      });
+    };
+
+    loadSoal().then(() => {
+      startTimer();
+    });
+  </script>
+</body>
+</html>
