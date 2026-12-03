@@ -1,395 +1,342 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "She uploaded some secret data files into Google Drive.<br><br>The passive form of this sentence is ....",
+      "pertanyaan": "Next week, a new Wi-Fi router ............. in our classroom.",
       "opsi": [
-        "Some secret data files are uploaded into Google Drive.",
-        "Some secret data files was being uploaded by her into Google Drive.",
-        "Some secret data files were uploaded into Google Drive.",
-        "Some secret data files is uploaded into Google Drive.",
-        "Some secret data files was uploaded into Google Drive."
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Look at the picture below!<br><br><img src='soal/img/XI/inggris/Picture1.jpg' width='400'><br><br>The best description for the picture is ....",
-      "opsi": [
-        "The house was cleaned by a husband in the apartment.",
-        "Some cleaning service staffs are cleaned by the apartment.",
-        "The apartment will be cleaned by cleaning service staffs.",
-        "The cleaning tools were used by the girl in the apartment.",
-        "The apartment is cleaned by some cleaning service staffs."
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "The link .... clicked before the page loaded.",
-      "opsi": [
-        "are",
-        "had been",
-        "must being",
-        "has be",
-        "is being been"
+        "will install",
+        "will be installed",
+        "will been installed",
+        "is installed",
+        "was installed"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "They always drag me into trouble.<br><br>The passive form of this sentence is ....",
+      "pertanyaan": "All office bills ............. through online banking every month.",
       "opsi": [
-        "I am always being dragged into trouble.",
-        "I was always dragged into trouble.",
-        "I am always dragged into trouble.",
-        "I have always been dragged into trouble.",
-        "I am always dragged into trouble by them."
+        "were paid",
+        "are being paid",
+        "pay",
+        "have been paid",
+        "are paid"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Read this simple report text below to answer the questions number 3 – 5 !<br><br><blockquote>The Internet is a massive worldwide network that links millions of private, public, school, and business computer networks together. Instead of being owned by a single company, it operates as an open system where connected devices exchange information using agreed technical rules called protocols.<br><br>To move data from one place to another, the Internet relies on physical pathways and routing hardware. Undersea fiber-optic cables, local copper lines, and wireless radio signals carry raw data across cities and oceans. Every device that joins this network receives a unique numeric tag known as an IP address, which helps routers forward data packets to the exact right screen.<br><br>In everyday work, the Internet acts as the backbone for digital services. Accounting departments depend on it to submit tax reports online, verify bank transfers, and update cloud ledgers. At the same time, network administrators use it to monitor remote servers, update system security, and troubleshoot client connections from afar.</blockquote><br>What are the agreed technical rules that allow connected devices to exchange information on the Internet called?",
+      "opsi": [
+        "Ledgers",
+        "Backbones",
+        "Routers",
+        "Protocols",
+        "Copper lines"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Phande has scrolled that phone for three hours.<br><br>The passive form of this sentence is ....",
+      "pertanyaan": "Which devices use a computer's IP address to send data packets to the correct destination?",
       "opsi": [
-        "That phone would been scrolled by Phande for three hours.",
-        "That phone has been scrolled for three hours.",
-        "That phone have been scrolled by Phande for three hours.",
-        "That phone had been scrolled by Phande for three hours.",
-        "That phone has been scrolled by Phande for three hours."
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Microsoft Office .... installed by Kayla and Sri right now.",
-      "opsi": [
-        "have been being",
-        "is being",
-        "should been",
-        "are being",
-        "will been"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Rasya's contact .... just blocked by Khairul.",
-      "opsi": [
-        "was",
-        "being",
-        "are",
-        "were",
-        "is"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "These old batteries should ........... soon after decades.",
-      "opsi": [
-        "replaced",
-        "be replacing",
-        "been replaced",
-        "being replaced",
-        "be replaced"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Some emails from the company should be check by Dean as soon as possible.<br><br>The incorrect word in the sentence is ...........",
-      "opsi": [
-        "by",
-        "check",
-        "be",
-        "possible",
-        "emails"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Around 9 in the morning, Adelia's store ........... opened every Thursday.",
-      "opsi": [
-        "can always",
-        "will been always",
-        "is always",
-        "has being always",
-        "are always"
+        "Undersea cables",
+        "Cloud ledgers",
+        "Routers",
+        "Tax portals",
+        "Radio towers"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "The computer system saves automatically the files.<br><br>The passive form of this sentence is ...........",
+      "pertanyaan": "Who uses the Internet to monitor remote servers and troubleshoot client connections according to the last paragraph?",
       "opsi": [
-        "The files are saved automatically by the system.",
-        "The files is saved by the system automatically.",
-        "The files have been saved automatically by the system.",
-        "The files were saved by the system automatically.",
-        "The files has been saved automatically by the system."
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "My aunt made this delicious cake.<br><br>The passive form of this sentence is ...........",
-      "opsi": [
-        "This delicious cake is made by my aunt.",
-        "This delicious cake were being made by my aunt.",
-        "This delicious cake was made by my aunt.",
-        "This delicious cake are made by my aunt.",
-        "This delicious cake were made by my aunt."
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "The WiFi network will ........... by Fikri and Meizi soon.",
-      "opsi": [
-        "be connecting",
-        "have been connecting",
-        "being connected",
-        "be connected",
-        "been connecting"
+        "Tax officers",
+        "Bank tellers",
+        "School principals",
+        "Network administrators",
+        "Cable manufacturers"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "They took many photos at the party.<br><br>The passive form of this sentence is ...........",
+      "pertanyaan": "Read this simple report text below to answer the questions number 6 – 8 !<br><br><blockquote>Computer malware, short for malicious software, is any intrusive program created to harm, exploit, or steal data from a computer system. Unlike regular software errors or bugs, malware is deliberately written by attackers to disrupt normal operations or gain unauthorized access to private files.<br><br>Malware spreads in several common ways. It often hides inside fake email attachments, cracked software installers, or infected USB flash drives. Once a user opens the file, the harmful code runs quietly in the background. Some types, such as ransomware, lock important office documents and demand money to unlock them, while spyware secretly records passwords and banking details.<br><br>To reduce the risk of infection, workplaces apply strict digital habits. Technicians install antivirus programs and keep operating systems updated to close security holes. Meanwhile, office staffs are trained to verify unknown email senders before downloading invoices or clicking suspicious links.</blockquote><br>What is the main difference between computer malware and regular software bugs according to the first paragraph?",
       "opsi": [
-        "Many photos was taken at the party.",
-        "At the party, many photos is taken by them.",
-        "Many photos was taken by them at the party.",
-        "Many photos were taken at the party.",
-        "At the party, many photos are taken by them."
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Radfan's gaming chair ........... by Rezia last November.",
-      "opsi": [
-        "was modified",
-        "were modified",
-        "has been modify",
-        "are modify",
-        "is modified"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "The crucial programs ........... by the cracker right now.",
-      "opsi": [
-        "were force-closed",
-        "are being force-closed",
-        "is being force-closed",
-        "have been force-closed",
-        "will be force-closed"
+        "Malware only attacks old computers without internet access",
+        "Malware is deliberately created to cause harm or steal data",
+        "Regular software bugs always demand money from the user",
+        "Regular software bugs spread through USB flash drives",
+        "Malware can only be found inside banking websites"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Look at the picture below!<br><br><img src='soal/img/XI/inggris/Picture2.jpg' width='400'><br><br>The best description for the picture is ....",
+      "pertanyaan": "How does ransomware affect a victim's computer based on the text?",
       "opsi": [
-        "Some files have been downloaded for fun.",
-        "Some database files are downloaded.",
-        "Outside, the product is shown broken.",
-        "The laptop is downloaded by the database files.",
-        "The items are being sold for downloading games."
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Mr. Rifano can plug the ethernet cables into the laptop.<br><br>The passive form of this sentence is ....",
-      "opsi": [
-        "The ethernet cables can being plugged by Mr. Rifano into the laptop.",
-        "The ethernet cables can been plugged by Mr. Rifano into the laptop.",
-        "The ethernet cables can been being plugged by Mr. Rifano into the laptop.",
-        "The ethernet cables can been plugged by Mr. Rifano into the laptop.",
-        "The ethernet cables can be plugged by Mr. Rifano into the laptop."
+        "It speeds up the operating system and closes security holes",
+        "It secretly records passwords while keeping files open",
+        "It sends warning emails to unknown senders",
+        "It repairs infected USB flash drives automatically",
+        "It locks important files and demands payment to unlock them"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Navita has scanned some viruses in her PC for hours.<br><br>The passive form of this sentence is ....",
+      "pertanyaan": "Who is responsible for installing antivirus programs and updating operating systems in a workplace according to the last paragraph?",
       "opsi": [
-        "Some viruses were scanned by Navita in her PC for hours.",
-        "Some viruses has scanned by Navita in her PC for hours.",
-        "Some viruses have been scanned by Navita in her PC for hours.",
-        "Some viruses are scanned by Navita in her PC for hours.",
-        "Some viruses was scanned by Navita in her PC for hours."
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "The research paper will been written later.<br><br>The incorrect word in the sentence is ....",
-      "opsi": [
-        "later",
-        "The",
-        "been",
-        "paper",
-        "written"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Some new recipes was just browsed by Keke and Najwa a moment ago.<br><br>The false word in the sentence is ....",
-      "opsi": [
-        "was",
-        "moment",
-        "new",
-        "browsed",
-        "recipes"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "The Semeru mountain ...... explored by Anilla and Aida since 2012.",
-      "opsi": [
-        "will be",
-        "was",
-        "is",
-        "has been",
-        "is being"
+        "Invoice senders",
+        "Attackers",
+        "Bank officers",
+        "Technicians",
+        "Software sellers"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "The computer data ...... into the system.",
+      "pertanyaan": "The antivirus software ............. on all computers for two hours.",
       "opsi": [
-        "are entered",
-        "had been entered",
-        "is entering",
-        "have been entered",
-        "will be enter"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "The software project ...... soon enough at the office next week.",
-      "opsi": [
-        "will upgraded",
-        "has been upgraded",
-        "is upgraded",
-        "is being upgrade",
-        "would be upgraded"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Look at the picture below!<br><br><img src='soal/img/XI/inggris/Picture3.jpg' width='400'><br><br>The best description for the picture is",
-      "opsi": [
-        "The two golden coins are inserted by a man to buy a drink.",
-        "A silver coin is inserted into the arcade machine.",
-        "The man is inserted by the coin into the arcade machine.",
-        "One coin will be inserted into a can.",
-        "A coin will be sold into the hole to another person."
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Client databases ...... when the power outrage occurred.",
-      "opsi": [
-        "will be update",
-        "was updated",
         "has been updated",
+        "was updated",
         "is updated",
-        "were being updated"
+        "have been updated",
+        "is being updated"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "We need to return the blue flash drive ________ was left on the front desk after the morning briefing.",
+      "opsi": [
+        "who",
+        "whom",
+        "whose",
+        "which",
+        "where"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Read the following text below to answer the questions number 11 – 15 !<br><br><blockquote>A computer is a programmable electronic machine designed to handle raw data and turn it into useful information. Unlike simple calculators that only process numbers, a computer can store massive files, run complex programs, and connect with other machines. In workplaces like accounting firms and server rooms, this machine serves as the main workstation for daily operations.<br><br>Inside a computer, physical components work together with digital instructions. The physical parts—such as the motherboard, RAM, hard drive, and power supply—are known as hardware. Meanwhile, the programs installed inside the storage drive, like operating systems and spreadsheet applications, are called software. Without software, the physical machine cannot do anything useful.<br><br>Computers appear in several forms depending on their workload. Desktop computers sit permanently on office desks and are easy to upgrade. Laptops pack all components into a thin, foldable body with a built-in battery for people who work outside the office. On a larger scale, rack-mounted servers run twenty-four hours a day in cool rooms to handle network traffic and keep company databases safe.</blockquote><br>What is the aim of the text above?",
+      "opsi": [
+        "To explain how to assemble a motherboard and RAM step by step",
+        "To describe the calculator as computer hardware and components",
+        "To give a description of the situation when office workers replace their computer",
+        "To tell a story about working inside a cool server room",
+        "To describe what a computer is, its parts, and its common forms"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "The rent bill have been paid on time for over 5 years.<br><br>The incorrect word in the sentence is",
+      "pertanyaan": "Which of the following belongs to computer hardware based on the text?",
       "opsi": [
-        "paid",
-        "years",
-        "have",
-        "The",
-        "over"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Shopee courier will send the packages tomorrow.<br><br>The passive form of this sentence is",
-      "opsi": [
-        "The packages will been sent by Shopee courier tomorrow.",
-        "The packages will being sent by Shopee courier tomorrow.",
-        "The packages will be sent by Shopee courier tomorrow.",
-        "The packages will sent by Shopee courier tomorrow.",
-        "The packages will be being sent by Shopee courier tomorrow."
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "The laboratory equipment ...... adjusted before the experiment began.",
-      "opsi": [
-        "were",
-        "have been",
-        "are",
-        "had been",
-        "is being"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "The exam results ....... by the students.",
-      "opsi": [
-        "has been gotten",
-        "is gotten",
-        "will be being got",
-        "are gotten",
-        "were got"
+        "Operating systems",
+        "Spreadsheet applications",
+        "Digital instructions",
+        "Power supply",
+        "Raw data"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "People use smartphones these days.<br><br>The passive form of this sentence is",
+      "pertanyaan": "What is the function of the second paragraph in the structure of the report text?",
       "opsi": [
-        "Smartphones are used by people these days.",
-        "Smartphones is being used by people these days.",
-        "Smartphones will be used by people these days.",
-        "Smartphones is used by people these days.",
-        "Smartphones has used by people these days."
+        "Identification",
+        "Opening",
+        "Description",
+        "Orientation",
+        "General Classification"
       ],
-      "jawaban": "A"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "We will show the new painting tomorrow at the art festival.<br><br>The passive form of this sentence is",
+      "pertanyaan": "A technician notices that a newly assembled PC turns on, its cooling fans spin, and all cables are plugged in properly, yet nothing useful happens on the screen except a blank system prompt. Based on the second paragraph, what is most likely missing from this computer?",
       "opsi": [
-        "The new painting will been being shown tomorrow at the art festival.",
-        "The new painting will be shown tomorrow at the art festival.",
-        "The new painting will being shown tomorrow at the art festival.",
-        "The new painting will shown tomorrow at the art festival.",
-        "The new painting will been shown tomorrow at the art festival."
+        "A desk to place the desktop permanently",
+        "An operating system or installed software",
+        "Physical components like a hard drive",
+        "A connection to a rack-mounted server",
+        "A foldable body with a built-in battery"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Prayoga by the manager to finish the report.",
+      "pertanyaan": "Why rack-mounted servers are kept running twenty-four hours a day in cool rooms?",
       "opsi": [
-        "have been asked",
-        "are asked",
-        "will be asked",
-        "would ask",
-        "will asked"
+        "Because they are easy to fold and carry outside the office",
+        "Because they do not use any software to process numbers",
+        "Because they are much cheaper than regular office calculators",
+        "Because they manage network traffic and protect company databases",
+        "Because they have a built-in battery that runs out quickly"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Cibiru is the sub-district ….......... my older brother opened his first small computer repair shop.",
+      "opsi": [
+        "where",
+        "which",
+        "when",
+        "whose",
+        "whom"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Mr. Dadang is the friendly security guard ............. all students greet every morning at the main gate.",
+      "opsi": [
+        "whom",
+        "when",
+        "who",
+        "which",
+        "whose"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "These password rules must ............. by every student in the laboratory.",
+      "opsi": [
+        "follow",
+        "be followed",
+        "been followed",
+        "being followed",
+        "followed"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "The neighbor ........... motorcycle was parked in front of our house moved it away ten minutes ago.",
+      "opsi": [
+        "who",
+        "whom",
+        "whose",
+        "which",
+        "where"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "The raincoats is always worn when it's raining.<br><br>The false word in the sentence is",
+      "pertanyaan": "Read the following text to answer the questions number 20 – 22 !<br><br><blockquote>Microsoft Word is a commercial word processing application created by Microsoft Corporation. First launched in 1983 for early personal computers, it has grown into the standard program for drafting text documents in schools, offices, and government agencies.<br><br>Rather than just acting as a digital typewriter, this program offers tools to organize and polish written work. Users can adjust margins, set line spacing, apply consistent heading styles, and check spelling errors before printing. In daily office routines, staff members often insert neat tables to display budget summaries or attach diagrams to explain technical workflows.<br><br>Modern versions of Microsoft Word also connect directly to online storage. When a file is saved to a shared cloud folder, two or more people can open the same document on different computers and type changes at the exact same time. By default, the program saves documents using the <code>.docx</code> format, which keeps file sizes relatively small.</blockquote><br>When Microsoft Word was first launched?",
       "opsi": [
-        "raining",
-        "worn",
-        "when",
-        "raincoats",
-        "The"
+        "In 1973",
+        "In 1983",
+        "In 1993",
+        "In 2003",
+        "In 2013"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "How can two people edit the exact same Microsoft Word file simultaneously from different computers?",
+      "opsi": [
+        "By adjusting the margins and line spacing first",
+        "By turning off the automatic spelling check tool",
+        "By converting the document into a printed copy",
+        "By saving the file into a shared cloud folder",
+        "By using it like an old digital typewriter"
       ],
       "jawaban": "D"
+    },
+    {
+      "pertanyaan": "What is the main advantage of saving documents in the default <code>.docx</code> format according to the text?",
+      "opsi": [
+        "It automatically translates the text into other languages",
+        "It prevents other people from opening the document",
+        "It deletes all spelling errors without user permission",
+        "It keeps the size of the files relatively small",
+        "It turns budget summaries into technical diagrams"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "All the snacks ............... Miss Yanti brought for the class meeting were finished in less than fifteen minutes.",
+      "opsi": [
+        "who",
+        "whom",
+        "whose",
+        "when",
+        "which"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Three wooden bridges in the village .............. by the workers since last week.",
+      "opsi": [
+        "are repaired",
+        "were repaired",
+        "have been repaired",
+        "has been repaired",
+        "are being repaired"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Listen! The network cables ............. in the hallway at the moment.",
+      "opsi": [
+        "are tested",
+        "are testing",
+        "are being tested",
+        "have been tested",
+        "were tested"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Last August was the busy month .............. our class practiced every afternoon for the Independence Day parade.",
+      "opsi": [
+        "where",
+        "when",
+        "which",
+        "who",
+        "whom"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "The canteen tables ............. with clean wet cloths every afternoon after break time.",
+      "opsi": [
+        "wipe",
+        "are wiped",
+        "were wiped",
+        "are being wiped",
+        "have been wiped"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "The network technician ............. fixed our classroom projector yesterday is an alumnus of this school.",
+      "opsi": [
+        "who",
+        "which",
+        "where",
+        "whose",
+        "whom"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Turn down the volume, please! An old Sundanese song ........... on the radio at the moment.",
+      "opsi": [
+        "is played",
+        "is playing",
+        "is being played",
+        "has been played",
+        "was played"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "The lost wallet ............. to the police station for two hours.",
+      "opsi": [
+        "is brought",
+        "have been brought",
+        "is being brought",
+        "was brought",
+        "has been brought"
+      ],
+      "jawaban": "E"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Read the following text to answer the question number 36!<br><br><blockquote>Whales are large marine mammals that belong to the cetacean clade. They are classified into two main suborders: baleen whales and toothed whales. These magnificent creatures are found in all the oceans of the world.<br><br>Whales are known for their enormous size and intelligence. Their bodies are streamlined to help them move smoothly through the water. A thick layer of fat called blubber is maintained under their skin to keep them warm in cold ocean depths.</blockquote><br>Write down 4 passive voice sentences in the text above!"
+      "pertanyaan": "Translate this short paragraph of report text into English version !<br><br><blockquote>Printer adalah sebuah perangkat keras yang mencetak dokumen digital ke atas kertas. Di kantor, mesin ini sering digunakan oleh staf akuntansi untuk mencetak laporan keuangan. Teknisi jaringan juga menghubungkan printer ke komputer utama setiap pagi.</blockquote>"
     },
     {
-      "pertanyaan": "Transform these active sentences below into passives then explain the process!<br><br>37. My father's brothers were reading newspaper in the living room right now."
-    },
-    {
-      "pertanyaan": "Transform these active sentences below into passives then explain the process!<br><br>38. Rossy will unlock the door to welcome the guests later."
-    },
-    {
-      "pertanyaan": "Transform these active sentences below into passives then explain the process!<br><br>39. Two days ago, the bank verified Amelia's account."
-    },
-    {
-      "pertanyaan": "Transform these active sentences below into passives then explain the process!<br><br>40. When Rafka arrived home, they had prepared the documents."
+      "pertanyaan": "Transform these active sentences below into passive and explain what pattern you write and explain it !<br><ol type='a'><li>Every student must wear black shoes during the Monday flag ceremony.</li><li>Rani is watering the colorful flowers in the school garden right now.</li><li>Mrs. Wati buys fresh vegetables at the morning market every Sunday.</li><li>Soni has cleaned the whiteboard and the teacher's desk since ten minutes ago.</li></ol>"
     }
   ]
 }
