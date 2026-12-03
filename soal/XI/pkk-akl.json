@@ -1,406 +1,351 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Perencanaan produksi adalah kegiatan yang dilakukan perusahaan untuk ....",
+      "pertanyaan": "Wujud awal dari suatu sistem atau produk yang berfungsi memberikan gambaran produk dan ide modifikasi bagi para pengembang adalah ....",
       "opsi": [
-        "Menentukan jumlah karyawan saja",
-        "Menentukan kebutuhan produksi agar sesuai dengan permintaan dan sumber daya",
-        "Menentukan strategi promosi",
-        "Menghitung pajak perusahaan",
-        "Menentukan lokasi pemasaran"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Salah satu tujuan utama perencanaan produksi adalah ....",
-      "opsi": [
-        "Meningkatkan jumlah persediaan sebanyak-banyaknya",
-        "Menghindari penggunaan mesin",
-        "Mengatur proses produksi agar berjalan efektif dan efisien",
-        "Mengurangi jumlah pelanggan",
-        "Menghilangkan seluruh biaya produksi"
+        "harmoni",
+        "proporsi",
+        "Prototipe",
+        "keseimbangan",
+        "repetisi irama"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Berikut yang termasuk ruang lingkup perencanaan produksi adalah ....",
+      "pertanyaan": "Prinsip desain yang dapat memunculkan pusat perhatian pada suatu produk adalah ....",
       "opsi": [
-        "Perencanaan kebutuhan bahan baku",
-        "Perencanaan warna seragam karyawan",
-        "Perencanaan kegiatan rekreasi",
-        "Perencanaan dekorasi kantor",
-        "Perencanaan kegiatan sosial"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Sebelum menentukan jumlah produk yang akan dibuat, perusahaan perlu mengetahui perkiraan permintaan konsumen. Kegiatan tersebut disebut ....",
-      "opsi": [
-        "Pengawasan produksi",
-        "Peramalan produksi",
-        "Distribusi",
-        "Promosi",
-        "Pengendalian kualitas"
+        "harmoni",
+        "aksen",
+        "proporsi",
+        "prototipe",
+        "repetisi irama"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "PT Maju Jaya memperkirakan akan menjual 5.000 unit produk bulan depan. Informasi tersebut terutama digunakan sebagai dasar untuk ....",
+      "pertanyaan": "Tahapan mendesain prototipe yang benar adalah sebagai berikut……",
       "opsi": [
-        "Menentukan jumlah produksi",
-        "Menentukan warna produk",
-        "Menentukan seragam karyawan",
-        "Menentukan lokasi kantor",
-        "Menentukan struktur organisasi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Kapasitas produksi menunjukkan ....",
-      "opsi": [
-        "Jumlah pelanggan perusahaan",
-        "Kemampuan maksimum sumber daya perusahaan dalam menghasilkan produk",
-        "Jumlah keuntungan perusahaan",
-        "Jumlah pemasok perusahaan",
-        "Jumlah produk yang telah terjual"
+        "menciptakan ide produk, membuat sketsa model produk, membuat prototipe, mengembangkan strategi pemasaran, meriset pasar, menganalisis usaha, dan pengembangan produk",
+        "Meriset pasar, menciptakan ide produk, membuat sketsa model produk, membuat prototipe, mengembangkan strategi pemasaran, menganalisis usaha, dan pengembangan produk",
+        "Meriset pasar, membuat sketsa model produk, membuat prototipe, mengembangkan strategi pemasaran, menciptakan ide produk, menganalisis usaha, dan pengembangan produk",
+        "Meriset pasar, membuat sketsa model produk, mengembangkan strategi pemasaran, menciptakan ide produk, membuat prototipe, menganalisis usaha, dan pengembangan produk",
+        "Meriset pasar, membuat sketsa model produk, menciptakan ide produk, membuat prototipe, mengembangkan strategi pemasaran, menganalisis usaha, dan pengembangan produk"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Sebuah perusahaan mempunyai kapasitas produksi 10.000 unit per bulan. Permintaan pasar diperkirakan 8.000 unit. Jika tidak ada persediaan awal dan akhir, jumlah produksi yang direncanakan adalah ....",
+      "pertanyaan": "Tahap pertama yang harus dilakukan dalam upaya mendesain prototipe adalah",
       "opsi": [
-        "2.000 unit",
-        "5.000 unit",
-        "8.000 unit",
-        "10.000 unit",
-        "18.000 unit"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perusahaan memiliki kapasitas mesin yang terbatas. Dalam menyusun rencana produksi, perusahaan harus ....",
-      "opsi": [
-        "Mengabaikan kapasitas mesin",
-        "Memproduksi sebanyak mungkin",
-        "Menyesuaikan target produksi dengan kapasitas yang tersedia",
-        "Menghentikan kegiatan produksi",
-        "Mengurangi jumlah pelanggan"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perencanaan bahan baku bertujuan untuk ....",
-      "opsi": [
-        "Memastikan bahan baku tersedia dalam jumlah dan waktu yang diperlukan",
-        "Meningkatkan jumlah limbah",
-        "Mengurangi kualitas produk",
-        "Menghilangkan pemasok",
-        "Mengurangi jumlah produk yang dijual"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika bahan baku terlambat datang, dampak yang paling mungkin terjadi adalah ....",
-      "opsi": [
-        "Produksi semakin cepat",
-        "Produksi dapat terganggu atau terlambat",
-        "Biaya produksi selalu turun",
-        "Permintaan otomatis meningkat",
-        "Kapasitas mesin bertambah"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Perencanaan tenaga kerja dalam produksi berkaitan dengan ....",
-      "opsi": [
-        "Menentukan kebutuhan jumlah dan keterampilan tenaga kerja",
-        "Menentukan harga jual",
-        "Menentukan lokasi toko",
-        "Menentukan strategi promosi",
-        "Menentukan jumlah pelanggan"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Sebuah perusahaan mendapat pesanan lebih banyak dari biasanya. Agar produksi dapat memenuhi pesanan, salah satu alternatif yang dapat dipertimbangkan adalah ....",
-      "opsi": [
-        "Mengurangi jam kerja",
-        "Menambah jam kerja atau menggunakan lembur",
-        "Menghentikan produksi",
-        "Mengurangi jumlah mesin yang digunakan",
-        "Mengurangi bahan baku"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Jadwal produksi dibuat dengan tujuan utama ....",
-      "opsi": [
-        "Menentukan kapan kegiatan produksi dilakukan",
-        "Menentukan nama karyawan",
-        "Menentukan harga saham",
-        "Menentukan desain kantor",
-        "Menentukan jenis iklan"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika perusahaan memiliki pesanan yang harus selesai tanggal 30 September, maka bagian produksi harus memperhatikan ....",
-      "opsi": [
-        "Jadwal produksi dan waktu penyelesaian",
-        "Warna gedung perusahaan",
-        "Jumlah kendaraan pribadi karyawan",
-        "Jumlah meja kantor",
-        "Kegiatan rekreasi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Pengendalian produksi diperlukan untuk ....",
-      "opsi": [
-        "Membandingkan rencana dengan pelaksanaan produksi",
-        "Menghapus seluruh kegiatan produksi",
-        "Mengurangi jumlah pelanggan",
-        "Menghilangkan penggunaan bahan baku",
-        "Mengurangi jumlah produk berkualitas"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika hasil produksi hanya mencapai 8.000 unit dari target 10.000 unit, perusahaan sebaiknya ....",
-      "opsi": [
-        "Mengabaikan perbedaan tersebut",
-        "Melakukan evaluasi terhadap penyebab penyimpangan",
-        "Menghentikan perusahaan",
-        "Menghapus target produksi",
-        "Mengurangi pengawasan"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Salah satu manfaat perencanaan produksi bagi perusahaan adalah ....",
-      "opsi": [
-        "Mengurangi ketidakpastian dalam kegiatan produksi",
-        "Menjamin perusahaan tidak pernah rugi",
-        "Menghilangkan seluruh risiko",
-        "Menjamin semua produk pasti terjual",
-        "Menghilangkan kebutuhan tenaga kerja"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "PT Sejahtera memproduksi meja dan kursi. Permintaan meja meningkat, sedangkan permintaan kursi menurun. Dalam menyusun rencana produksi, perusahaan sebaiknya ....",
-      "opsi": [
-        "Memproduksi meja dan kursi dengan jumlah yang sama",
-        "Mengabaikan perubahan permintaan",
-        "Menyesuaikan jumlah produksi berdasarkan permintaan",
-        "Menghentikan produksi meja",
-        "Meningkatkan produksi kursi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Dalam perencanaan produksi, kualitas produk perlu diperhatikan agar ....",
-      "opsi": [
-        "Produk sesuai dengan standar yang ditetapkan",
-        "Produksi selalu dihentikan",
-        "Harga bahan baku meningkat",
-        "Jumlah pelanggan berkurang",
-        "Waktu produksi selalu diperpanjang"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Sebuah perusahaan ingin meningkatkan efisiensi produksi. Salah satu tindakan yang paling tepat adalah ....",
-      "opsi": [
-        "Membiarkan mesin menganggur",
-        "Mengurangi pemborosan bahan dan waktu",
-        "Meningkatkan limbah produksi",
-        "Mengabaikan jadwal produksi",
-        "Mengurangi pengawasan kualitas"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Salah satu faktor eksternal yang perlu dipertimbangkan dalam perencanaan produksi adalah ....",
-      "opsi": [
-        "Kapasitas gudang",
-        "Jumlah mesin",
-        "Tenaga kerja perusahaan",
-        "Perubahan permintaan konsumen",
-        "Kemampuan mesin"
+        "Proporsi",
+        "Membuat prototipe",
+        "Membuat sketsa model usaha",
+        "Riset pasar",
+        "Repetisi irama"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Hubungan antara perencanaan produksi dan persediaan adalah ....",
+      "pertanyaan": "Pengulangan penggambaran objek yang dilakukan untuk menciptakan pergerakan dari satu objek ke objek berikutnya disebut…..",
       "opsi": [
-        "Perencanaan produksi tidak berhubungan dengan persediaan",
-        "Persediaan perlu dipertimbangkan agar produksi dan permintaan dapat seimbang",
-        "Persediaan harus selalu dibuat sebanyak mungkin",
-        "Persediaan harus selalu nol",
-        "Persediaan hanya berkaitan dengan pemasaran"
+        "Pergerakan berirama",
+        "Peralihan ukuran",
+        "Repetisi bentuk",
+        "Radiasi sejenis",
+        "Irama"
       ],
-      "jawaban": "B"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "Jika permintaan produk bersifat musiman, perusahaan sebaiknya ....",
+      "pertanyaan": "Perhatikan beberapa hal berikut<br><ol><li>Menentukan jenis bahan baku yang dibutuhkan untuk produksi</li><li>Meminimalkan biaya produksi dengan membuat perencanaan yang tepat</li><li>Memaksimalkan penggunaan peralatan</li><li>Menerapkan manajemen produksi untuk mengurangi resiko</li><li>Meningkatkan efisiensi waktu produksi</li></ol>Tujuan perencanaan produksi ditunjukkan nomor….",
       "opsi": [
-        "Menggunakan rencana produksi yang sama sepanjang tahun",
-        "Menyesuaikan rencana produksi dengan pola permintaan",
-        "Mengabaikan data penjualan",
-        "Menghentikan produksi pada musim ramai",
-        "Mengurangi kapasitas saat permintaan meningkat"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "PT Karya memproduksi 4.000 unit per bulan. Setelah melakukan evaluasi, ternyata 500 unit mengalami cacat produksi. Tindakan yang paling tepat dalam perencanaan berikutnya adalah ....",
-      "opsi": [
-        "Mengabaikan produk cacat",
-        "Mengevaluasi proses produksi dan meningkatkan pengendalian kualitas",
-        "Mengurangi jumlah pelanggan",
-        "Menghapus standar kualitas",
-        "Menambah produk cacat"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Perusahaan ingin mengurangi biaya produksi tetapi tetap mempertahankan kualitas. Langkah yang paling tepat adalah ....",
-      "opsi": [
-        "Mengurangi kualitas bahan secara sembarangan",
-        "Menganalisis penggunaan bahan, tenaga kerja, mesin, dan waktu produksi",
-        "Mengurangi seluruh tenaga kerja",
-        "Menghentikan pengawasan kualitas",
-        "Mengurangi jumlah produk yang dibuat tanpa analisis"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Dalam perencanaan produksi, koordinasi antara bagian pemasaran dan bagian produksi diperlukan karena ....",
-      "opsi": [
-        "Pemasaran mengetahui kebutuhan pasar, sedangkan produksi menyesuaikan kemampuan menghasilkan produk",
-        "Kedua bagian memiliki pekerjaan yang sama",
-        "Produksi tidak membutuhkan informasi pasar",
-        "Pemasaran menentukan seluruh proses produksi",
-        "Produksi menentukan seluruh kegiatan pemasaran"
+        "1), 2), 3)",
+        "1), 2), 4)",
+        "2), 3), 4)",
+        "2), 4), 5)",
+        "3), 4), 5)"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Sebuah perusahaan memiliki permintaan 6.000 unit, persediaan awal 1.000 unit, dan persediaan akhir yang diinginkan 500 unit. Kapasitas produksi normal hanya 4.500 unit. Berdasarkan data tersebut, perusahaan sebaiknya ....",
+      "pertanyaan": "Perhatikan beberapa hal berikut.<br><ol><li>Menentukan jenis bahan baku yang dibutuhkan untuk produksi</li><li>Meminimalkan biaya produksi dengan membuat perencanaan yang tepat</li><li>Memaksimalkan penggunaan peralatan</li><li>Menerapkan manajemen produksi untuk mengurangi risiko produksi</li><li>Meningkatkan efisiensi waktu produksi</li></ol>Tujuan perencanaan produksi ditunjukkan nomor",
       "opsi": [
-        "Memproduksi 3.500 unit tanpa analisis",
-        "Memproduksi 4.500 unit dan mempertimbangkan alternatif untuk memenuhi kekurangan",
-        "Memproduksi 6.000 unit secara normal",
-        "Tidak melakukan produksi",
-        "Mengabaikan persediaan awal"
+        "1), 2), dan 3)",
+        "1), 2) dan 4)",
+        "2), 3), dan 4)",
+        "2), 4), dan 5)",
+        "3), 4), dan 5)"
       ],
-      "jawaban": "B"
+      "jawaban": "A"
     },
     {
-      "pertanyaan": "Perencanaan produksi yang baik harus mempertimbangkan permintaan pasar, kapasitas produksi, bahan baku, tenaga kerja, mesin, persediaan, jadwal, dan kualitas. Hal tersebut menunjukkan bahwa perencanaan produksi bersifat ....",
+      "pertanyaan": "Perhatikan beberapa hal berikut.<br><ol><li>Perusahaan memiliki strategi pemasaran yang tepat.</li><li>Perusahaan memiliki tujuan produksi yang jelas.</li><li>Perusahaan dapat meminimalkan risiko ketidakpastian</li><li>Perusahaan memperoleh kepercayaan penuh dari konsumen</li><li>Perusahaan memiliki persediaan produk berlimpah</li></ol>Manfaat perencanaan produksi ditunjukkan nomor…..",
       "opsi": [
-        "Sederhana dan hanya berhubungan dengan mesin",
-        "Terbatas pada kegiatan pembelian bahan",
-        "Menyeluruh dan saling berkaitan antarbagian",
-        "Hanya berkaitan dengan penjualan",
-        "Hanya berkaitan dengan tenaga kerja"
+        "1). 2) dan 3)",
+        "1), 3), dan 4)",
+        "2) 3), dan 4)",
+        "2), 3) dan 5)",
+        "3), 4), dan 4)"
       ],
-      "jawaban": "C"
+      "jawaban": "E"
     },
     {
-      "pertanyaan": "Evaluasi penentuan jumlah produksi dilakukan dengan meninjau kembali kesesuaian rancangan jumlah produksi yang telah ditetapkan pada tahap sebelumnya dengan beberapa faktor yaitu, kecuali....",
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut.<br><ol><li>Tidak dekat dengan lokasi rawan bercana</li><li>Tidak termasuk zona yang ditinggali atau ditumbuhi spesies langka.</li><li>Dekat dengan pusat pasar atau perdagangan.</li><li>Dapat dijangkau listrik dan air</li><li>Memiliki luas ataupun ruang yang cukup</li></ol>Pertimbangan dalam pemilihan lokasi ditunjukkan nomor",
       "opsi": [
-        "Permintaan pasar",
-        "Kapasitas produksi",
-        "Persediaan",
-        "Modal",
-        "Proses produksi"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Perkiraan atau gambaran jumlah penjualan suatu produk dalam kurun waktu tertentu disebut....",
-      "opsi": [
-        "Permintaan pasar",
-        "Proyeksi penjualan",
-        "Proses produksi",
-        "Kapasitas produksi",
-        "Persediaan"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Salah satu cara yang dapat digunakan untuk menghitung jumlah produksi dengan mempertimbangkan biaya produksi dan biaya penyimpanan persediaan yaitu....",
-      "opsi": [
-        "Metode fluktuasi",
-        "Metode garis lurus",
-        "Metode Economic Production Quantity",
-        "Metode average",
-        "Metode economic order"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Dalam melakukan perencanaan produksi, terdapat beberapa tahapan yang harus diakui yaitu, kecuali....",
-      "opsi": [
-        "Perencanaan produk",
-        "Perencanaan lokasi dan tempat produksi",
-        "Perencanaan letak fasilitas produksi",
-        "Perencanaan tempat gudang untuk produk kadaluarsa",
-        "Perencanaan lingkungan kerja"
+        "1), 2) dan 3)",
+        "1), 3), dan 4)",
+        "2), 3), dan 4)",
+        "2), 3) dan 5)",
+        "3), 4) dan 5)"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Serangkaian proses atau kegiatan yang dilaksanakan secara sistematis untuk menciptakan suatu produk disebut.....",
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut<br><ol><li>Menentukan jenis bahan baku yang digunakan untuk proses produksi</li><li>Mempersingkat proses produksi karena alur kerja sudah sistematis</li><li>Menghasilkan produk yang sesuai dengan permintaan konsumen.</li><li>Mengurangi waktu tunggu operasional karena jarak penyimpanan bahan baku lebih dekat</li><li>Meningkatkan jumlah produk yang dihasilkan</li></ol>Manfaat penataan fasilitas kerja ditunjukkan nomor",
       "opsi": [
-        "Perencanaan",
-        "Produksi",
-        "Produk",
-        "Evaluasi",
-        "Manfaat"
+        "1), 2), dan 3)",
+        "1), 3), dan 4)",
+        "2), 3), dan 4)",
+        "2) 4), dan 5)",
+        "3), 4), dan 5)"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Jenis produksi berdasarkan daya tahan produk yaitu.....",
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut.<br><ol><li>Menentukan nilai permintaan tahunan untuk produk yang akan diporduksi.</li><li>Menentukan biaya bahan baku produk.</li><li>Menentukan biaya pemesanan</li><li>Menentukan biaya penyimpanan</li><li>Menentukan sarana pemasaran produk</li></ol>Tahapan menetapkan jumlah produksi ditunjukkan nomor",
       "opsi": [
-        "Barang kadaluwarsa",
-        "Barang tahan lama",
-        "Barang produksi",
-        "Analytic",
-        "Synthetic"
+        "1), 2), dan 3)",
+        "1), 3), dan 4)",
+        "2), 3), dan 4)",
+        "2), 3), dan 5)",
+        "3), 4), dan 5)"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Jenis produksi berdasarkan hasilnya yaitu......",
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut<br><ol><li>Meninjau kembali permintaan pasar agar jumlah produksi dapat memenuhi kebutuhan konsumen.</li><li>Meninjau kembali tokasi produksi agar pengiriman bahan baku lebih efisien.</li><li>Meninjau kembali persediaan untuk meminimalkan penumpukan barang</li><li>Meninjau kembali kesesuaian antara keuntungan dan biaya produksi</li><li>Meninjau kembali penetapan waktu atau jadwal produksi.</li></ol>Evaluasi penentuan jumlah produksi ditunjukkan nomor",
       "opsi": [
-        "Barang tidak tahan lama",
-        "Barang tahan lama",
-        "Barang jadi",
-        "Barang synthetic",
-        "Barang analytic"
+        "1) 2) dan 3)",
+        "1), 3), dan 4)",
+        "2), 3), dan 4)",
+        "2), 3) dan 5)",
+        "3), 4), dan 5)"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut.<br><ol><li>Memastikan keserasian antara motif hiasan dan benda yang akan dihias</li><li>Memastikan bentuk atau desain produk disukai oleh konsumen.</li><li>Memastikan warna pada desain sesuai dengan selera kebanyakan konsumen.</li><li>Membuat skala perbandingan tertentu atau membuat desain gambar miniatur produk.</li><li>Menentukan biaya yang diperlukan untuk penentuan penghitungan harga jual</li></ol>Prinsip desain prototipe harmonisasi ditunjukkan nomor……",
+      "opsi": [
+        "1), 2), dan 3)",
+        "1), 3) dan 4)",
+        "2), 3), dan 4)",
+        "2), 3), dan 5)",
+        "3), 4), dan 5)"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut.<br><ol><li>Membuat penampakan garis yang tidak terputus melalui pergerakan berirama.</li><li>Memperhatikan dimensi ukuran panjang suatu bidang untuk ukuran persegi</li><li>Membentuk peralihan gradasi bentuk dari objek yang besar ke kecil</li><li>Menentukan biaya yang diperlukan untuk penentuan penghitungan harga jual</li><li>Membuat pergerakan yang memancar dari titik pusat</li></ol>Prinsip repetisi irama dalam perencanaan pratotipe produk ditunjukkan nomor",
+      "opsi": [
+        "1), 2), dan 3)",
+        "1), 3) dan 5)",
+        "2), 3) dan 4)",
+        "2), 3), dan 5)",
+        "3), 4), dan 5)"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Proses identifikasi dengan mengkaji latar belakang calon konsumen dari catatan kebiasaan perilaku sosial, kegemaran, ataupun kearifan lokal dari sebuah komunitas calon konsumen untuk menemukan ide tentang prototipe yang akan dibuat merupakan penggalian informasi terhadap kebutuhan pengguna dengan cara……",
+      "opsi": [
+        "observasi pasar",
+        "wawancara kepada konsumen",
+        "identifikasi kebutuhan pelanggan",
+        "pembuatan rancangan produk",
+        "penelusuran dokumen literasi"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Pengamatan langsung terhadap komunitas calon konsumen yang dilakukan secara langsung untuk mendapatkan data yang lebih akurat merupakan penggalian informasi terhadap kebutuhan pengguna dengan cara…..",
+      "opsi": [
+        "pengamatan langsung",
+        "wawancara pengguna produk",
+        "penelusuran dokumen literasi",
+        "rancangan desain kemasan",
+        "penelusuran dokumen literani"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Pemilihan beberapa orang andal yang memiliki kemampuan untut mencintakan prototipe dengan cepin dan berfungsi dengan baik sehingas ketika prototipe berhasil diciptakan orang tersebut dapat langsung mentransfer pengalamannya kepada pekerja produksi massal merupakan pengembangan pembuatan prototipe yaitu…..",
+      "opsi": [
+        "pembentukan tim pretotipe",
+        "pembuatan rancangan kemasan",
+        "pengerjaan rancangan produk",
+        "penyampaian informasi konsumen",
+        "pendokumentasian gagasan pengembangan"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Proses pembuatan prototipe dapat dipastikan tidak dilakukan sekali jadi Proses yang panjang dalam pembuatan prototipe terus dilakukan berulang-ulang oleh tim kerja hingga didapatkan bentuk yang sempurna sesuai dengan rancangan yang diinginkan merupakan fungsi penting terwujudnya prototipe, yaitu……",
+      "opsi": [
+        "penyempurnaan sebuah produk",
+        "pengujian sebuah gagasan",
+        "peninjauan identifikasi produk",
+        "pendeskripsian produk",
+        "pengujian keseriusan ide produk"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Terwujudnya prototipe sesuai dengan rancangan memberikan bukti bahwa gagasan seseorang bukan hanya sebatas khayalan atau angan-angan, melainkan sesuatu yang dapat diwujudkan. Hal tersebut merupakan fungsi penting terwujudnya prototipe, yaitu…..",
+      "opsi": [
+        "alat penguji sebuah gagasan",
+        "alat pengendalian",
+        "alat bantu identifikasi produk",
+        "perangkat pengawasan",
+        "alat bantu mendiskripsikan produk"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Prototipe yang sudah berhasil diproduksi dalam skala tertentu dapat dijadikan hadiah untuk pembelian produk lain yang sudah memiliki pangsa pasar yang jelas merupakan metode pengelompokan penilaian tenaga ahli, yaitu……",
+      "opsi": [
+        "opini dari tim ahli",
+        "demonstrasi produk",
+        "prototipe berupa subsistem",
+        "promosi penyertaan produk",
+        "prototipe virtual atau fisik"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut.<br><ol><li>Bahan baku mentah.</li><li>Bagian poduk yang dibeli.</li><li>Barang dalam proses.</li><li>Bahan baku pendukung</li><li>Bahan baku tidak langsung</li></ol>Jenis persediaan bahan baku untuk produksi ditunjukkan nomor",
+      "opsi": [
+        "1), 2), dan 3)",
+        "1), 3), dan 4)",
+        "2), 3), dan 4)",
+        "2), 3), dan 5)",
+        "3), 4), dan 5)"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut<br><ol><li>Pembelian dilakukan dengan teliti untuk meminimalkan terjadinya kekurangan selama proses produksi</li><li>Bagian produksi melakukan permintaaan bahan baku.</li><li>Permintaan dan pengeluaran dimulai dari bagian produksi</li><li>Bagian gudang membuat bukti permintaan barang untuk diserahkan kepada bagian produksi.</li><li>Bagian gudang mengawasi jumlah keluar masuknya bahan baku.</li></ol>Prosedur pemakaian bahan baku ditunjukkan nomor",
+      "opsi": [
+        "1), 2), dan 3)",
+        "1), 3). dan 4)",
+        "2), 3), dan 4)",
+        "2), 3), dan 5)",
+        "3), 4) dan 5)"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikan beberapa pernyataan berikut<br><ol><li>Pengeluaran untuk membeli bahan baku utama produksi.</li><li>Pengeluaran untuk membeli mesin dan perlengkapan produksi</li><li>Pengeluaran untuk membeli bahan-bahan penunjang proses produksi.</li><li>Pengeluaran untuk membayar tenaga kerja perusahaan yang tidak terlibat langsung dalam proses produksi</li><li>Pengeluaran yang dihitung dengan mengakumulasikan penyusutan nilai manfaat aset tetap.</li></ol>Jenis pengeluaran produksi tidak langsung ditunjukkan nemor",
+      "opsi": [
+        "1) 2) dan 3)",
+        "1), 3) dan 4)",
+        "2), 3) dan 4)",
+        "2), 3), dan 5)",
+        "3), 4), dan 5)"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "PT Komala Jaya bergerak di bidang jasa percetakan. Pada bulan Februari 2020 mereka mendapat pesanan suvenir berupa mug untuk acara pesta ulang tahun sebanyak 2.000 buah dengan nomor pesanan No 235 Biaya bahan baku sebesar Rp7.250.000,00, biaya tenaga kerja langsung Rp6.750.000,00, serta BOP yang dibebankan Rp3 625.000,00 PT Komala Jaya menghendaki laba dari pesanan No 235 sebanyak 30% dari harga pokok produksi. Berdasarkan data tersebut, harga jual produk pesanan No. 235 adalah…...",
+      "opsi": [
+        "Rp7.250 000,00",
+        "Rp14.000.000,00",
+        "Rp17.625.000.00",
+        "Rp22.912 500.00",
+        "Rp25.203 200,00"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Indoprint bergerak di bidang jasa percetakan undangan Pada bulan Maret 2020 mendapat pesanan undangan pernikahan sebanyak 1.000 lembar dengan nomor pesanan No. 315. Biaya bahan baku adalah sebesar Rp2.800.000,00, biaya tenaga kerja langsung Rp1.680.000,00, BOP sesungguhnya Rp1.344.000,00, dan BOP yang dibebankan Rp1.400.000.00 Berdasarkan data tersebut, jumlah harga pokok produksi pesanan No. 315 adalah……",
+      "opsi": [
+        "Rp4.480.000.00",
+        "Rp5.824.000,00",
+        "Rp5.880.000.00",
+        "Rp7.224.000.00",
+        "Rp9.391.000.00"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Mawar Melati bergerak di bidang jasa percetakan. Pada bulan Maret 2020 mendapat pesanan kalender dinding sebanyak 5.000 eksemplar dengan nomor pesanan No 320 Biaya bahan baku adalah sebesar Rp26.500.000.00 biaya tenaga kerja langsung Rp16 500 000.00 BOP sesungguhnya Rp21 560.000,00, dan BOP yang dibebankan Rp21.750.000.00 Berdasarkan data tersebut, jumlah harga pokok produksi pesanan No. 320 adalah…..",
+      "opsi": [
+        "Rp43.000.000,00",
+        "Rp64 500.000,00",
+        "Rp64.750.000,00",
+        "Rp77.700.000,00",
+        "Rp85.470.000,00"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Pengeluaran untuk menggaji tenaga kerja atas pekerjaannya dalam membuat produk disebut…..",
+      "opsi": [
+        "Biaya bahan baku",
+        "Biaya bahan penolong",
+        "Biaya tenaga kerja",
+        "Biaya asuransi",
+        "Biaya untuk departemen pendukung"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Tenaga kerja yang terlibat langsung dalam proses produksi atau pembuatan produk disebut…..",
+      "opsi": [
+        "Tenaga kerja langsung",
+        "Tenaga kerja tidak langsung",
+        "Biaya produksi produksi tidak langsung",
+        "Biaya bahan penolong",
+        "Biaya reparasi"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Bahan dasar yang digunakan untuk menghasilkan suatu produk adalah……",
+      "opsi": [
+        "Biaya tenaga kerja",
+        "Biaya bahan baku",
+        "Biaya tenaga kerja tidak langsung",
+        "Biaya asuransi",
+        "Biaya reparasi"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Tenaga yang terlibat dalam proses pembuatan produk adalah…..",
+      "opsi": [
+        "Tenaga kerja nonproduksi",
+        "Tenaga kerja tidak langsung",
+        "Tenaga kerja di departemen produksi",
+        "Biaya bahan baku",
+        "Biaya bahan penolong"
       ],
       "jawaban": "C"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "PT Maju Jaya adalah sebuah perusahaan manufaktur yang bergerak di bidang pembuatan pakaian jadi. Menjelang musim liburan akhir tahun, divisi pemasaran memprediksi adanya lonjakan permintaan jaket musim dingin hingga 150% dari bulan biasanya. Namun, kapasitas mesin jahit yang tersedia saat ini terbatas, pasokan bahan baku kain fleece sedang mengalami hambatan distribusi global, dan perusahaan harus menjaga efisiensi biaya agar harga jual tetap kompetitif di pasar. Jika kepala produksi hanya mendefinisikan perencanaan produksi sekadar \"kegiatan membuat jadwal kapan barang mulai dijahit\", perusahaan berisiko mengalami kerugian besar akibat penumpukan biaya. Berdasarkan kasus di atas, uraikan <b>pengertian perencanaan produksi!</b>"
+      "pertanyaan": "Jelaskan pengertian prototipe dengan benar!"
     },
     {
-      "pertanyaan": "Proses produksi barang dan jasa yang dihasilkan bergantung pada jenis produksi yang dilakukan. <b>Sebutkan 6 jenis produksi tersebut</b>!"
+      "pertanyaan": "Perencanaan produksi merupakan kegiatan yang tidak boleh dilewatkan ketika akan memulai suatu bisnis atau usaha. Jelaskan tujuan perencanaan produksi secara detail!"
     },
     {
-      "pertanyaan": "Berikan pendapatmu mengenai Usaha Bersama bergerak dalam bidang produksi buku block note. Perusahaan perlu memiliki persediaan block note yang cukup karena sering dipesan secara mendadak oleh konsumen.<br><br>1. Pada proses produksi tersebut, usaha Bersama Barokah menggunakan data sebagai berikut.<br><br><blockquote><table border='1' cellpadding='5' cellspacing='0' style='border-collapse: collapse;'><tr><td>Permintaan tahunan block note</td><td>3.000 unit</td></tr><tr><td>Biaya pemesanan untuk setiap pesanan</td><td>Rp 500.000</td></tr><tr><td>Biaya penyimpanan per unit, per tahun</td><td>Rp 50.000</td></tr></table></blockquote><br>2. Produksi tersebut telah melewati satu siklus periode tahun dengan data tambahan sebagai berikut.<br><br><blockquote><table border='1' cellpadding='5' cellspacing='0' style='border-collapse: collapse;'><tr><td>Biaya produksi periode akhir tahun</td><td>Rp 2.000.000</td></tr><tr><td>Biaya produksi rata-rata dalam satu tahun</td><td>Rp 1.500.000</td></tr><tr><td>Biaya rata-rata saluran distribusi dalam satu tahun</td><td>Rp 500.000</td></tr></table></blockquote><br>Berdasarkan data tersebut, <b>berapakah nilai <i>Economic Order Quantity</i> (EOQ) untuk block note tersebut</b>?"
+      "pertanyaan": "Sebutkan tahapan mendesain prototipe dengan benar!"
     },
     {
-      "pertanyaan": "Usaha Bersama bergerak dalam bidang produksi buku block note. Perusahaan perlu memiliki persediaan block note yang cukup karena sering dipesan secara mendadak oleh konsumen.<br><br>1. Pada proses produksi tersebut, usaha Bersama Barokah menggunakan data sebagai berikut.<br><br><blockquote><table border='1' cellpadding='5' cellspacing='0' style='border-collapse: collapse;'><tr><td>Permintaan tahunan block note</td><td>3.000 unit</td></tr><tr><td>Biaya pemesanan untuk setiap pesanan</td><td>Rp 500.000</td></tr><tr><td>Biaya penyimpanan per unit, per tahun</td><td>Rp 50.000</td></tr></table></blockquote><br>2. Produksi tersebut telah melewati satu siklus periode tahun dengan data tambahan sebagai berikut.<br><br><blockquote><table border='1' cellpadding='5' cellspacing='0' style='border-collapse: collapse;'><tr><td>Biaya produksi periode akhir tahun</td><td>Rp 2.000.000</td></tr><tr><td>Biaya produksi rata-rata dalam satu tahun</td><td>Rp 1.500.000</td></tr><tr><td>Biaya rata-rata saluran distribusi dalam satu tahun</td><td>Rp 500.000</td></tr></table></blockquote><br>Berdasarkan data tersebut, <b>berapakah kali harus dilakukan produksi dalam setahun</b>?"
+      "pertanyaan": "Sari Jahe membuka usaha di bidang minuman kesehatan yang memproduksi peremn jahe.<br>Berikut data tenaga kerja atau tenaga kerja bulan Desember 2023<br><ul><li>Memperkerjakan tenaga kerja langsung untuk produk jenis A selama 60 jam, produk jenis B selama 180 jam, dan produk jenis C selama 240 jam dengan tarif Rp 10.000 per jam</li><li>Memperkerjakan tenaga kerja tidak langsung produk jenis A selama 30 jam, produk jenis B selama 60 jam, dan produk jenis C selama 90 jam dengan tarif Rp 8000 per jam.</li></ul>Berdasarkan data tersebut, hitunglah:<br>a. Biaya tenaga kerja langsung<br>b. Biaya tenaga kerja tidak langsung"
     },
     {
-      "pertanyaan": "Usaha Bersama Barokah bergerak dalam bidang produksi buku block note. Perusahaan perlu memiliki persediaan block note yang cukup karena sering dipesan secara mendadak oleh konsumen.<br><br>1. Pada proses produksi tersebut, usaha Bersama Barokah menggunakan data sebagai berikut.<br><br><blockquote><table border='1' cellpadding='5' cellspacing='0' style='border-collapse: collapse;'><tr><td>Permintaan tahunan block note</td><td>3.000 unit</td></tr><tr><td>Biaya pemesanan untuk setiap pesanan</td><td>Rp 500.000</td></tr><tr><td>Biaya penyimpanan per unit, per tahun</td><td>Rp 50.000</td></tr></table></blockquote><br>2. Produksi tersebut telah melewati satu siklus periode tahun dengan data tambahan sebagai berikut.<br><br><blockquote><table border='1' cellpadding='5' cellspacing='0' style='border-collapse: collapse;'><tr><td>Biaya produksi periode akhir tahun</td><td>Rp 2.000.000</td></tr><tr><td>Biaya produksi rata-rata dalam satu tahun</td><td>Rp 1.500.000</td></tr><tr><td>Biaya rata-rata saluran distribusi dalam satu tahun</td><td>Rp 500.000</td></tr></table></blockquote><br>Berdasarkan data tersebut, <b>berapakah <i>Economic Production Quantity</i> (EPQ) pada proses produksinya</b>?"
+      "pertanyaan": "Berikan pendapatmu mengenai 5 pembuatan prototipe yang sesuai dengan jurusanmu!"
     }
   ]
 }
