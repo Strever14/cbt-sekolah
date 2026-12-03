@@ -111,7 +111,7 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Tentukan nilai dari $\\sum_{k=3}^{4} (k^2 - 1)$ adalah…",
+      "pertanyaan": "Tentukan nilai dari $\\displaystyle\\sum_{k=3}^{4} (k^2 - 1)$ adalah…",
       "opsi": [
         "22",
         "23",
