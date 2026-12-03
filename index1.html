@@ -505,7 +505,7 @@
         const mapel = localStorage.getItem("mapel") || "";
         const tingkatan = localStorage.getItem("tingkatan") || "";
         
-        let resSoal = await fetch(`../soal/${tingkatan}/${mapel}.json`);
+        let resSoal = await fetch(`../cbt-sekolah/soal/${tingkatan}/${mapel}.json`);
         let data = await resSoal.json();
 
         let formattedSubject = mapel.replace("_", " ").toUpperCase();
