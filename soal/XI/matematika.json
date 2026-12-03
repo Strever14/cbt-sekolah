@@ -1,7 +1,128 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Nilai dari $8^{\\frac{2}{3}} + 25^{\\frac{3}{2}} - \\left( \\frac{1}{81} \\right)^{-\\frac{3}{4}}$ adalah ...",
+      "pertanyaan": "Nilai dari $16^{\\frac{2}{4}} + 49^{\\frac{1}{2}} - 216^{\\frac{2}{3}}$ adalah ...",
+      "opsi": [
+        "-29",
+        "-25",
+        "25",
+        "29",
+        "47"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Nilai dari $^2\\log 4 \\cdot {}^4\\log 16$ adalah ...",
+      "opsi": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Diketahui $A = \\begin{pmatrix} 1 & 0 \\\\ 2 & 3 \\end{pmatrix}$, $B = \\begin{pmatrix} 1 & -2 \\\\ 3 & 2 \\end{pmatrix}$, dan $C = \\begin{pmatrix} -2 & 5 \\\\ 0 & 3 \\end{pmatrix}$. Matriks $2A + B - C = ...$",
+      "opsi": [
+        "$\\begin{pmatrix} 7 & 5 \\\\ 5 & 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 7 & -5 \\\\ 5 & 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -7 & 7 \\\\ -5 & 5 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 5 & -7 \\\\ 7 & 5 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 7 & -7 \\\\ 5 & 5 \\end{pmatrix}$"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Jika matriks $Q = \\begin{pmatrix} 5 & -4 \\\\ -2 & 2 \\end{pmatrix}$, maka invers dari matriks $Q$ adalah ...",
+      "opsi": [
+        "$\\begin{pmatrix} 1 & 2 \\\\ 1 & \\frac{5}{2} \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & \\frac{5}{2} \\\\ 1 & 2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 & \\frac{5}{2} \\\\ 1 & 1 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 & 1 \\\\ \\frac{5}{2} & 1 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & 1 \\\\ \\frac{5}{2} & 2 \\end{pmatrix}$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Determinan dari matriks $\\begin{pmatrix} 2 & 1 & 0 \\\\ 3 & 2 & 1 \\\\ 5 & 0 & 0 \\end{pmatrix}$, adalah ....",
+      "opsi": [
+        "5",
+        "8",
+        "15",
+        "24",
+        "28"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Tentukan himpunan penyelesaian dari $\\begin{cases} 3x + y = 5 \\\\ 2x - y = 10 \\end{cases}$ adalah ...",
+      "opsi": [
+        "$\\{3, -4\\}$",
+        "$\\{3, 4\\}$",
+        "$\\{3, -5\\}$",
+        "$\\{4, -4\\}$",
+        "$\\{4, -5\\}$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "$5, -11, 17, -23, 29, -35, ...$ dua angka berikutnya adalah...",
+      "opsi": [
+        "$40, -47$",
+        "$41, 47$",
+        "$41, -47$",
+        "$40, 47$",
+        "$-41, -47$"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "$4, 8, 16, 32, 64, 128, ...$ 3 angka berikutnya adalah...",
+      "opsi": [
+        "$255, 510, 1.023$",
+        "$256, 512, 1.024$",
+        "$256, 512, 1.025$",
+        "$256, 512, 1.026$",
+        "$255, 510, 1.025$"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "$1, 5, 5, 3, 9, 1, 13, ...$ dua angka berikutnya adalah ...",
+      "opsi": [
+        "$-1, 17$",
+        "$1, 17$",
+        "$1, 18$",
+        "$-1, 18$",
+        "$-1, 20$"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Tentukan hasil dari suku ke-50 jika suatu barisan yang memiliki pola $U_n = 2n^2 - 5n$ adalah ...",
+      "opsi": [
+        "4.750",
+        "4.850",
+        "4.950",
+        "6.000",
+        "7.000"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Tentukan nilai dari $\\sum_{k=3}^{4} (k^2 - 1)$ adalah…",
+      "opsi": [
+        "22",
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Suku ke-20 dari barisan aritmatika $7, 12, 17, 22, 27$ adalah...",
       "opsi": [
         "102",
         "103",
@@ -12,282 +133,164 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Bentuk sederhana dari $2\\sqrt{48} + \\sqrt{75} + 2\\sqrt{243} - 3\\sqrt{147}$ adalah...",
+      "pertanyaan": "Diketahui barisan aritmatika $100, 95, 90, 85, ..., -320$. Banyak suku barisan tersebut adalah...",
       "opsi": [
-        "$10\\sqrt{3}$",
-        "$12\\sqrt{3}$",
-        "$-10\\sqrt{3}$",
-        "$10\\sqrt{2}$",
-        "$-10\\sqrt{2}$"
+        "84",
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Suku ke-4 = $15$ dan suku ke-12 = $47$. Tentukan suku ke-75 dari barisan aritmatika tersebut ...",
+      "opsi": [
+        "296",
+        "297",
+        "298",
+        "299",
+        "300"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Tentukan nilai $p$ dari persamaan $2 + 2(p + 3) = 12$ adalah ...",
+      "opsi": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Diketahui nilai deret aritmatika dari $1 + 5 + 9 + 13 + ...$ (sampai 20 suku) adalah ...",
+      "opsi": [
+        "700",
+        "750",
+        "770",
+        "780",
+        "800"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Tentukan nilai deret aritmatika dari $2 + 8 + 14 + 20 + ...$ (sampai 25 suku) adalah ...",
+      "opsi": [
+        "1.850",
+        "1.855",
+        "1.860",
+        "1.875",
+        "1.890"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Bentuk sederhana dari pecahan $\\frac{2\\sqrt{3}}{2\\sqrt{6} + 3\\sqrt{2}}$ adalah ...",
+      "pertanyaan": "Tentukan nilai deret aritmatika dari $3 + 10 + 17 + 24 + 31 + ... + 262$ adalah ...",
       "opsi": [
-        "$2\\sqrt{2} - \\sqrt{6}$",
-        "$2\\sqrt{2} - 6$",
-        "$2\\sqrt{2} + \\sqrt{6}$",
-        "$\\sqrt{2} - \\sqrt{6}$",
-        "$\\sqrt{2} + \\sqrt{6}$"
+        "5.032",
+        "5.035",
+        "5.037",
+        "5.038",
+        "5.040"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Rumus suku ke-n dari barisan geometri $3, 12, 48, 192, 768, ...$ adalah...",
+      "opsi": [
+        "$U_n = 3 \\cdot 4^{n-1}$",
+        "$U_n = 3 \\cdot 5^{n-1}$",
+        "$U_n = 3 \\cdot 6^{n-1}$",
+        "$U_n = 3 \\cdot 7^{n-1}$",
+        "$U_n = 3 \\cdot 8^{n-1}$"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Nilai dari $2\\log 24 - 2\\log 15 + 2\\log 30 - 2\\log 6$ adalah ...",
+      "pertanyaan": "Rumus suku ke-n dan suku ke-8 dari barisan geometri $1, 4, 16, 64, ...$ adalah...",
+      "opsi": [
+        "16.384",
+        "16.385",
+        "16.390",
+        "16.400",
+        "16.500"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Diketahui suatu barisan geometri suku ke-6 adalah $96$ dan suku ke-9 adalah $768$, suku ke-12 adalah...",
+      "opsi": [
+        "6130",
+        "6134",
+        "6140",
+        "6144",
+        "6145"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Diketahui suatu barisan geometri $3, 12, 48, 192, ...$ tentukan rasio dari barisan geometri tersebut adalah ...",
       "opsi": [
         "3",
         "4",
+        "-4",
         "5",
-        "6",
-        "7"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika log 2 = p dan log 5 = q, tentukan nilai log 50 adalah ...",
-      "opsi": [
-        "p + q",
-        "p + 2q",
-        "p - q",
-        "p - 2q",
-        "p + 3q"
+        "6"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Tentukan Himpunan Penyelesaian dari pertidaksamaan $-2 - 3x < 2x - 22$ adalah ...",
+      "pertanyaan": "Diketahui deret geometri $24 + 12 + 6 + 3 + ...$ Rasio deret geometri tersebut adalah...",
       "opsi": [
-        "$HP: \\{x | x > 4\\}$",
-        "$HP: \\{x | x < 4\\}$",
-        "$HP: \\{x | x > -4\\}$",
-        "$HP: \\{x | x < -4\\}$",
-        "$HP: \\{x | x \\leq 4\\}$"
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{5}$",
+        "$\\frac{1}{6}$"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Akar-akar persamaan kuadrat $4x^{2} + 4x - 3 = 0$ adalah ...",
+      "pertanyaan": "Diketahui jumlah dari deret geometri $1 + 2 + 4 + 8 + ...$ (sampai 8 suku) adalah ...",
       "opsi": [
-        "$x = \\frac{1}{2}$ atau $x = -\\frac{3}{2}$",
-        "$x = \\frac{1}{2}$ atau $x = \\frac{3}{2}$",
-        "$x = -\\frac{1}{2}$ atau $x = -\\frac{3}{2}$",
-        "$x = \\frac{1}{2}$ atau $x = -\\frac{2}{3}$",
-        "$x = -\\frac{1}{2}$ atau $x = -\\frac{2}{3}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Seorang pekerja bangunan membeli 2 kaleng cat dan 3 kuas seharga Rp 101.500,00. Esok harinya pekerjaan itu membeli 1 kaleng cat dan 2 kuas yang sama seharga Rp 53.500,00. Harga 1 kaleng cat dan 1 kuas adalah ...",
-      "opsi": [
-        "Rp 46.000,00",
-        "Rp 48.000,00",
-        "Rp 49.000,00",
-        "Rp 51.000,00",
-        "Rp 53.000,00"
+        "260",
+        "255",
+        "254",
+        "253",
+        "252"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Jika $x_{1}$ dan $x_{2}$ akar-akar dari persamaan $x^{2} + 2x - 3 = 0$, tentukanlah $x_{1} \\cdot x_{2}$ adalah ...",
+      "pertanyaan": "Diketahui jumlah dari deret geometri $5 - 15 + 45 - 135 + ...$ (sampai 8 suku) adalah ...",
       "opsi": [
-        "-2",
-        "-3",
-        "-4",
-        "-5",
-        "-6"
+        "-8000",
+        "-8200",
+        "-8400",
+        "-8500",
+        "-9000"
       ],
       "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tentukan persamaan kuadrat yang akar-akarnya dari $x_{1} = -2$ dan $x_{2} = 5$",
-      "opsi": [
-        "$x^{2} - 3x - 10 = 0$",
-        "$x^{2} + 3x - 10 = 0$",
-        "$x^{2} - 3x + 10 = 0$",
-        "$x^{2} + 3x + 10 = 0$",
-        "$x^{2} - 2x + 10 = 0$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Diketahui matriks $R = \\begin{pmatrix} 2 & 0 & -4 \\\\ -4 & 3 & 8 \\\\ 1 & -5 & 3 \\end{pmatrix}$. Tentukan elemen baris ke-2 dan kolom ke-3 adalah ...",
-      "opsi": [
-        "-4",
-        "-5",
-        "1",
-        "3",
-        "8"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Diketahui A = $\\begin{pmatrix} 3 & 1 \\\\ 3 & 4 \\end{pmatrix}$ dan B = $\\begin{pmatrix} 2 & 3 & -1 \\\\ -4 & 2 & 4 \\end{pmatrix}$. Hasil dari A x B adalah ...",
-      "opsi": [
-        "$\\begin{pmatrix} 2 & 11 & 1 \\\\ -10 & 17 & 13 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 0 & -8 & 2 \\\\ -10 & 17 & 13 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 0 & 8 & 2 \\\\ 10 & 17 & 13 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 8 & -4 & -6 \\\\ 10 & 1 & 13 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 8 & 4 & -6 \\\\ 19 & 1 & 13 \\end{pmatrix}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Diketahui matriks A = $\\begin{pmatrix} -2 & 3 \\\\ 1 & 5 \\end{pmatrix}$, B = $\\begin{pmatrix} 4 & -2 \\\\ 3 & -1 \\end{pmatrix}$, dan C = $\\begin{pmatrix} 6 & 4 \\\\ 3 & -1 \\end{pmatrix}$. Matriks 3A + 2B - 2C = ...",
-      "opsi": [
-        "$\\begin{pmatrix} -10 & -3 \\\\ 3 & 15 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -10 & 3 \\\\ -3 & 15 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -8 & -3 \\\\ -3 & 14 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -8 & -3 \\\\ 3 & 15 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -8 & 3 \\\\ 3 & 15 \\end{pmatrix}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika diketahui matriks A = $\\begin{pmatrix} 2 & -1 & 3 \\\\ -4 & 2 & 0 \\end{pmatrix}$ dan B = $\\begin{pmatrix} 1 & -1 \\\\ 3 & -2 \\\\ -1 & 2 \\end{pmatrix}$ maka matriks A.B adalah ...",
-      "opsi": [
-        "$\\begin{pmatrix} -2 & 2 \\\\ 6 & 0 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 1 & -1 \\\\ 3 & -2 \\\\ -1 & 2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -4 & 6 \\\\ 2 & 0 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 2 & 4 \\\\ -3 & -4 \\\\ -3 & 0 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 2 & -3 & -3 \\\\ 4 & -4 & 0 \\end{pmatrix}$"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Determinan dari matriks $T = \\begin{pmatrix} -7 & 5 \\\\ 3 & -2 \\end{pmatrix}$ adalah ...",
-      "opsi": [
-        "-2",
-        "-1",
-        "0",
-        "1",
-        "2"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Nilai $I_{1}$ dan $I_{2}$ pada persamaan matriks $\\begin{pmatrix} 2 & 1 \\\\ 1 & -3 \\end{pmatrix}\\begin{pmatrix} I_{1} \\\\ I_{2} \\end{pmatrix} = \\begin{pmatrix} 13 \\\\ -4 \\end{pmatrix}$ berturut-turut adalah ...",
-      "opsi": [
-        "3 dan 5",
-        "23 dan -2",
-        "5 dan 3",
-        "7 dan -1",
-        "9 dan 4"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Determinan dari matriks $\\begin{pmatrix} 2 & 6 & 1 \\\\ -4 & 8 & 3 \\\\ 7 & 3 & -5 \\end{pmatrix}$ adalah ...",
-      "opsi": [
-        "-160",
-        "-126",
-        "72",
-        "98",
-        "124"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Nilai a, b, c, dan d berturut-turut yang memenuhi persamaan $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} + \\begin{pmatrix} 2 & 1 \\\\ -3 & -1 \\end{pmatrix} = \\begin{pmatrix} -3 & -6 \\\\ 1 & 2 \\end{pmatrix}$ adalah ...",
-      "opsi": [
-        "-5, -7, 4 dan 3",
-        "-5, 1, 3 dan 2",
-        "-1, -7, 2 dan 3",
-        "5, 3, 9, dan 15",
-        "-15, -9, 5 dan 3"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Diketahui A = $\\begin{pmatrix} 1 & -1 \\\\ 2 & 2 \\end{pmatrix}$ dan B = $\\begin{pmatrix} 1 & 1 \\\\ 4 & -2 \\end{pmatrix}$, maka $(A + B)^{2} = \\ldots$",
-      "opsi": [
-        "$\\begin{pmatrix} 2 & 3 \\\\ 0 & 2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & 0 \\\\ 12 & 0 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & 3 \\\\ 12 & 8 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 0 & 4 \\\\ 0 & 12 \\end{pmatrix}$"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tentukan invers dari matriks P = $\\begin{pmatrix} 7 & 2 \\\\ 3 & 1 \\end{pmatrix}$ adalah ...",
-      "opsi": [
-        "$\\begin{pmatrix} 1 & -2 \\\\ -3 & 7 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -1 & 7 \\\\ 3 & -2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 1 & 2 \\\\ 3 & 7 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 1 & -2 \\\\ 3 & 7 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 7 & 2 \\\\ -3 & -1 \\end{pmatrix}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Invers dari matriks A adalah $A^{-1}$ jika A = $\\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix}$. Tentukan matriks $(A^{-1})^{T}$ adalah ...",
-      "opsi": [
-        "$\\begin{pmatrix} -7 & 5 \\\\ 3 & -2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -7 & -5 \\\\ 3 & -2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -7 & 5 \\\\ 3 & 2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 7 & 5 \\\\ 3 & -2 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 7 & 5 \\\\ 3 & 2 \\end{pmatrix}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika $3Q - \\begin{pmatrix} 2 & 1 \\\\ -5 & 3 \\end{pmatrix} = \\begin{pmatrix} 4 & 11 \\\\ 14 & 6 \\end{pmatrix}$ maka Q adalah ...",
-      "opsi": [
-        "$\\begin{pmatrix} 2 & 4 \\\\ 3 & 3 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & 2 \\\\ 3 & 3 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 6 & 12 \\\\ 9 & 9 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 16 & 8 \\\\ 3 & 3 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -2 & 4 \\\\ -3 & 1 \\end{pmatrix}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika $\\begin{pmatrix} 0 & -2 \\\\ 4 & 8 \\end{pmatrix} - 2x = \\begin{pmatrix} 2 & -4 \\\\ -10 & 6 \\end{pmatrix}$ maka X adalah ...",
-      "opsi": [
-        "$\\begin{pmatrix} 1 & -1 \\\\ 1 & 7 \\end{pmatrix}$",
-        "$\\begin{pmatrix} -1 & 1 \\\\ 7 & 1 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 1 & 7 \\\\ -1 & 1 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 1 & -2 \\\\ 1 & 7 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 1 & 1 \\\\ 1 & -7 \\end{pmatrix}$"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Sistem persamaan $\\begin{cases} 4x - 5y = -2 \\\\ -3x + 4y = 4 \\end{cases}$ jika dibuat dalam bentuk matriks menjadi ....",
-      "opsi": [
-        "$\\begin{pmatrix} 4 & -5 \\\\ -3 & 4 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ 4 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & -5 \\\\ -3 & -4 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ 4 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & 5 \\\\ -3 & 4 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ 4 \\end{pmatrix}$",
-        "$\\begin{pmatrix} 4 & -5 \\\\ -3 & 4 \\end{pmatrix}\\begin{pmatrix} -2 \\\\ -4 \\end{pmatrix} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}$",
-        "$\\begin{pmatrix} -4 & -5 \\\\ -3 & 4 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ 4 \\end{pmatrix}$"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Diketahui matriks A = $\\begin{pmatrix} 2a & 5 \\\\ 7 & 8 \\end{pmatrix}$ dan B = $\\begin{pmatrix} 10 & 7 \\\\ 5 & \\frac{1}{2}b \\end{pmatrix}$. Jika A = $B^{t}$ maka nilai a - 2b = ...",
-      "opsi": [
-        "-8",
-        "-9",
-        "-20",
-        "-27",
-        "-29"
-      ],
-      "jawaban": "D"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Tentukan himpunan penyelesaian dari pertidaksamaan $\\frac{2x - 3}{5} \\leq \\frac{12 + x}{2}$ adalah ..."
+      "pertanyaan": "Tentukan rumus suku ke-$n$ dan suku ke-75 dari barisan aritmatika $-5, -1, 3, 7, 11, ...$ adalah .."
     },
     {
-      "pertanyaan": "Tentukan nilai SPLDV dari $\\begin{cases} 2x - y = -14 \\\\ 3x + 4y = 1 \\end{cases}$, dengan menggunakan cara invers adalah ..."
+      "pertanyaan": "Tentukan nilai dari deret aritmatika dari $1 + 5 + 9 + 13 + ...$ (sampai 75 suku) adalah ..."
     },
     {
-      "pertanyaan": "Tentukan nilai x dari matriks $2x + \\begin{pmatrix} 0 & 4 & 3 \\\\ -2 & 0 & -5 \\\\ 8 & -2 & 4 \\end{pmatrix} = \\begin{pmatrix} -4 & -6 & 7 \\\\ 2 & -6 & 4 \\\\ 0 & 2 & -2 \\end{pmatrix}$"
+      "pertanyaan": "Tentukan rumus suku ke-$n$ dan suku ke-10 dari barisan geometri $\\frac{1}{5}, 1, 5, 25, 125, \\dots$ adalah..."
     },
     {
-      "pertanyaan": "Diketahui A = $\\begin{pmatrix} 2 & -5 \\\\ -5 & 12 \\end{pmatrix}$ dan B = $\\begin{pmatrix} 1 & -2 \\\\ -1 & 1 \\end{pmatrix}$, tentukanlah:<br><br>A. $(A^{T} \\cdot B)^{-1}$<br>B. $(2B - 3A)^{T}$"
+      "pertanyaan": "Tentukan rasio dan suku pertama barisan geometri dari suku ke-4 = $81$ dan suku ke-6 = $729$ adalah ..."
+    },
+    {
+      "pertanyaan": "Tentukan nilai dari deret geometri dari $54 + 18 + 6 + 2 + ...$ (sampai 9 suku) adalah..."
     }
   ]
 }
