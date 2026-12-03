@@ -1,117 +1,128 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Fungsi utama dari Microsoft Word adalah ....",
+      "pertanyaan": "Fungsi utama mail merge adalah…",
       "opsi": [
-        "Mendesain lembar presentasi multimedia yang interaktif",
-        "Mengolah data angka, rumus statistik, dan grafik keuangan",
-        "Membuat, mengedit, memformat, dan mencetak dokumen teks",
-        "Mengelola basis data berskala besar dan keamanan jaringan",
-        "Mengedit video tutorial dan animasi grafis secara profesional"
+        "Membuat daftar isi yang memuat judul bab, subbab, dan nomor halaman secara otomatis",
+        "Membuat dokumen masal dengan data berbeda secara otomatis",
+        "Memberi label pada gambar atau tabel secara otomatis",
+        "Memasukkan kutipan atau sumber referensi secara otomatis",
+        "Mengatur penomoran halaman"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam proses pembuatan Mail Merge, bagian yang berisi format atau isi utama dokumen yang nantinya akan digabungkan dengan data penerima, disebut…",
+      "opsi": [
+        "Data Source",
+        "Recipients List",
+        "Main Document",
+        "Letters",
+        "Existing List"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Bagian antarmuka Microsoft Word yang berisi kumpulan tab dan perintah untuk mengatur dan mengolah dokumen disebut ....",
+      "pertanyaan": "File atau sumber yang berisi kumpulan data penerima, seperti nama, alamat dan informasi lainnya yang akan dimasukkan ke dalam dokumen utama, disebut…",
       "opsi": [
-        "Quick Access Toolbar",
-        "Document Area",
-        "Ribbon",
-        "Title Bar",
-        "Scroll Bar"
+        "Existing List",
+        "Recipients List",
+        "Data Source",
+        "Letters",
+        "Main Document"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Bagian Microsoft Word yang menampilkan nama dokumen disebut ....",
+      "pertanyaan": "Tab yang digunakan untuk mengakses fitur Mail Merge adalah…",
       "opsi": [
-        "Quick Access Toolbar",
-        "Document Area",
-        "Ribbon",
-        "Title Bar",
-        "Scroll Bar"
+        "References",
+        "Page Layout",
+        "Insert",
+        "Mailings",
+        "Review"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Tempat untuk mengetik dan mengedit dokumen disebut ....",
+      "pertanyaan": "Fitur Select Recipient pada Microsoft Word dalam proses Mail Merge berfungsi untuk...",
       "opsi": [
-        "Quick Access Toolbar",
-        "Document Area",
-        "Ribbon",
-        "Title Bar",
-        "Scroll Bar"
+        "Memasukkan kolom data ke dalam dokumen utama",
+        "Menampilkan hasil penggabungan dokumen",
+        "Menyelesaikan proses penggabungan dokumen",
+        "Mengatur format dan tampilan dokumen",
+        "Memilih atau menentukan sumber data penerima"
       ],
-      "jawaban": "B"
+      "jawaban": "E"
     },
     {
-      "pertanyaan": "Perintah Underline digunakan untuk ....",
+      "pertanyaan": "Fitur yang digunakan untuk memasukkan kolom data seperti &lt;&lt;Nama&gt;&gt;, &lt;&lt;Alamat&gt;&gt;, dan &lt;&lt;kelas&gt;&gt; ke dalam dokumen utama sesuai dengan posisi yang diinginkan disebut…",
       "opsi": [
-        "Menebalkan tulisan",
-        "Memiringkan tulisan",
-        "Memberikan garis bawah pada tulisan",
-        "Mengubah ukuran tulisan",
-        "Mengubah jenis huruf"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perintah yang digunakan untuk membuat teks menjadi rata kanan dan kiri adalah ....",
-      "opsi": [
-        "Align Left",
-        "Center",
-        "Justify",
-        "Align Right",
-        "Line Spacing"
+        "Finish & Merge",
+        "Start Mail Merge",
+        "Insert Merge Field",
+        "Select Recipient",
+        "Preview Results"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Fitur yang digunakan untuk menyalin format teks seperti warna, jenis font, ukuran, atau gaya ke teks lain adalah ....",
+      "pertanyaan": "Fitur yang digunakan untuk melihat hasil merge field menjadi isi dari masing-masing field adalah…",
       "opsi": [
-        "Copy",
-        "Format Painter",
-        "Paste",
-        "Font Style",
-        "Clear Formatting"
+        "Insert Merge Field",
+        "Start Mail Merge",
+        "Select Recipient",
+        "Preview Results",
+        "Finish & Merge"
       ],
-      "jawaban": "B"
+      "jawaban": "D"
     },
     {
-      "pertanyaan": "Perintah yang digunakan untuk mengatur jarak antarbaris dalam sebuah dokumen disebut ....",
+      "pertanyaan": "Tahap terakhir dalam proses Mail Merge, di mana dokumen utama digabungkan dengan data penerima sehingga menghasilkan banyak surat sesuai jumlah data, dilakukan dengan memilih menu…",
       "opsi": [
-        "Alignment",
-        "Line and Paragraph Spacing",
-        "Heading dan Style",
-        "Margin",
-        "Page Break"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Ctrl + Z atau Undo adalah perintah yang digunakan untuk ....",
-      "opsi": [
-        "Mengulangi perintah yang telah dibatalkan",
-        "Membatalkan tindakan atau perintah terakhir yang dilakukan",
-        "Menyimpan perubahan pada dokumen",
-        "Menyalin teks atau objek yang dipilih",
-        "Memindahkan teks atau objek ke tempat lain"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Jika ingin memulai halaman baru pada dokumen tanpa menekan tombol Enter berkali-kali, fitur yang digunakan adalah ....",
-      "opsi": [
-        "Page Break",
-        "Continuous Break",
-        "Section Break",
-        "Column Break",
-        "Line Break"
+        "Finish & Merge",
+        "Start Mail Merge",
+        "Insert Merge Field",
+        "Select Recipient",
+        "Preview Results"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Jika ingin menambahkan gambar (logo sekolah) pada cover/sampul laporan, langkah yang benar adalah ....",
+      "pertanyaan": "Berikut ini yang tidak termasuk kedalam contoh dokumen yang dapat dibuat menggunakan fitur Mail Merge adalah...",
+      "opsi": [
+        "Surat",
+        "Sertifikat",
+        "Kartu Ujian",
+        "Karya Ilmiah",
+        "Kartu Pelajar"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Pada Microsoft Word, fitur Custom Margins digunakan untuk...",
+      "opsi": [
+        "Mengatur ukuran kertas dokumen sesuai kebutuhan",
+        "Mengatur jarak batas tepi halaman secara manual, meliputi atas, bawah, kiri, kanan",
+        "Mengatur posisi halaman menjadi potrait atau landscape",
+        "Mengatur jarak antarbaris dalam paragraf",
+        "Mengatur ukuran dan jenis huruf pada dokumen"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Pada halaman cover karya ilmiah, judul laporan masih menggunakan huruf kecil semua, jenis fitur Change Case yang digunakan untuk mengubah huruf kecil menjadi huruf kapital tanpa mengetik ulang, adalah…",
+      "opsi": [
+        "Lowercase",
+        "Sentence Case",
+        "Uppercase",
+        "Capitalize Each Word",
+        "Toggle Case"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Jika ingin menambahkan gambar (logo sekolah) pada cover karya ilmiah, langkah yang benar adalah ....",
       "opsi": [
         "Home → Pictures",
         "Insert → Pictures",
@@ -122,40 +133,40 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Fitur yang digunakan untuk mengatur jarak antara tepi kertas dengan isi teks disebut ....",
+      "pertanyaan": "Dalam pembuatan halaman cover karya ilmiah, identitas anggota kelompok disusun menggunakan tabel, untuk menghilangkan garis batas pada tabel agar tidak terlihat pada hasil akhir dokumen harus menggunakan fitur…",
       "opsi": [
-        "Margin",
-        "Alignment",
-        "Line and Paragraph Spacing",
-        "Font Style",
-        "Page Break"
+        "Table Design → Borders → No Border",
+        "Page Layout → Breaks",
+        "Insert → Shapes → No Outline",
+        "Table Layout → Delete Table",
+        "Insert → Page Break"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Jika ingin mengatur ukuran kertas dokumen menjadi A4 di Microsoft Word, menu yang digunakan adalah ....",
+      "pertanyaan": "Pada bagian isi subbab, paragraf harus menggunakan perataan kanan kiri agar tampilan paragraf terlihat rapi, fitur perataan teks yang digunakan adalah...",
       "opsi": [
-        "Margins",
-        "Orientation",
-        "Size",
-        "Columns",
-        "Breaks"
+        "Align Left",
+        "Center",
+        "Align Right",
+        "Justify",
+        "Middle"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Dalam penulisan karya ilmiah, agar judul bab dan subbab muncul otomatis di daftar isi, teks tersebut harus diformat dengan…",
+      "opsi": [
+        "Change Case",
+        "Font Styles",
+        "Heading Styles",
+        "Paragraph Alignment",
+        "Text Effects"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Fitur yang digunakan untuk mengatur struktur dan tampilan teks agar dokumen rapi dan konsisten adalah ....",
-      "opsi": [
-        "Page Number",
-        "Heading dan Style",
-        "Section Break",
-        "Table of Contents",
-        "Different First Page"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Jika teks \"BAB I PENDAHULUAN\" dijadikan judul utama bab, style yang tepat adalah ....",
+      "pertanyaan": "Jika teks “BAB I PENDAHULUAN” dijadikan judul utama bab, style yang tepat adalah...",
       "opsi": [
         "Normal",
         "Heading 1",
@@ -166,81 +177,103 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Untuk masuk ke bagian Footer, pengguna dapat ....",
+      "pertanyaan": "Fitur yang digunakan untuk menampilkan daftar isi otomatis adalah ....",
       "opsi": [
-        "Klik dua kali pada bagian atas halaman",
-        "Klik dua kali pada bagian tengah halaman",
-        "Klik dua kali pada bagian bawah halaman",
-        "Klik dua kali pada Title Bar",
-        "Klik dua kali pada Ruler"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Langkah yang tepat untuk membuat daftar isi otomatis adalah ....",
-      "opsi": [
-        "Home → Styles → Automatic Table",
-        "Insert → Page Number → Automatic Table",
-        "References → Table of Contents → Automatic Table",
-        "Layout → Breaks → Automatic Table",
-        "View → Styles → Automatic Table"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Jika terdapat judul baru pada dokumen dan ingin memasukkannya ke daftar isi, pilihan yang digunakan saat memperbarui daftar isi adalah ....",
-      "opsi": [
-        "Update page numbers only",
-        "Delete table",
-        "Insert table",
-        "Replace table",
-        "Update entire table"
+        "Insert Citation",
+        "Bibliography",
+        "Insert Caption",
+        "Insert table of Figures",
+        "Table of Content"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Shortcut keyboard yang dapat digunakan untuk memperbarui daftar isi adalah ....",
+      "pertanyaan": "Jika terdapat subbab baru pada dokumen dan ingin memasukannya ke daftar isi, pilihan yang digunakan saat memperbarui daftar isi adalah...",
       "opsi": [
-        "F1",
-        "F5",
-        "F7",
-        "F9",
-        "F12"
+        "Delete Table",
+        "Update Index",
+        "Update Entri Table",
+        "Edit Recipient List",
+        "Update Page Number Only"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Perhatikan langkah-langkah berikut!<br><ol><li>Klik menu References</li><li>Pilih Insert Caption</li><li>Klik gambar yang akan diberi keterangan</li><li>Pilih label gambar</li><li>Klik Insert Table of Figures</li><li>Masukkan keterangan atau nama gambar</li><li>Letakkan kursor pada halaman yang akan digunakan untuk daftar gambar</li></ol>Urutan langkah yang tepat untuk membuat daftar gambar otomatis adalah…",
+      "opsi": [
+        "2 – 3 – 6 – 4 – 1 – 7 – 5",
+        "3 – 4 – 2 – 6 – 1 – 5 – 7",
+        "7 – 1 – 5 – 3 – 2 – 4 – 6",
+        "3 – 2 – 6 – 4 – 7 – 5 – 1",
+        "3 – 2 – 4 – 6 – 7 – 1 – 5"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Fitur Insert Caption digunakan untuk…",
+      "opsi": [
+        "Memasukkan kutipan atau sumber referensi secara otomatis",
+        "Mengatur penomoran halaman",
+        "Membuat daftar isi yang memuat judul bab, subbab, dan nomor halaman secara otomatis",
+        "Membuat dokumen masal dengan data berbeda secara otomatis",
+        "Memberi label pada gambar atau tabel secara otomatis"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Setelah semua gambar diberi Caption, fitur yang digunakan untuk membuat Daftar Gambar secara otomatis adalah ....",
+      "opsi": [
+        "Table of Contents",
+        "Bibliography",
+        "Insert Table of Figures",
+        "Insert Caption",
+        "Insert Citation"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Jika ingin menambahkan sumber buku, artikel atau jurnal baru ke daftar pustaka, langkah yang benar adalah…",
+      "opsi": [
+        "References → Insert Caption → Insert Table of Figures",
+        "References → Insert Citation → Add New Source",
+        "References → Table of Contents → Automatic Table",
+        "References → Insert Footnotes",
+        "References → Mark Citation → Insert Table of Authorities"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Ketika menulis karya ilmiah, nama penulis dan tahun terbit sumber buku perlu dicantumkan di dalam paragraf sebagai kutipan. Contoh (Sugiyono, 2019), fitur yang digunakan untuk memasukkan kutipan tersebut adalah...",
+      "opsi": [
+        "Insert Caption",
+        "Add New Source",
+        "Manage Source",
+        "Insert Citation",
+        "Bibliography"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Jika ingin mengubah jenis font, ukuran font, warna, dan perataan pada Heading, kita dapat mengeditnya dengan cara ....",
+      "pertanyaan": "Dalam pembuatan daftar pustaka, apabila semua sumber referensi telah selesai dimasukkan, maka untuk menampilkannya bisa menggunakan fitur...",
       "opsi": [
-        "Klik Insert → Modify",
-        "Klik Layout → Modify",
-        "Klik References → Modify",
-        "Klik View → Modify",
-        "Klik kanan Heading → Modify"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Jika sebuah teks tidak sengaja menggunakan Heading dan tidak ingin ditampilkan pada daftar isi, pilihan yang digunakan adalah ....",
-      "opsi": [
-        "Add Text → Level 1",
-        "Add Text → Level 2",
-        "Add Text → Do Not Show in Table of Contents",
-        "Update Entire Table",
-        "Delete Table"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Salah satu keuntungan menggunakan daftar isi otomatis adalah ....",
-      "opsi": [
-        "Nomor halaman harus diketik satu per satu",
-        "Daftar isi dapat menyesuaikan perubahan dokumen",
-        "Judul tidak perlu menggunakan Heading",
-        "Dokumen tidak dapat diperbarui",
-        "Semua teks berubah menjadi Heading"
+        "Insert Citation",
+        "Bibliography",
+        "Insert Caption",
+        "Insert table of Figures",
+        "Table of Content"
       ],
       "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam penyusunan karya ilmiah, penulis menggunakan berbagai sumber informasi seperti buku, jurnal, dan artikel. Oleh karena itu, sitasi dan daftar pustaka perlu dicantumkan. Alasan paling tepat penulis harus menyertakan kedua unsur tersebut adalah...",
+      "opsi": [
+        "Membuktikan bahwa seluruh isi karya ilmiah merupakan hasil pemikiran penulis sendiri",
+        "Menambah kelengkapan format penulisan agar karya ilmiah terlihat lebih sistematis",
+        "Mempermudah pembaca menemukan bagian penting dan mengetahui urutan pembahasan",
+        "Menunjukkan asal informasi yang digunakan dan menghindari plagiarisme",
+        "Memperjelas hubungan antarparagraf dan mempermudah pembaca memahami alur pembahasan"
+      ],
+      "jawaban": "D"
     },
     {
       "pertanyaan": "Untuk menambahkan nomor halaman, menu yang digunakan adalah ....",
@@ -254,70 +287,37 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Jika ingin menempatkan nomor halaman di bagian atas halaman, opsi yang dipilih adalah ....",
+      "pertanyaan": "Jika ingin menempatkan nomor halaman di bagian bawah, opsi yang dipilih adalah…",
       "opsi": [
         "Top of Page",
         "Page Margins",
         "Current Position",
-        "Format Page Numbers",
+        "Format Page Number",
         "Bottom of Page"
       ],
-      "jawaban": "A"
+      "jawaban": "E"
     },
     {
-      "pertanyaan": "Jika ingin memberi nomor halaman dengan format angka Romawi (i, ii, iii), pengaturannya dilakukan melalui menu ....",
+      "pertanyaan": "Dalam pembuatan karya ilmiah, untuk menempatkan halaman cover, daftar isi, dan Bab I dihalaman terpisah atau section berbeda, harus menggunakan fitur Section Break. Manakah langkah yang tepat untuk menambahkan Section Break…",
       "opsi": [
-        "Insert → Table → Format Page Numbers",
-        "Home → Heading dan Style → Format Page Numbers",
-        "References → Insert Caption → Format Page Numbers",
-        "Insert → Page Number → Format Page Numbers",
-        "Layout → Page Setup → Format Page Numbers"
+        "Layout → Break → Even Page",
+        "Layout → Break → Page",
+        "Layout → Break → Continuous Break",
+        "Layout → Break → Column Break",
+        "Layout → Break → Next Page"
       ],
-      "jawaban": "D"
+      "jawaban": "E"
     },
     {
-      "pertanyaan": "Pengaturan Start at pada Format Page Numbers digunakan untuk ....",
-      "opsi": [
-        "Menentukan jenis font",
-        "Menentukan nomor awal halaman",
-        "Menentukan ukuran kertas",
-        "Menentukan posisi nomor halaman",
-        "Menentukan warna nomor halaman"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Fitur untuk membagi dokumen menjadi beberapa bagian dengan pengaturan berbeda disebut ....",
+      "pertanyaan": "Penomoran halaman pada bagian cover dan bagian daftar isi dibuat berbeda, untuk mengatur agar header atau footer pada suatu section tidak mengikuti section sebelumnya, fitur yang digunakan adalah...",
       "opsi": [
         "Page Break",
         "Section Break",
-        "Line Break",
-        "Column Break",
-        "Text Break"
+        "Link to Previous",
+        "Different First Page",
+        "Page Number"
       ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Untuk membuat Section Break ke halaman berikutnya, langkah yang tepat adalah ....",
-      "opsi": [
-        "Insert → Page Number → Next Page",
-        "Layout → Breaks → Next Page",
-        "References → Breaks → Next Page",
-        "View → Breaks → Next Page",
-        "Home → Breaks → Next Page"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Fungsi Link to Previous adalah ....",
-      "opsi": [
-        "Menghubungkan dokumen dengan internet",
-        "Menghubungkan Header/Footer dengan section sebelumnya",
-        "Menghubungkan halaman dengan daftar isi",
-        "Menghubungkan Word dengan Excel",
-        "Menghubungkan dokumen dengan printer"
-      ],
-      "jawaban": "B"
+      "jawaban": "C"
     },
     {
       "pertanyaan": "Different First Page digunakan untuk ....",
@@ -329,78 +329,24 @@
         "Menghapus nomor halaman pertama dan semua halaman berikutnya"
       ],
       "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Fitur yang digunakan untuk memberikan keterangan atau judul pada gambar di Microsoft Word adalah ....",
-      "opsi": [
-        "Insert Citation",
-        "Insert Caption",
-        "Table of Contents",
-        "Insert Table",
-        "Insert Table of Figures"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Urutan yang tepat untuk membuat label \"Gambar\" pada Microsoft Word adalah ....",
-      "opsi": [
-        "References → Insert Citation → New Label → ketik \"Gambar\" → OK",
-        "Layout → Insert Caption → New Label → ketik \"Gambar\" → OK",
-        "References → Insert Caption → New Label → ketik \"Gambar\" → OK",
-        "Layout → Insert Citation → New Label → ketik \"Gambar\" → OK",
-        "Insert → Insert Caption → New Label → ketik \"Gambar\" → OK"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Setelah semua gambar diberi Caption, fitur yang digunakan untuk membuat Daftar Gambar secara otomatis adalah ....",
-      "opsi": [
-        "Table of Contents",
-        "Insert Table",
-        "Insert Table of Figures",
-        "Insert Caption",
-        "Page Number"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Jika nomor halaman pada daftar isi berubah setelah isi dokumen ditambahkan, tindakan yang tepat adalah ....",
-      "opsi": [
-        "Mengetik ulang seluruh daftar isi",
-        "Menghapus semua Heading",
-        "Memperbarui daftar isi dengan perintah Update Table",
-        "Mengubah semua teks menjadi Normal",
-        "Membuat dokumen baru"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Agar Header atau Footer pada suatu section tidak mengikuti Header atau Footer dari section sebelumnya, pengaturan yang harus dinonaktifkan adalah ....",
-      "opsi": [
-        "Different First Page",
-        "Different Odd & Even Pages",
-        "Link to Previous",
-        "Page Number",
-        "Show Document"
-      ],
-      "jawaban": "C"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Sebutkan fungsi dari masing-masing perintah berikut pada Microsoft Word!<br><br>a. Font<br>b. Font Size<br>c. Bold<br>d. Italic<br>e. Underline<br>f. Font Color"
+      "pertanyaan": "Apa yang dimaksud dengan Mail Merge!"
     },
     {
-      "pertanyaan": "Jelaskan langkah-langkah membuat daftar isi otomatis di Microsoft Word, mulai dari menerapkan Heading hingga memperbarui daftar isi!"
+      "pertanyaan": "Sebutkan langkah-langkah membuat sertifikat menggunakan Mail Merge!"
     },
     {
-      "pertanyaan": "Jelaskan langkah-langkah membuat daftar gambar otomatis di Microsoft Word, mulai dari memberikan Caption pada gambar hingga membuat daftar gambar!"
+      "pertanyaan": "Apa perbedaan fungsi Insert Caption dengan Insert Citation?"
     },
     {
-      "pertanyaan": "Jelaskan pengertian dan fungsi dari Section Break, Link to Previous, dan Different First Page pada Microsoft Word!"
+      "pertanyaan": "Sebutkan langkah-langkah membuat daftar tabel otomatis!"
     },
     {
-      "pertanyaan": "Jelaskan langkah-langkah membuat penomoran halaman dengan format yang berbeda dalam satu dokumen Microsoft Word, misalnya halaman awal menggunakan angka Romawi (i, ii, iii) dan halaman isi menggunakan angka Arab (1, 2, 3)!"
+      "pertanyaan": "Sebutkan kendala atau kesulitan yang kamu hadapi saat membuat karya ilmiah!"
     }
   ]
 }
+```[cite: 15]
