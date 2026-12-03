@@ -1,0 +1,351 @@
+{
+  "pilihan_ganda": [
+    {
+      "pertanyaan": "Berikut pernyataan yang tepat terkait aturan pendebitan dan pengkreditan transaksi keuangan pemerintah daerah adalah……..",
+      "opsi": [
+        "Penambahan nilai akun belanja akan dicatat di sisi kredit",
+        "Pengurangan nilai akun aset lancar akan dicatat di sisi debit.",
+        "Penambahan nilal akun pendapatan LRA akan dicatat di sisi debit",
+        "Penambahan nilai akun penerimaan peembiayaan akan dicatat di sisi kredit",
+        "Penambahan nilai akun pengeluaran pembiayaan akan dicatat di sisi kredit."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Jurnal merupakan catatan kronologi dan sistematis atas transaksi keuangan sebuah entitas. Transaksi yang dicatat dalam jurnal pelaksanaan anggaran adalah…..",
+      "opsi": [
+        "catatan atas pembayaran utang dan belanja",
+        "semua transaksi yang berhubungan dengan aset",
+        "seluruh transaksi yang berhubungan dengan kas",
+        "semua transaksi yang berhubungan dengan utang",
+        "semua pengeluaran yang berhubungan dengan kas"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Pengakuan atas pendapatan - LO dapat dilakukan berdasarkan tiga kondisi, yaitu sebelum penerimaan kas, saat penerimaan kas, dan setelah penerimaan kas. Berikut pencatatan yang tepat jika pendapatan - LO diakui sebelum penerimaan kas adalah",
+      "opsi": [
+        "Kas Bendahara Penerimaan (D) dan Pendapatan Diterima di Muka (K)",
+        "Kas Bendahara Penerimaan (D) dan Piutang Pendapatan (K)",
+        "Perubahan SAL (D) dan Pendapatan Diterima di Muka (K)",
+        "Kas Bendahara Penerimaan (D) dan Pendapatan - LO (K)",
+        "Piutang Pendapatan (D) dan Pendapatan - LO (K)"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Apabila suatu beban telah diakui sebelum terjadi pengeluaran kas, PPK SKPD akan mengkredit akun……..",
+      "opsi": [
+        "Beban",
+        "Utang beban",
+        "Belanja",
+        "Perubahan SAL",
+        "R/K PPKD"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Berdasarkan bagan akun standar pemerintah daerah, pengklasifikasian kelompok akun pembiayaan ditandai oleh kode akun nomor……",
+      "opsi": [
+        "3",
+        "5",
+        "7",
+        "8",
+        "9"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Berikut yang merupakan contoh transaksi pengakuan pendapatan - LO sebelum penerimaan kas adalah ……..",
+      "opsi": [
+        "Bendahara Pengeluaran SKPD menerima SP2D uang persediaan dari BUD sebesar Rp15.000.000.00",
+        "Pemerintah Kota Tulip menerbitkan Surat Ketetapan Pajak (SKP) Daerah untuk pajak hotel sebesar Rp10 000 000,00",
+        "Bendahara Penerimaan SKPD menerima pembayaran uang muka pajak reklame untuk satu tahun sebesar Rp12.000.000,00.",
+        "Bendahara Penerimaan SKPD menerima kas atas pembayaran retribusi pengujian kendaraan bermotor sebesar Rp58,000,000,00",
+        "Bendahara penerimaan SKPD Puskesmas Perdana menerima kas dari bagian pelayanan sebesar Rp 28.000.000,00 atas jasa layanan pasien umum"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Pada tanggal 22 Januari 2024 Bendahara Penerimaan SKPD menerima pendapatan retribusi Parkir bulan lalu sebesar Rp4.250.000,00 Pencatatan jurnal finansial yang tepat adalah",
+      "opsi": [
+        "Piutang Pajak - LO (D) Rp4.250.000,00 dan Pendapatan Retribusi Parkir - LO (K) Rp1.100.000,00",
+        "Kas Bendahara Penerimaan (D) Rp4 250 000,00 dan Piutang Pendapatan (K) Rp4 250 000,00",
+        "Pendapatan Retribusi Parkir - LO (D) Rp4 250 000 00 dan Kas Bendahara Penerimaan (K) Rp4.250.000,00",
+        "Kas Bendahara Penerimaan (D) Rp4 250.000,00 dan Piutang Retribusi Parkir - LO (K) Rp4 250 000 00",
+        "Kas Bendahara Penerimaan (D) Rp4 500.000,00 dan Pendapatan Retribusi Parkir - LO (K) Rp 4.500.00.00"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Pada tanggal 16 Februari 2024, pemilik. Hotel Skylight membayar pajak hotel kepada Bendahara Penerimaan SKPD sebesar Rp18.590.000.00 sesuai dengan nominal yang sudah ditetapkan sebelumnya. Pencatatan jurnal finansial yang tepat adalah……..",
+      "opsi": [
+        "Kas Bendahara Penerimaan (D) Rp18.590.000,00 dan Piutang Pajak Daerah (K) Rp 18.590.000.000.00",
+        "Kas Bendahara Penerimaan (D) Rp18.590 000,00 dan Pendapatan Pajak Hotel (K) Rp18.590.000.00 - LRA",
+        "Kas Bendahara Penerimaan (D) RD19 950 000.00 dan Plutang Pajak Daerah (K) Rp19.950.000.00",
+        "Perubahan SAL (D) dan Rp18 590.000.00 Pendapatan Parak Hotel - LRA (K) Rp18 590 000,00",
+        "R/K PPKD (D) Rp18 590.000.00 dan Piutang Pajak Daerah (K) Rp18 590 000 00"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Pada tanggal 25 April 2024, BUD menerbitkan SP2D LS diterbitkan untuk pembayaran gaji dan tunjangan sebesar Rp8 400 000.00 Pencatatan jurnal finansial yang tepat adalah……..",
+      "opsi": [
+        "R/K PPKD (D) Rp8 400 000,00 dan Perubahan SAL (K) Rp8.400.000,00",
+        "Beban Gaji dan Tunjangan (D) Rp8 400 000,00 dan R/K PPKD (K) Rp8 400.000,00",
+        "Belanja Gaji dan Tunjangan (D) Rp8.400.000,00 dan Kas Bendahara Pengeluaran (K) Rp8.400.000,00",
+        "Belanja Gaji dan Tunjangan (D) Rp8.400.000,00 dan R/K PPKD (K) Rp8 400 000.00",
+        "Beban Gaji dan Tunjangan (0) Rp8 400.000.00 dan Perubahan SAL (K) Rp8.400.000.00"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Pada tanggal 13 Mei 2024, Bendahara Pangeluaran SKPD membeli bahan pakal habis sebesar Rp1.580.000,00 Pencatatan pada jurnal pelaksanaan anggaran yang tepat adalah……..",
+      "opsi": [
+        "Beban Bahan Pakai Habis (D) Rp1.580.000,00 dan R/K PPKD (K) Rp1.580.000.00",
+        "Beban Bahan Pakai Habis (D) Rp1.580.000,00 dan Perubahan SAL (K) Rp1.580.000,00",
+        "Persediaan Bahan Pakal Habis (D) Rp1 580 000,00 dan Perubahan SAL (K) Rp1.580.000,00",
+        "Beban Bahan Pakai Habis (D) Rp 1.580.000,00 dan Kas di Bendahara Pengeluaran (K) Rp 1.580.000,00",
+        "Persediaan Bahan Pakai Habis (D) Rp 1.580.000,00 dan Kas di Bendahara pengeluaran (K) Rp 1.580.000,00"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Laporan operasional dikelola oleh pemerintah pusat dan pemerintah daerah untuk kegiatan penyelenggaraan pemerintah dalam satu periode pelaporan Informasi yang disajikan dalam laporan operasional adalah……..",
+      "opsi": [
+        "perolehan aset tetap",
+        "penerimaan transfer dari entitas",
+        "kekayaan bersih pemerintah daerah",
+        "utang belanja barang dan jasa yang belum dilunasi",
+        "piutang pendapatan – LO yang belum disetor ke kas daerah"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Informasi posisi keuangan suatu entitas yang disajikan dalam neraca adalah……..",
+      "opsi": [
+        "pendapatan daerah dan belanja",
+        "pendapatan dan beban operasional",
+        "transfer daerah dan pembiayaan",
+        "pendapatan yang langsung dan tidak langsung",
+        "aset, kewajiban, dan ekuitas dana pada periode tertentu"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Perhatikan pernyataan-pernyataan berikut<br><ol><li>Aktivitas operasi, investasi, dan pendanaan</li><li>Informasi umum tentang entitas pelaporan dan entitas akuntansi.</li><li>Informasi mengenai posisi keuangan suatu entitas saat pelaporan.</li><li>Informasi tentang kebijakan fiskal dan ekonomi makro.</li><li>whtisar pencapaian target keuangan selama tahun pelaporan beserta kendala</li><li>informasi kerunkan atau penurunan ekuitas tahun pelaporan</li><li>informasi dasar penyusuman Laporan keuangan dan kebijakan akuntansi</li></ol>Hal-hal yang disajikan dalam catatan atas laporan keuangan ditunjukkan nomor……..",
+      "opsi": [
+        "1), 2), 6) dan 7)",
+        "1), 4), 5), dan 6)",
+        "2), 3), 4), dan 6)",
+        "2). 4), 5), dan 7)",
+        "3), 5) 6), dan 7)"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Prasyarat normatif yang dibutuhkan agar laporan keuangan pemerintah dapat memenuhi kualitas andal, yaitu dapat diverifikasi Syarat laporan keuangan pemerintah daerah dapat diverifikasi adalah",
+      "opsi": [
+        "dapat memprediksi masa yang akan datang",
+        "tepat waktu dalam pengambilan keputusan",
+        "informasi dapat diuji oleh pihak berbeda, tetapi hasilnya tetap sama",
+        "disajikan sesuai dengan kenyataan",
+        "diarahkan pada kebutuhan umum"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Perhatikan pernyataan-pernyataan berikut<br><ol><li>Dapat dibagi menjadi periode pelaporan agar kinerja entitas dapat diukur</li><li>Memiliki manfaat umpan balik tsagi pengguna.</li><li>Mampu memberikan informasi yang lebih baik dibanding sebelumnya.</li><li>Disajikan tepat waktu sehingga berpengaruh dalam pengambilan keputusan</li><li>Informasi dapat dibandingkan dengan laporan keuangan periode sebelumnya.</li><li>Memuat informasi yang membantu memprediksi masa yang akan datang berdasarkan hasil masa Lalu</li><li>Bentuk serta istilah yang disajikan disesuaikan dengan batas pemahaman para pengguna.</li><li>Informasi disajikan secara jelas dan lengkap untuk mencegah kekeliruan.</li></ol>Syarat Informasi yang relevan ditunjukkan nomor…….",
+      "opsi": [
+        "1), 2), 4), dan 5)",
+        "1), 3), 6) dan 8)",
+        "2), 4), 6) dan 8)",
+        "3), 4), 5) dan 6)",
+        "4), 6), 7), dan 8)"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Setiap entitas pemerintah daerah memiliki kewajiban melaporkan pelaksanaan kegiatan secara sistematis dan terstruktur dalam laporan keuangan. Hal yang dapat diwujudkan atas keterbukaan informasi dalam laporan keuangan pemerintah daerah adalah",
+      "opsi": [
+        "peningkatan pendapatan daerah",
+        "penyelenggaraan pemerintah yang baik",
+        "pelibatan masyarakat dalam aktivitas pemerintahan",
+        "pembedaan posisi keuangan pemerintah setiap periode",
+        "perencanaan dan pengelolaan keuangan pemerintah yang mudah"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Informasi yang disajikan dalam laporan keuangan harus diarahkan untuk memenuhi kebutuhan umum dan tidak bias pada kebutuhan pihak tertentu. Dengan demikian informasi tersebut dapat memenuhi syarat……",
+      "opsi": [
+        "Andal",
+        "Relevan",
+        "dapat dipahami",
+        "dapat diverifikasi",
+        "dapat dibandingkan"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Berikut jurnal penutup LRA yang tidak tepat adalah.......",
+      "opsi": [
+        "Pendapatan - LRA (D) Surplus (Defisit) - LRA (K), dan Belanja (K)",
+        "Pendapatan - LRA (D), Surplus (Defisit) - LRA (D), dan Belanja (K)",
+        "Surplus (Defisit) LRA (D) dan Perubahan SAL (K)",
+        "Surplus (Defisit) LRA (D) Ekuitas (K)",
+        "Ekuitas (D) dan Perubahan SAL (K)"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perhatikan data keuangan pemerintah daerah berikut (dalam ribuan rupiah)<br>Ekuitas Awal: Rp18.000.000,00<br>Perubahan SAL: Rp1.000.000,00<br>Pendapatan LRA: Rp3.300.000,00<br>Belanja: Rp3.000.000,00<br>Pendapatan LO: Rp3.300.000,00<br>Beban: Rp2.800.000,00<br>Berdasarkan data tersebut, nilai ekuitas akhir pemerintah daerah adalah……..",
+      "opsi": [
+        "Rp18.500.000.000,00",
+        "Rp18.800.000.000,00",
+        "Rp19.300.000.000,00",
+        "Rp19.500.000.000,00",
+        "Rp19.800.000.000,00"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikan data keuangan pemerintah daerah berikut (dalam ribuan rupiah)<br>Perubahan SAL: Rp1.800.000,00<br>Pendapatan LRA: Rp4.100.000,00<br>Belanja: Rp3.800.000,00<br>Pendapatan – LO: Rp4.100.000,00<br>Beban: Rp3.600.000,00<br>Berdasarkan data tersebut, jurnal penutup LRA yang tepat adalah",
+      "opsi": [
+        "Perubahan SAL (D) Rp300 000.00 dan Ekuitas (K) Rp300.000.00",
+        "Ekuitas (D) Rp500.000.00 dan Perubahan SAL (K) Rp500.000,00",
+        "Surplus (Defisit) - LRA (D) Rp300.000,00 dan Ekuitas (K) Rp300.000,00",
+        "Surplus (Defisit) - LRA (D) Rp500.000,00 dan Ekuitas (K) Rp500.000.00",
+        "Surplus (Defisit) - LRA (D) Rp500.000.00 dan Perubahan SAL (K) Rp500.000,00"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Salah satu karakteristik kualitatif laporan keuangan pemerintah daerah adalah relevan. Informasi dikatakan relevan apabila ....",
+      "opsi": [
+        "Disajikan dengan bahasa yang sulit dipahami",
+        "Dapat memengaruhi pengambilan keputusan pengguna laporan",
+        "Hanya berisi informasi mengenai penerimaan kas",
+        "Disusun berdasarkan keinginan pihak tertentu",
+        "Tidak perlu dibandingkan dengan periode sebelumnya"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Berikut ini yang termasuk empat karakteristik kualitatif laporan keuangan pemerintah daerah adalah ....",
+      "opsi": [
+        "Relevan, andal, dapat dibandingkan, dan dapat dipahami",
+        "Akurat, cepat, murah, dan sederhana",
+        "Relevan, ekonomis, efektif, dan efisien",
+        "Transparan, fleksibel, praktis, dan sederhana",
+        "Andal, bebas, cepat, dan mudah"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Perbedaan utama antara Laporan Realisasi Anggaran (LRA) dan Laporan Operasional (LO) terletak pada ....",
+      "opsi": [
+        "LRA mencatat aset, sedangkan LO mencatat kewajiban",
+        "LRA menggunakan basis akrual, sedangkan LO menggunakan basis kas",
+        "LRA menyajikan realisasi anggaran, sedangkan LO menyajikan pendapatan dan beban operasional",
+        "LRA hanya menyajikan pengeluaran, sedangkan LO hanya menyajikan penerimaan",
+        "LRA dan LO memiliki fungsi serta basis pencatatan yang sama"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Pemerintah daerah menerima pendapatan pajak daerah yang telah menjadi hak pemerintah, tetapi uangnya belum diterima. Dalam laporan keuangan, pendapatan tersebut diakui dalam ....",
+      "opsi": [
+        "Laporan Realisasi Anggaran saja",
+        "Laporan Operasional",
+        "Laporan Arus Kas saja",
+        "Neraca saja",
+        "Laporan Perubahan Ekuitas saja"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Jurnal finansial dalam akuntansi pemerintahan digunakan untuk mencatat transaksi yang berkaitan dengan ....",
+      "opsi": [
+        "Pelaksanaan anggaran saja",
+        "Pendapatan dan belanja berdasarkan anggaran",
+        "Aset, kewajiban, ekuitas, pendapatan, dan beban",
+        "Target penerimaan pajak daerah saja",
+        "Rencana pengeluaran pemerintah daerah"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Jurnal pelaksanaan anggaran digunakan untuk mencatat transaksi yang berhubungan dengan ....",
+      "opsi": [
+        "Perubahan aset tetap",
+        "Pengakuan penyusutan aset",
+        "Pengakuan kewajiban jangka panjang",
+        "Realisasi pendapatan-LRA, belanja, dan pembiayaan",
+        "Perubahan ekuitas pemerintah daerah"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikan urutan kegiatan berikut!<br><ol><li>Melakukan pencatatan transaksi ke dalam jurnal.</li><li>Mengidentifikasi dan menganalisis transaksi.</li><li>Menyusun laporan keuangan.</li><li>Memposting jurnal ke buku besar.</li><li>Menyusun neraca saldo.</li></ol>Urutan siklus akuntansi pemerintah yang tepat adalah ....",
+      "opsi": [
+        "1–2–4–5–3",
+        "2–1–4–5–3",
+        "2–4–1–3–5",
+        "4–2–1–5–3",
+        "3–2–1–4–5"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Setelah transaksi dianalisis dan dicatat ke dalam jurnal, tahapan selanjutnya dalam siklus akuntansi pemerintah adalah ....",
+      "opsi": [
+        "Menyusun laporan keuangan",
+        "Menutup buku besar",
+        "Memposting ke buku besar",
+        "Menyusun anggaran daerah",
+        "Melakukan pemeriksaan eksternal"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Pemerintah daerah membeli peralatan kantor secara tunai menggunakan anggaran belanja. Transaksi tersebut dapat dicatat dalam dua jenis jurnal, yaitu ....",
+      "opsi": [
+        "Jurnal penyesuaian dan jurnal penutup",
+        "Jurnal finansial dan jurnal pelaksanaan anggaran",
+        "Jurnal pembalik dan jurnal penutup",
+        "Jurnal umum dan jurnal khusus saja",
+        "Jurnal penerimaan kas dan jurnal pengeluaran kas saja"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Pada akhir periode akuntansi, pemerintah daerah menyusun laporan keuangan sebagai bentuk pertanggungjawaban atas pengelolaan keuangan daerah. Tujuan utama penyusunan laporan tersebut adalah ....",
+      "opsi": [
+        "Menentukan besarnya keuntungan pemerintah daerah",
+        "Mengetahui jumlah pegawai pemerintah daerah",
+        "Menyajikan informasi keuangan sebagai bentuk akuntabilitas dan transparansi",
+        "Mengurangi seluruh pengeluaran pemerintah daerah",
+        "Menentukan besarnya pajak yang harus dibayar masyarakat"
+      ],
+      "jawaban": "C"
+    }
+  ],
+  "essay": [
+    {
+      "pertanyaan": "Sebutkan 4 (empat) karakteristik kualitatif pelaporan keuangan daerah!"
+    },
+    {
+      "pertanyaan": "Uraikan perbedaan Laporan Realisasi Anggaran (LRA) dengan Laporan Operasional (LO)!"
+    },
+    {
+      "pertanyaan": "Uraikan perbedaan jurnal finansial dengan jurnal pelaksanaan anggaran!"
+    },
+    {
+      "pertanyaan": "Uraikan siklus akuntansi pemerintah dengan tepat!"
+    },
+    {
+      "pertanyaan": "Perhatikan data keuangan pemerintah daerah berikut (dalam ribuan rupiah)<br>Ekuitas Awal: Rp20.000.000,00<br>Perubahan SAL: Rp1.000.000,00<br>Pendapatan - LO: Rp5.300.000,00<br>Beban: Rp2.100.000,00<br>Berdasarkan data tersebut, nilai ekuitas akhir pemerintah daerah adalah…….."
+    }
+  ]
+}
