@@ -1,95 +1,51 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Menurut Bygrave suatu keyakinan bahwa nasib dan masa depan tergantung pada dirinya sendiri, bukan ditentukan oleh orang lain atau sebuah ketentuan yang sudah ditetapkan oleh Tuhan Yang Maha Esa. Hal tersebut merupakan ciri dari karakteristik seorang wirausaha ....",
+      "pertanyaan": "Pak Ramlan Adalah seorang pemilik kuliner. Ketika terjadi lonjakan harga bahan baku kedelai seara mendadak yang mengancam margin keuntungan bisnis tempatnya, Ia tidak menunda nunda waktu atau ragu dalam mdngambil Keputusan. Dalam waktu kurang dari 24 jam ia langsung memutuskan untuk melakukan duversivikasi produk ke olahan kacang local lain serta menyesuaikan porsi tanpa menurunkan kwalitas.<br><br>Berdasarkan karakteristik wirausaha 10 D Bygrave, prilaku pa Ramlan mencerminkan dimensi",
       "opsi": [
-        "Destiny",
         "Dream",
-        "Doers",
-        "Dedication",
-        "Decisiveness"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Karakteristik seorang wirausahawan tidak boleh berubah-ubah dalam memutuskan sesuatu, tetap pada sesuatu yang sudah diputuskan dan dilaksanakan secara terus menerus. Karena itu wirausahawan harus memiliki sikap ....",
-      "opsi": [
-        "Mandiri",
-        "Berani",
-        "Loyal",
-        "Konsisten",
-        "Pantang Menyerah"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Menurut Bygrave bahwa karakteristik seorang wirausaha harus mengambil keputusan dengan cepat dan tepat, tidak berlarut-larut dan siap untuk menanggung risiko yang disebut dengan sikap ....",
-      "opsi": [
-        "Devotion",
-        "Doers",
-        "Dedication",
         "Decisiveness",
-        "Distribute"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Dua orang wirausaha memiliki usaha yang sama yaitu buka jasa service dan menjual asesoris komputer, laptop, dan HP.<br><br><blockquote>Wirausaha A, Jika hujan seringkali tutup, kalau capek juga tutup dan tidak menerima konsumen disaat sibuk dengan urusan pribadinya.<br><br>Wirausaha B, walaupun hujan dan lelah tetap buka dan selalu melayani pelanggan dengan baik.</blockquote><br>Menurut teori Bygrave wirausaha B memiliki dedication yang tinggi karena ....",
-      "opsi": [
-        "Fokus kepada keuntungan dan pelayanan konsumen",
-        "Memiliki pengabdian yang penuh, konsisten dan tanggungjawab terhadap kelangsungan usaha",
-        "Bekerja tanpa mengenal lelah karena takut merugi dan kehilangan pelanggan",
-        "Ingin mendapat pujian bahwa Ia sebagai pengusaha yang mau bekerja keras",
-        "Meniru pengusaha lain yang dianggap sebagai pesaing, karena takut terkalahkan dan merugi"
+        "Doers",
+        "Destiny",
+        "Detail"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Karakteristik wirausahawan yang sangat memperhatikan faktor-faktor kritis secara rinci terhadap hal yang dapat menghambat kegiatan usahanya disebut ....",
+      "pertanyaan": "Sebuah perusahaan rintisan (startup) teknologi mengalami kegagalan pada peluncuran produk pertamanya karena kurang diminati pasar. Sang pendiri tidak menyerah begitu saja; ia mengevaluasi ulang strategi, bekerja 16 jam sehari untuk memperbaiki sistem, dan tetap gigih meyakinkan para investor meskipun telah ditolak berkali-kali. Ditinjau dari konsep 10 D Bygrave, kombinasi dimensi apa saja yang paling dominan ditunjukkan oleh sang pendiri ….",
       "opsi": [
-        "Doers",
-        "Devotion",
-        "Dream",
-        "Details",
-        "Destiny"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Suatu kesempatan yang dimiliki seseorang untuk mencapai tujuan yang hendak dicapai dengan menggunakan sumberdaya yang ada untuk menghasilkan keuntungan yang maksimal disebut ....",
-      "opsi": [
-        "Tempat usaha",
-        "Tujuan usaha",
-        "Peluang usaha",
-        "Sumber usaha",
-        "Misi usaha"
+        "Dream dan Dollars",
+        "Devotion dan Distrust",
+        "Determination dan Dedication",
+        "Decisiveness dan Details",
+        "Destiny dan Doers"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Berikut ini merupakan alasan utama kegagalan usaha yang baru dirintis oleh seorang wirausaha, yaitu ....",
+      "pertanyaan": "Komitmen tinggi yang dimiliki seorang wirausaha antara lain ....",
       "opsi": [
-        "Waktu memulai usaha baru yang tidak tepat",
-        "Manajemen yang baik dan tepat",
-        "Memulai usaha dengan membuat perencanaan yang baik",
-        "Pengusaha selalu menangkap peluang usaha yang tepat dan baik",
-        "Hasil produksi yang berkualitas dan banyak diminati oleh konsumen"
+        "Menggunakan sumber daya secara semaksimal mungkin",
+        "Mendapatkan hasil maksimal dengan sumber daya minimal",
+        "Bertanggung jawab dalam menyelesaikan pekerjaan",
+        "Menentukan keberhasilan sendiri",
+        "Memiliki pemikiran yang non destruktif"
       ],
-      "jawaban": "A"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "Banyak faktor yang dapat menyebabkan kegagalan dan keberhasilan dalam usaha, salah satu hal yang dapat menyebabkan keberhasilan usaha adalah....",
+      "pertanyaan": "Dalam mengelola bisnis garmen skala menengah, Rina dikenal sebagai sosok yang sangat teliti terhadap setiap detail laporan keuangan dan proses produksi sekecil apapun. Di sisi lain, ia selalu bersikap hati-hati dan melakukan verifikasi ulang terhadap klaim atau penawaran kerja sama dari mitra bisnis baru sebelum memutuskan untuk menandatangani kontrak.<br><br>Karakteristik wirausaha 10 D yang sedang diterapkan oleh Rina adalah....",
       "opsi": [
-        "Modal kecil",
-        "Sumber daya usaha yang kuat",
-        "Lokasi kurang Strategis",
-        "Pemasaran tidak tepat",
-        "Tidak memiliki kemampuan usaha"
+        "Dream dan destiny",
+        "Detail dan distribute",
+        "Determinination dan dedication",
+        "Details",
+        "Destiny"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Bapak Purnomo selalu memisahkan antara keuntungan usahanya dengan modal dan keuntungan yang dipakai untuk pribadi. Sikap yang ditujukan Pak Purnomo adalah sikap ....",
+      "pertanyaan": "Rusdi selalu memisahkan antara keuntungan usahanya dengan modal dan keuntungan yang dipakai untuk pribadi. Sikap yang ditujukan Pak Rusdi adalah sikap ....",
       "opsi": [
         "Mandiri",
         "Disiplin",
@@ -97,40 +53,7 @@
         "Konsisten",
         "Realistis"
       ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Di daerah sekitar Ciparay dan Majalaya banyak limbah kain perca dari konveksi, salah seorang siswi bernama Bunga hobi menjahit dan kreatif. Bunga melihat tren Tiktok tas totebag dari kain perca laku keras. Bunga lalu membuat totebag dari kain perca dengan border nama dan warna warna yang kekinian.<br><br>Sumber peluang usaha Bunga berasal dari ....",
-      "opsi": [
-        "Internal",
-        "Eksternal",
-        "Internal dan Eksternal",
-        "Kebijakan pemerintah",
-        "Masalah dan tren"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perhatikan pernyataan berikut ini:<br><br>1) Pencipta perubahan<br>2) Selalu melihat baik antar orang ataupun fenomena kehidupan<br>3) Mudah jenuh terhadap segala kemampuan hidup<br>4) Selalu bereksperimen untuk melakukan perubahan<br><br>Pernyataan tersebut termasuk:",
-      "opsi": [
-        "Manfaat wirausaha",
-        "Tujuan wirausaha",
-        "Sifat wirausaha",
-        "Sasaran wirausaha",
-        "Azas wirausaha"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Untuk menemukan peluang usaha yang potensial membutuhkan kombinasi dari penelitian dan analisis yang baik. Langkah pertamanya adalah ....",
-      "opsi": [
-        "Mengidentifikasi kebutuhan pasar",
-        "Tinjauan tren industri",
-        "Pertimbangkan keahlian yang dimiliki",
-        "Evaluasi profitabilitas",
-        "Inovasi dan diferensiasi"
-      ],
-      "jawaban": "A"
+      "jawaban": "B"
     },
     {
       "pertanyaan": "Seorang buruh pabrik dengan gaji pas-pasan bekerja dengan baik, tulus, dan semata-mata merupakan pengabdian. Perilaku kerja buruh ini menunjukkan sikap ....",
@@ -144,62 +67,51 @@
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Komitmen tinggi yang dimiliki seorang wirausaha antara lain....",
+      "pertanyaan": "Pak Dedi memiliki lahan yang cukup luas. Ia memanfaatkan lahannya untuk menanam sayuran organik, seperti bayam, kangkung, dan selada. Hasil panen kemudian dijual kepada pedagang eceran, pasar dan restoran....",
       "opsi": [
-        "menggunakan sumber daya secara semaksimal mungkin",
-        "mendapatkan hasil maksimal dengan sumber daya minimal",
-        "bertanggung jawab dalam melakukan pekerjaan",
-        "menentukan keberhasilan sendiri",
-        "memiliki pemikiran yang pesimis"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Kemampuan seseorang untuk melakukan sesuatu yang baru baik berupa gagasan kemampuan berusaha maupun karya nyata yang relatif berbeda dengan apa yang telah ada sebelumnya disebut ....",
-      "opsi": [
-        "kreatif",
-        "inovatif",
-        "efektif",
-        "Motivatif",
-        "Intuitif"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Seorang wirausaha harus mempunyai visi dan misi dalam mewujudkan keinginan terhadap masa depan pribadi dan bisnisnya serta mempunyai kemampuan untuk mewujudkan usahanya. Sikap tersebut merupakan karakteristik seorang wirausaha yaitu ....",
-      "opsi": [
-        "Doers",
-        "Devotion",
-        "Dream",
-        "Details",
-        "Destiny"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Tercapainya suatu tujuan dengan hemat tenaga, waktu, dan biaya disebut ....",
-      "opsi": [
-        "Efektif",
-        "Efisien",
-        "Produktif",
-        "Kreatif",
-        "Motivatif"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Di bawah ini merupakan sumber peluang dari konsumen dan peluang dari informasi yang diperoleh:<br><br>1) Informasi produk baru yang sedang tren dari produsen<br>2) Keluhan-keluhan dari konsumen<br>3) Harapan-harapan dari konsumen<br>4) Informasi tentang harga kebutuhan konsumen yang mahal<br>5) Permintaan khusus dari konsumen<br>6) Informasi tentang kebutuhan dimana produk tertentu tersedia<br><br>Yang termasuk sumber peluang dari konsumen adalah ....",
-      "opsi": [
-        "1, 2 dan 5",
-        "1, 3 dan 5",
-        "2, 3 dan 4",
-        "2, 3 dan 5",
-        "3, 4 dan 5"
+        "Industri",
+        "Perdagangan",
+        "Jasa",
+        "Agraris",
+        "Transportasi"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Perhatikan pernyataan di bawah ini:<br><br>1. Keahlian<br>2. Pengetahuan<br>3. Latar belakang pendidikan<br><br>Pernyataan tersebut merupakan sumber peluang yang berasal dari ....",
+      "pertanyaan": "Rina tinggal di daerah yang banyak menghasilkan buah mangga. Pada musim panen, harga mangga sering turun karena hasil panen melimpah. Rina kemudian mengolah mangga menjadi manisan, jus, dan selai yang dikemas menarik untuk dijual. Berdasarkan kegiatan tersebut, bidang usaha yang dikembangkan Rina termasuk bidang ….",
+      "opsi": [
+        "Perdagangan karena Rina menjual produk kepada konsumen",
+        "Jasa karena Rina memberikan pelayanan kepada masyarakat",
+        "Industri karena Rina mengolah bahan mentah menjadi produk baru",
+        "Pertanian karena Rina memanfaatkan hasil tanaman",
+        "Pertambangan karena Rina memanfaatkan sumber daya alam"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang pengusaha membuka toko yang menyediakan berbagai kebutuhan sehari-hari seperti beras, minyak goreng, gula, sabun, dan kebutuhan rumah tangga lainnya. Pengusaha tersebut tidak mengolah barang yang dijual, tetapi membeli dari pemasok kemudian menjual kembali kepada konsumen.",
+      "opsi": [
+        "Industri manufaktur",
+        "Perdagangan",
+        "Jasa Transfortasi",
+        "Pertanian",
+        "Agraris"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Di bawah ini merupakan sumber peluang dari konsumen dan peluang dari informasi yang di peroleh :<br>a) Informasi produk baru yang sedang tren dari produsen<br>b) Keluhan dari konsumen<br>c) Harapan-harapan dari konsumen<br>d) Informasi tentang harga kebutuhan konsumen yang mahal<br>e) Permintaan khusus dari konsumen<br>f) Informasi tentang kebutuhan dimana produk tertentu tersedia<br>yang termasuk sumber peluang dari konsumen adalah ....",
+      "opsi": [
+        "a, b dan e",
+        "a, c dan e",
+        "b, c dan d",
+        "b, c dan e",
+        "c, d dan e"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikan pernyataan di bawah ini :<br>1. Keahlian<br>2. Pengetahuan<br>3. Latar belakang pendidikan<br>Pernyataan tersebut merupakan sumber peluang yang berasal dari ....",
       "opsi": [
         "Lingkungan",
         "Perubahan yang terjadi",
@@ -210,7 +122,7 @@
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Perubahan kurs Mata Uang Rupiah terhadap Dolar Amerika (USD) mengakibatkan banyak barang impor mengalami kenaikan harga, sementara barang lokal mengalami penurunan harga jual. Hal tersebut dapat menjadi peluang yang merupakan dampak dari ....",
+      "pertanyaan": "Perubahan kurs Mata Uang Rupiah terhadap Dolar Amerika [USD] mengakibatkan banyak barang impor mengalami kenaikan harga, sementara barang lokal mengalami penurunan harga jual. Hal tersebut dapat menjadi peluang yang merupakan dampak dari ....",
       "opsi": [
         "Perubahan musim",
         "Perubahan peraturan pemerintah",
@@ -221,51 +133,106 @@
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Pak Samsul selalu berpikir tentang cara-cara menarik pelanggan untuk datang ke usaha Ritel miliknya agar tidak kalah dengan perkembangan teknologi saat ini yang lebih dominan menjual dan membeli secara online. Maka dari itu di toko Pak Samsul kerap sekali ada acara-acara yang menarik minat. Acara itu tidak besar tetapi mampu menyerap animo masyarakat sehingga keuntungan Pak Samsul menjadi berlipat ganda. Apa yang dilakukan Pak Samsul sesuai dengan karakteristik wirausaha yaitu ....",
+      "pertanyaan": "Perhatikan penyataan berikut ini :<br>1. Mengidentifikasi kebutuhan sumberdaya manusia<br>2. Merekrut pekerja<br>3. Menyeleksi pekerja<br>4. Menempatkan pekerja<br>5. Memberi pelatihan<br>Kegiatan tersebut merupakan bagian dari sumberdaya usaha yaitu",
+      "opsi": [
+        "Man",
+        "Material",
+        "Machine",
+        "Market",
+        "Money"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Budi ingin membuka usaha jasa desain grafis. Ia melihat bahwa banyak UMKM di daerahnya membutuhkan desain promosi untuk media social. Faktor utama yang menunjukan adanya peluang usaha Adalah ….",
+      "opsi": [
+        "Banyaknya pesaing dalam bidang desain",
+        "Adanya kebutuhan pasar yang belum terpenuhi secara optimal",
+        "Keingan Budi untuk mendapatkan keuntungan besar",
+        "Modal usaha yang selalu tersedia",
+        "Banyaknya orange yang tidak menggunakan internet"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Nanda membuka usaha pakaian secara online. Setelah tiga bulan penjualannya menurun karena banyak konsumen yang mengeluhkan ukuran pakaian tidak sesuai dengan deskrifsi produk. Tindakan evaluasi paling tepat yang harus dilakukan Nanda Adalah ….",
+      "opsi": [
+        "Menghentikan semua kegiatan promosi",
+        "Mengabaikan keluhan konsumen",
+        "Memperbaiki informasi ukuran, kwalitas produk dan pelayanan pelanggan",
+        "Menaikan harga agar keuntungan lebih besar",
+        "Mengurangi jumlah pilihan produk dan lebih pokous pada jenis tertentu"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Sebuah alat yang efektif untuk menganalisis kelayakan usaha dan membantu dalam mengidentifikasi faktor yang mempengaruhi usaha baik faktor internal dan eksternal adalah …",
+      "opsi": [
+        "Analisis peluang usaha",
+        "Analisis SWOT",
+        "Analisis kelayakan usaha",
+        "Analisis resiko",
+        "Analisis pasar"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Perhatikan pernyataan berikut ini :<br>1. Produk higienis<br>2. Inovasi rasa berbeda dengan yang lain<br>3. Platting yang menarik perhatian<br>4. Bisa menerima riques sesuai kemauan pelangga<br>Pernyataan tersebut merupakan ….",
+      "opsi": [
+        "Analisis strength",
+        "Analisis weakness",
+        "Analisis opportunity",
+        "Analisis threat",
+        "Analisis cost"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Pak Samsul selalu berpikir tentang cara-cara menarik pelanggan untuk datang ke usaha Ritel miliknya agar tidak kalah dengan perkembangan teknologi saat ini yang lebih dominan menjual dan membeli secara online. Maka dari itu di toko Pak Samsul kerap sekali ada acara-acara yang menarik minat. Acara itu tidak besar tetapi mampu menyerap animo masyarakat sehingga keuntungan Pak Samsul menjadi berlipat ganda. Apa yang dilakukan pak samsul sesuai dengaan karakteristik wirausaha yaitu ....",
       "opsi": [
         "Disiplin",
         "Komitmen tinggi",
         "Jujur",
         "Kreatif dan inovatif",
-        "Mandiri dan realistis"
+        "Mandiridan realistis"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "PT Segar Alami merupakan Perusahaan yang bergerak di bidang makanan dan minuman, produk yang dihasilkan sangat beragam baik makanan ataupun minumannya. Pemasarannya mencakup dalam dan luar negeri. Bidang usaha yang dilakukan oleh PT Segar Alami tersebut adalah ....",
+      "pertanyaan": "PT Sari lestarari merupakan Perusahaan yang bergerak di bidang makanan dan minuman, produk yang dihasikan sangat beragam baik makanan ataupun minumannya. Pemasarannya mencakup dalam dan luar negeri. Jenis usaha yang dilakukan oleh PT segar alami tersebut adalah ….",
       "opsi": [
-        "Ekstraktif",
-        "Agraris",
-        "Jasa",
-        "Industri",
-        "Perdagangan"
+        "Wirausaha produk",
+        "Wirausaha jasa",
+        "Wirausaha e-comers",
+        "Wirausaha franchise",
+        "Wirausaha mikro"
       ],
-      "jawaban": "D"
+      "jawaban": "A"
     },
     {
-      "pertanyaan": "Seiring dengan perkembangan teknologi digital, wirausaha banyak yang beroperasi secara online melalui platform elektronik. Mereka menjual produknya secara online, berinteraksi dengan pelanggan melalui internet dan memanfaatkan strategi pemasaran digital. Jenis hal tersebut merupakan salah satu strategi dalam ....",
+      "pertanyaan": "Seiring dengan perkembangan teknologi digital, wirausaha banyak yang beroperasi secara online melalui platform elektronik. Mereka menjual produknya secara online, berinteraksi dengan pelanggan melalui internet dan memanfaatkan strategi pemasaran digital. Jenis wirausaha ini termasuk wirausaha ….",
       "opsi": [
-        "Produksi",
-        "Konsumsi",
-        "Pemasaran",
-        "Manajemen",
-        "Perencanaan"
+        "Wirausaha produk",
+        "Wirausaha jasa",
+        "Wirausaha e-comers",
+        "Wirausaha franchise",
+        "Wirausaha waralaba"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Model bisnis seperti dropshipping, afiliasi, pembuatan konten digital, atau penjualan produk digital merupakan bidang usaha ....",
+      "pertanyaan": "Model bisnis yang menerapkan harga barang pokok lebih murah di banding barang pendukungnya seperti printer dan tintanya model bisnis tersebut adalah ….",
       "opsi": [
-        "Ekstraktif",
-        "Agraris",
-        "Jasa",
-        "Industri",
-        "Perdagangan"
+        "E-comers",
+        "Franchise",
+        "Razor blade",
+        "Online",
+        "Waralaba"
       ],
-      "jawaban": "E"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "Pernyataan di bawah ini merupakan sumber peluang usaha internal dan eksternal:<br><br>1) Keluarga<br>2) Hobi<br>3) Perubahan yang terjadi<br>4) Keahlian<br>5) Gagasan orang lain<br>6) Pendidikan<br><br>Yang termasuk sumber peluang internal adalah ....",
+      "pertanyaan": "Pernyataan dibawah ini merupakan sumber peluang usaha internal dan eksternal :<br>1. Keluarga<br>2. Hobi<br>3. Perubahan yang terjadi<br>4. Keahlian<br>5. Gagasan orang lain<br>6. Pendidikan<br>Yang termasuk sumber peluang internal adalah ….",
       "opsi": [
         "1, 2, dan 3",
         "1, 3, dan 4",
@@ -276,7 +243,7 @@
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Pada saat ini banyak permintaan busana Muslimah dengan gaya kekinian dengan hijab beraneka ragam corak dan bentuk. Berbusana Muslimah sudah menjadi budaya baik anak muda, dewasa ataupun orang tua, tidak seperti jaman dahulu yang merupakan kaum minoritas. Hal tersebut merupakan salah satu sumber peluang usaha yang bersumber dari ....",
+      "pertanyaan": "Pada saat ini banyak permintaan busana Muslimah dengan gaya kekinian dengan hijab beraneka ragam corak dan bentuk. Berbusana Muslimah sudah menjadi budaya baik anak muda, dewasa ataupun orang tua, tidak seperti jaman dahulu yang merupakan kaum minoritas. Hal tersebut merupakan salah satu sumber peluang usaha yang besumber dari ….",
       "opsi": [
         "Keluarga",
         "Lingkungan",
@@ -287,18 +254,7 @@
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Berikut ini merupakan beberapa cara menemukan peluang-peluang usaha yang baik, kecuali ....",
-      "opsi": [
-        "Usaha yang dimiliki merupakan hasil pemikiran sendiri bukan mengcopy milik orang lain",
-        "Adanya suatu keraguan untuk memulai usaha karena usaha yang dijalankan berbeda dengan yang lainnya",
-        "Adanya rasa senang dalam menjalankan usahanya",
-        "Adanya keyakinan untuk mewujudkan usahanya",
-        "Mampu menghadapi perubahan teknologi yang semakin berkembang"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Seorang wirausaha akan berusaha untuk mengerjakan segala sesuatu berdasarkan kekuatan dan kemampuan diri sendiri tanpa memikirkan pertolongan orang lain terlebih dahulu, mulai dari perencanaan program serta pelaksanaannya. Sikap tersebut merupakan sikap ....",
+      "pertanyaan": "Seorang wirausaha akan berusaha untuk mengerjakan segala sesuatu berdasarkan kekuatan dan kemampuan diri sendiri tanpa memikirkan pertolongan orang lain terlebih dahulu, mulai dari perencanaan program serta pelaksanaannya. Sikap tersebut merupakan sikap ….",
       "opsi": [
         "Mengenal potensi diri",
         "Berpedoman pada program",
@@ -309,98 +265,87 @@
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Tujuan utama dari menganalisis sumber daya usaha adalah ....",
+      "pertanyaan": "Dika ingin menjual pakaian secara online, trtapi tidak memiliki modal untuk membeli dan menyimpan stok barang. Ia bekerjasama dengan penjual atau pemasok yang akan mengirimkan barang langsung kepada konsumen setelah pesanan diterima, model bisnis yang paling tepat Adalah ….",
       "opsi": [
-        "Melihat peluang keberhasilan usaha",
-        "Menentukan jenis usaha",
-        "Mengevaluasi keberhasilan usaha",
-        "Menentukan besar modal",
-        "Mencari keuntungan usaha"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Sebuah usaha es teh jumbo di depan alun-alun Ciparay tutup. Penyebabnya adalah rasa yang tidak konsisten, kadang kemanisan kadang hambar sehingga menyebabkan konsumen kapok untuk datang kembali. Padahal pembelinya cukup banyak.<br><br>Sumber daya usaha yang bermasalah adalah ....",
-      "opsi": [
-        "Money",
-        "Material",
-        "Method",
-        "Market",
-        "Machine"
+        "Franchise",
+        "E- commerce",
+        "Dropshipping",
+        "Freemium",
+        "Marketplace"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "2 orang wirausaha membuka usaha buket snack:<br><br><blockquote>Usaha A: modal besar Rp 2 juta, bahan premium, alat lengkap, tapi penjualnya malas, tidak ramah, tidak punya WA bisnis.<br><br>Usaha B: modal Rp 300.000, bahan biasa, alat pinjam, tapi penjualnya ramah, punya 200 kontak WA, metode rangkai cepat 10 menit buket selesai sesuai dengan pesanan.</blockquote><br>Diprediksi usaha yang lebih bertahan lama adalah ....",
+      "pertanyaan": "Seorang wirausaha atau Perusahaan melakukan serangkaian kegiatan untuk mengidentifikasi kebutuhan pasar dan pelanggan, untuk menemukan permasalahan, mengumpulkan data dan kondisi di lapangan serta menganalisis data untuk menghasilkan solusi yang efektif, merupakan tahap perencanaan usaha ….",
       "opsi": [
-        "Usaha A karena modal besar pasti menang",
-        "Usaha B karena man+method+market lebih kuat dari sekedar money-modal bukan segalanya",
-        "Keduanya pasti bangkrut karena sumber daya usaha keduanya tidak memadai",
-        "Usaha A karena bahan premium dan modal besar sehingga bisa meminimalisir kebangkrutan",
-        "Keduanya Tidak bisa diprediksi karena berhadapan dengan masa depan yang tidak pasti"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Seorang siswa yang memiliki etos kerja prestatif akan menunjukan perilaku ....",
-      "opsi": [
-        "Mengerjakan tugas asal selesai yang penting mendapatkan nilai",
-        "Selalu mencari cara agar dapat mengerjakan tugas dengan lebih baik",
-        "Selalu menunggu perintah guru",
-        "Takut bersaing dengan teman",
-        "Cepat puas jika sudah mendapatkan nilai bagus"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Seorang kepala keluarga berprofesi sebagai penjual sayuran, Ia selalu bangun sebelum jam 04.00 pagi untuk belanja sayuran ke pasar induk untuk belanja sayuran yang akan dijual pagi hari. Sore hari sampai malam berjualan gorengan untuk menambah penghasilan agar biaya pendidikan anak-anaknya dapat terpenuhi. Sikap tersebut menunjukan sikap ....",
-      "opsi": [
-        "Kerja Ikhlas",
-        "Kerja cerdas",
-        "Kerja tuntas",
-        "Kerja mawas",
-        "Kerja keras"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Suatu bisnis akan sukses jika memiliki sumber daya usaha yang kuat. Sumber daya utama yang berperan penting dalam keberhasilan suatu bisnis adalah ....",
-      "opsi": [
-        "Man",
-        "Material",
-        "Method",
-        "Market",
-        "Money"
+        "Riset bisnis",
+        "Profil bisnis",
+        "Gambaran detai produk",
+        "Menentukan target pasar",
+        "Anggaran"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Karakter utama yang perlu dimiliki oleh seorang wirausaha agar mendapatkan kesuksesan adalah ....",
+      "pertanyaan": "<blockquote>“Ayam goreng sari krispi adalah hidangan lezat yang taktertandingi. Ptongan ayam yang segar yang diolah denagn teknis krispi yang sempurna, lapisan luar yang gurih dan renyah menmbungkus lembutnya daging ayam pilihan. Rasa gurish yang mendalam meresap hingga ke setiap serat, menciptakan sensasi sempurna antara kulit krispi dan daging ayam yang lembut”</blockquote><br>Wacana tersebut merupakan bagian dari ….",
       "opsi": [
-        "Disiplin",
-        "Tanggung jawab",
-        "Kerja keras",
-        "Mandiri",
-        "Jujur"
+        "Profil bisnis",
+        "Strategi pemasaran",
+        "Gambaran detai produk",
+        "Target market",
+        "Teknik produksi"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Rudi memproduksi 50 bungkus kripik singkong. Total biaya bahan baku, tenaga kerja dan kemasan Adalah Rp. 250.000. Rudi menginginkan keuntungan sebesar 40 % dari Total Biaya Produksi,; Berapakah harga jual yang tepat untuk setiap bungkus kripik .…",
+      "opsi": [
+        "Rp. 5.000",
+        "Rp. 6.000",
+        "Rp. 6.500",
+        "Rp. 7.000",
+        "Rp. 7.500"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Seorang wirausaha memproduksi 200 botol minuman herbal dengan total biaya produksi Rp.800.000. Mereka ingin memperoleh keuntungan sebesar 25% dari total biaya produksi. Jika seluruh produk terjual, berapakah harga jual yang tepat untuk setiap botol?",
+      "opsi": [
+        "Rp.4.000",
+        "Rp.4.500",
+        "Rp.5.000",
+        "Rp.5.500",
+        "Rp.6.000"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Sebuah perusahaan yang memproduksi atau mengolah bahan mentah menjadi barang jadi untuk di jual kepada konsumen atau distributor disebut ….",
+      "opsi": [
+        "Jasa",
+        "Perdagangan",
+        "Waralaba",
+        "Industry",
+        "Manufaktur"
       ],
       "jawaban": "E"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Sebutkan 4 orang wirausaha yang kalian kagumi dan sukses dalam bisnisnya dan sebutkan bidang usaha yang dijalaninya!"
+      "pertanyaan": "Perencanaan usaha merupakan hal yang sangat penting dilakukan sebelum menjalankan sebuah usaha. Sebutkan manfaat dari perencanaan usaha !"
     },
     {
-      "pertanyaan": "Sebutkan 3 jenis usaha yang memiliki peluang besar untuk sukses pada saat ini!"
+      "pertanyaan": "Usaha Retail merupakan salah satu jenis usaha yang banyak diminati saat ini. Sebutkan 3 contoh jenis usaha Retail !"
     },
     {
-      "pertanyaan": "Uraikan apa yang dimaksud dengan efektif dan efisien?"
+      "pertanyaan": "Apa yang dimaksud dengan peluang usaha dan berikan contoh peluang usaha yang saat ini dapat di jalankan oleh seorang wirausaha ?"
     },
     {
-      "pertanyaan": "Sebutkan salah satu contoh peluang usaha yang dapat dilakukan di lingkungan sekolah dan berikan alasannya!"
+      "pertanyaan": "Jelaskan apa yang dimaksud dengan analisis SWOT ?"
     },
     {
-      "pertanyaan": "Sebutkan ciri-ciri peluang usaha!"
+      "pertanyaan": "Seorang wirausaha memproduksi memproduksi 100 bungkus kripik singkong dengan rincian biaya sebagai beriku :<br><ul><li>biaya bahan baku Rp. 200.000</li><li>biaya tenaga kerja Rp. 100.000</li><li>biaya overhead Rp. 50.000</li></ul>Laba yang diinginkan adalah 10 % dari setiap bungkus<br>Hitunglah :<br>a. Total biaya produksi<br>b. HPP per bungkus kripik singkong<br>c. harga jual perbungkus<br>d. laba laba yang diperoleh jika semuanya habis terjual."
     }
   ]
 }
