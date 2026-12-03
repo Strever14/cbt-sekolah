@@ -1,0 +1,351 @@
+{
+  "pilihan_ganda": [
+    {
+      "pertanyaan": "NPWP memiliki fungsi utama dalam sistem administrasi perpajakan Indonesia. Manakah pernyataan yang paling tepat mengenai fungsi NPWP?",
+      "opsi": [
+        "Sebagai bukti bahwa seseorang telah melunasi seluruh kewajiban pajaknya.",
+        "Sebagai identitas wajib pajak yang digunakan dalam administrasi perpajakan.",
+        "Sebagai surat izin untuk menjalankan kegiatan usaha.",
+        "Sebagai bukti bahwa wajib pajak tidak memiliki tunggakan pajak.",
+        "Sebagai pengganti seluruh dokumen kependudukan."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seseorang telah memenuhi persyaratan subjektif dan objektif sebagai wajib pajak, tetapi tidak mendaftarkan diri untuk memperoleh NPWP. Apa konsekuensi yang dapat terjadi?",
+      "opsi": [
+        "Orang tersebut otomatis terbebas dari kewajiban perpajakan.",
+        "Orang tersebut hanya dikenakan teguran tanpa konsekuensi lainnya.",
+        "Direktorat Jenderal Pajak dapat menerbitkan NPWP secara jabatan sesuai ketentuan perpajakan.",
+        "Orang tersebut langsung kehilangan hak kepemilikan hartanya.",
+        "Orang tersebut tidak dapat dikenakan pajak sampai mendaftarkan diri."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Dalam sistem administrasi perpajakan terbaru, NPWP bagi wajib pajak orang pribadi penduduk Indonesia menggunakan format ....",
+      "opsi": [
+        "Nomor rekening bank nasional.",
+        "Nomor Kartu Keluarga.",
+        "Nomor Induk Kependudukan (NIK).",
+        "Nomor Surat Izin Mengemudi.",
+        "Nomor paspor."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak memiliki NPWP, tetapi tidak pernah melaporkan Surat Pemberitahuan (SPT) Tahunan meskipun telah memenuhi kewajiban untuk melaporkannya. Tindakan tersebut dapat mengakibatkan ....",
+      "opsi": [
+        "NPWP otomatis berubah menjadi tidak aktif tanpa konsekuensi.",
+        "Wajib pajak terbebas dari kewajiban membayar pajak.",
+        "Dikenakannya sanksi administrasi sesuai ketentuan perpajakan.",
+        "Penghapusan seluruh kewajiban pajak sebelumnya.",
+        "Pemindahan NPWP secara otomatis kepada anggota keluarga."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Manakah kondisi berikut yang paling tepat menjadi dasar penghapusan NPWP seorang wajib pajak orang pribadi?",
+      "opsi": [
+        "Wajib pajak mengalami penurunan penghasilan selama satu bulan.",
+        "Wajib pajak berpindah tempat tinggal ke kota lain.",
+        "Wajib pajak mengganti pekerjaan dari karyawan menjadi pengusaha.",
+        "Wajib pajak meninggal dunia dan tidak meninggalkan warisan atau harta peninggalan yang harus diselesaikan kewajiban perpajakannya.",
+        "Wajib pajak tidak menggunakan NPWP selama enam bulan."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Seorang karyawan memiliki penghasilan di bawah Penghasilan Tidak Kena Pajak (PTKP). Pernyataan yang paling tepat mengenai kewajiban kepemilikan NPWP adalah ....",
+      "opsi": [
+        "Setiap orang yang memiliki penghasilan wajib membayar pajak tanpa pengecualian.",
+        "Penghasilan di bawah PTKP selalu menyebabkan seseorang dilarang memiliki NPWP.",
+        "Kewajiban perpajakan tidak hanya ditentukan oleh kepemilikan NPWP, tetapi juga oleh terpenuhi atau tidaknya persyaratan subjektif dan objektif.",
+        "Setiap pemilik NPWP pasti wajib membayar PPh setiap bulan.",
+        "Orang yang penghasilannya di bawah PTKP otomatis dikenakan pajak final."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Apa perbedaan paling mendasar antara NPWP pusat dan NPWP cabang dalam administrasi perpajakan?",
+      "opsi": [
+        "NPWP pusat digunakan untuk wajib pajak badan, sedangkan NPWP cabang hanya untuk orang pribadi.",
+        "NPWP pusat mengidentifikasi wajib pajak, sedangkan identitas cabang digunakan untuk administrasi tempat kegiatan usaha atau lokasi tertentu sesuai ketentuan.",
+        "NPWP cabang digunakan untuk menghindari pembayaran pajak.",
+        "NPWP pusat hanya berlaku untuk transaksi luar negeri.",
+        "NPWP cabang tidak memiliki hubungan administrasi dengan NPWP pusat."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak pindah domisili dari Bandung ke Surabaya. Bagaimana tindakan yang tepat terkait administrasi NPWP?",
+      "opsi": [
+        "Mengajukan penghapusan NPWP dan membuat NPWP baru secara otomatis.",
+        "Membiarkan alamat lama karena NPWP tidak berkaitan dengan domisili.",
+        "Melakukan pemutakhiran data atau mengurus pemindahan tempat terdaftar sesuai ketentuan perpajakan.",
+        "Menggunakan NPWP milik orang lain di tempat tinggal baru.",
+        "Membuat dua NPWP agar dapat membayar pajak di kedua kota."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Mengapa seseorang tidak diperbolehkan memiliki lebih dari satu NPWP untuk dirinya sendiri dalam sistem administrasi perpajakan?",
+      "opsi": [
+        "Karena NPWP hanya boleh dimiliki oleh pegawai negeri.",
+        "Karena setiap orang hanya boleh membayar pajak satu kali seumur hidup.",
+        "Karena NPWP berfungsi sebagai identitas tunggal wajib pajak sehingga kepemilikan ganda dapat menimbulkan ketidaksesuaian administrasi perpajakan",
+        "Karena NPWP hanya berlaku untuk satu jenis penghasilan.",
+        "Karena kepemilikan NPWP kedua otomatis menghapus NPWP pertama."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak telah memenuhi persyaratan untuk memperoleh NPWP, tetapi sengaja menggunakan NPWP milik orang lain dalam transaksi perpajakan. Mengapa tindakan tersebut tidak dibenarkan?",
+      "opsi": [
+        "Karena NPWP hanya boleh digunakan untuk transaksi tunai.",
+        "Karena penggunaan NPWP orang lain dapat menyebabkan ketidaksesuaian identitas dan pertanggungjawaban perpajakan.",
+        "Karena NPWP hanya dapat digunakan oleh perusahaan besar.",
+        "Karena NPWP tidak boleh digunakan dalam transaksi bisnis.",
+        "Karena semua transaksi wajib dilakukan tanpa identitas pajak."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak telah membayar seluruh pajak yang terutang, tetapi tidak menyampaikan SPT Tahunan sesuai batas waktu yang ditentukan. Bagaimana konsekuensi yang dapat dikenakan?",
+      "opsi": [
+        "Tidak dikenakan sanksi karena pajak sudah dibayar lunas.",
+        "Dikenakan sanksi administrasi berupa denda karena terlambat menyampaikan SPT.",
+        "NPWP langsung dihapus oleh Direktorat Jenderal Pajak.",
+        "Seluruh pembayaran pajaknya dianggap tidak sah.",
+        "Wajib pajak langsung dikenakan sanksi pidana penjara."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak menemukan kesalahan dalam SPT Tahunan yang telah disampaikan, sehingga jumlah pajak yang sebenarnya terutang lebih besar daripada yang dilaporkan. Tindakan yang paling tepat adalah ....",
+      "opsi": [
+        "Membiarkan kesalahan karena SPT sudah diterima DJP.",
+        "Menghapus SPT yang telah disampaikan tanpa prosedur.",
+        "Menyampaikan pembetulan SPT sesuai ketentuan perpajakan dan melunasi kekurangan pembayaran pajak beserta sanksi jika berlaku.",
+        "Mengajukan penghapusan NPWP agar tidak diperiksa.",
+        "Membuat SPT baru menggunakan identitas wajib pajak lain."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Manakah pernyataan yang paling tepat mengenai perbedaan SPT Masa dan SPT Tahunan?",
+      "opsi": [
+        "SPT Masa digunakan untuk melaporkan kewajiban perpajakan dalam suatu masa pajak, sedangkan SPT Tahunan digunakan untuk melaporkan kewajiban perpajakan selama satu tahun pajak atau bagian tahun pajak.",
+        "SPT Masa hanya digunakan oleh wajib pajak orang pribadi, sedangkan SPT Tahunan hanya digunakan oleh badan usaha.",
+        "SPT Masa wajib dilaporkan sekali dalam lima tahun, sedangkan SPT Tahunan dilaporkan setiap bulan.",
+        "SPT Masa hanya berisi laporan aset, sedangkan SPT Tahunan hanya berisi laporan utang.",
+        "SPT Masa dan SPT Tahunan memiliki fungsi serta periode pelaporan yang sama."
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak menyampaikan SPT Tahunan dengan status kurang bayar, tetapi tidak segera melunasi kekurangan pajak tersebut. Apa akibat yang mungkin timbul?",
+      "opsi": [
+        "Kekurangan pajak otomatis dihapus setelah SPT diterima.",
+        "Wajib pajak memperoleh pengembalian pajak.",
+        "Wajib pajak dapat dikenakan sanksi administrasi sesuai ketentuan atas keterlambatan pembayaran pajak.",
+        "SPT langsung berubah menjadi status nihil.",
+        "Wajib pajak tidak perlu melakukan pembayaran selama memiliki NPWP."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Dalam pelaporan SPT Tahunan, seorang wajib pajak melaporkan seluruh penghasilannya, tetapi sengaja tidak mencantumkan sebagian harta yang dimilikinya. Mengapa tindakan tersebut dapat menjadi masalah dalam administrasi perpajakan?",
+      "opsi": [
+        "Karena SPT hanya digunakan untuk melaporkan jumlah pengeluaran.",
+        "Karena harta tidak memiliki hubungan dengan kewajiban perpajakan.",
+        "Karena informasi harta merupakan bagian dari data yang harus dilaporkan dalam SPT Tahunan sesuai ketentuan, sehingga penghilangan informasi dapat menyebabkan ketidakbenaran pelaporan.",
+        "Karena semua harta wajib dikenakan pajak penghasilan setiap tahun.",
+        "Karena pelaporan harta hanya diwajibkan kepada perusahaan besar."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Apa kepanjangan dari SSP dalam administrasi perpajakan?",
+      "opsi": [
+        "Surat Setoran Penghasilan",
+        "Surat Setoran Pajak",
+        "Surat Syarat Pajak",
+        "Sistem Setoran Pajak",
+        "Surat Simpan Pajak"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Apa fungsi utama Surat Setoran Pajak (SSP)?",
+      "opsi": [
+        "Mendaftarkan perusahaan baru.",
+        "Mengajukan pinjaman kepada bank.",
+        "Sebagai bukti pembayaran atau penyetoran pajak.",
+        "Menghapus kewajiban membayar pajak.",
+        "Mengajukan permohonan NPWP."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Siapa yang memiliki kewajiban melakukan pembayaran pajak?",
+      "opsi": [
+        "Hanya pegawai negeri.",
+        "Hanya pengusaha besar.",
+        "Hanya orang yang memiliki perusahaan.",
+        "Wajib pajak yang memiliki kewajiban membayar pajak.",
+        "Semua orang tanpa terkecuali."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Di mana wajib pajak dapat melakukan pembayaran atau penyetoran pajak?",
+      "opsi": [
+        "Di toko kelontong.",
+        "Di bank persepsi atau melalui kanal pembayaran resmi yang ditunjuk.",
+        "Di kantor pos tanpa layanan penerimaan pajak.",
+        "Di sekolah.",
+        "Di kantor kepolisian."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Apa akibatnya jika wajib pajak tidak membayar pajak sesuai ketentuan dan batas waktu yang berlaku?",
+      "opsi": [
+        "Mendapatkan hadiah dari pemerintah.",
+        "Otomatis terbebas dari pajak.",
+        "Mendapatkan pengurangan pajak.",
+        "Dapat dikenakan sanksi administrasi sesuai ketentuan perpajakan.",
+        "Mendapatkan NPWP baru."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Apa yang dimaksud dengan penghapusan NPWP?",
+      "opsi": [
+        "Proses pembuatan NPWP baru.",
+        "Proses mengubah alamat wajib pajak.",
+        "Proses menghapus identitas wajib pajak dari administrasi perpajakan karena telah memenuhi persyaratan.",
+        "Proses pembayaran pajak tahunan.",
+        "Proses pemindahan tempat kerja wajib pajak."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Siapa yang dapat mengajukan penghapusan NPWP?",
+      "opsi": [
+        "Orang yang baru mulai bekerja.",
+        "Wajib pajak yang sudah tidak memenuhi persyaratan sesuai ketentuan perpajakan.",
+        "Semua orang yang ingin menghindari pajak.",
+        "Orang yang baru memiliki usaha.",
+        "Semua orang yang memiliki penghasilan."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Apa salah satu alasan seseorang dapat mengajukan penghapusan NPWP?",
+      "opsi": [
+        "Mendapatkan pekerjaan baru.",
+        "Pindah rumah ke kota lain.",
+        "Membeli kendaraan baru.",
+        "Wajib pajak orang pribadi meninggal dunia dan tidak meninggalkan warisan atau harta peninggalan yang perlu diselesaikan kewajiban perpajakannya.",
+        "Mengganti nomor telepon."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Ke mana wajib pajak dapat mengajukan permohonan penghapusan NPWP?",
+      "opsi": [
+        "Kantor kelurahan.",
+        "Kantor kepolisian.",
+        "Kantor Pelayanan Pajak (KPP) atau melalui saluran administrasi perpajakan resmi.",
+        "Kantor sekolah.",
+        "Kantor kecamatan."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Apakah penghapusan NPWP berarti seluruh kewajiban pajak yang belum diselesaikan otomatis hilang?",
+      "opsi": [
+        "Ya, semua utang pajak langsung dihapus.",
+        "Ya, karena NPWP sudah tidak berlaku.",
+        "Tidak, kewajiban perpajakan yang masih harus diselesaikan tetap harus dipenuhi sesuai ketentuan.",
+        "Ya, jika wajib pajak mengajukan surat permohonan.",
+        "Tidak, tetapi wajib pajak tidak perlu melapor pajak lagi."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak telah menyampaikan SPT Tahunan dengan benar dan membayar pajak sesuai ketentuan. Namun, ia menerima surat pemeriksaan dari Direktorat Jenderal Pajak (DJP). Apa hak yang dimiliki wajib pajak dalam menghadapi pemeriksaan tersebut?",
+      "opsi": [
+        "Menolak seluruh proses pemeriksaan tanpa alasan.",
+        "Meminta agar seluruh data keuangannya dirahasiakan dari petugas pajak.",
+        "Meminta petugas pemeriksa menunjukkan tanda pengenal dan surat perintah pemeriksaan serta memberikan penjelasan yang diperlukan.",
+        "Menghentikan pemeriksaan dengan alasan telah membayar pajak.",
+        "Menghapus seluruh dokumen perpajakan yang dimilikinya."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak merasa keberatan terhadap jumlah pajak yang ditetapkan dalam Surat Ketetapan Pajak (SKP). Tindakan yang dapat dilakukan wajib pajak sesuai haknya adalah ....",
+      "opsi": [
+        "Mengabaikan SKP tanpa melakukan tindakan apa pun.",
+        "Mengajukan keberatan kepada DJP sesuai prosedur dan batas waktu yang ditentukan.",
+        "Menghapus NPWP agar tidak perlu membayar pajak.",
+        "Memindahkan seluruh hartanya kepada orang lain.",
+        "Menolak seluruh kewajiban perpajakan secara permanen."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam sistem perpajakan Indonesia, wajib pajak memiliki kewajiban untuk menyimpan dokumen yang berhubungan dengan perpajakan. Apa tujuan utama dari kewajiban tersebut?",
+      "opsi": [
+        "Agar wajib pajak dapat menghindari pemeriksaan pajak.",
+        "Agar seluruh dokumen dapat digunakan sebagai pengganti pembayaran pajak.",
+        "Untuk menyediakan bukti dan informasi yang diperlukan dalam pembuktian serta pemeriksaan kewajiban perpajakan.",
+        "Agar wajib pajak tidak perlu menyampaikan SPT Tahunan.",
+        "Untuk mengurangi jumlah pajak secara otomatis."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang wajib pajak menemukan bahwa dirinya telah membayar pajak lebih besar daripada jumlah pajak yang sebenarnya terutang. Berdasarkan hak wajib pajak, tindakan yang dapat dilakukan adalah ....",
+      "opsi": [
+        "Membiarkan kelebihan pembayaran tersebut tanpa melaporkannya.",
+        "Meminta pengembalian kelebihan pembayaran pajak sesuai ketentuan yang berlaku.",
+        "Menghentikan pembayaran pajak untuk selamanya.",
+        "Menggunakan NPWP milik orang lain.",
+        "Menghapus seluruh laporan pajak sebelumnya."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang pengusaha telah memenuhi persyaratan sebagai wajib pajak, tetapi sengaja tidak mendaftarkan diri, tidak membayar pajak, dan tidak melaporkan penghasilannya. Bagaimana tindakan tersebut ditinjau dari hak dan kewajiban wajib pajak?",
+      "opsi": [
+        "Diperbolehkan karena setiap orang bebas menentukan kewajiban pajaknya.",
+        "Diperbolehkan selama pengusaha tersebut belum pernah diperiksa.",
+        "Melanggar kewajiban perpajakan karena wajib pajak harus memenuhi kewajiban pendaftaran, pembayaran, dan pelaporan sesuai ketentuan.",
+        "Tidak melanggar aturan jika penghasilannya berasal dari usaha pribadi.",
+        "Diperbolehkan selama tidak memiliki karyawan."
+      ],
+      "jawaban": "C"
+    }
+  ],
+  "essay": [
+    {
+      "pertanyaan": "Jelaskan pengertian NPWP!"
+    },
+    {
+      "pertanyaan": "Jelaskan fungsi NPWP!"
+    },
+    {
+      "pertanyaan": "Akibat yang mungkin timbul apabila seseorang yang sudah memenuhi persyaratan sebagai Wajib Pajak tidak mendaftarkan diri untuk memperoleh NPWP!"
+    },
+    {
+      "pertanyaan": "Jelaskan syarat-syarat yang harus dipenuhi untuk mengajukan penghapusan NPWP"
+    },
+    {
+      "pertanyaan": "Apakah seseorang yang sudah tidak bekerja secara otomatis dapat menghapus NPWP-nya? Berikan alasan!"
+    }
+  ]
+}
