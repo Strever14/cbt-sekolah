@@ -1,406 +1,351 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Warta nya éta...",
+      "pertanyaan": "Biantara mangrupa kagiatan nepikeun pamadegan atawa informasi sacara lisan di hareupeun balaréa. Anu ngabédakeun biantara jeung paguneman biasa nyaéta ....",
       "opsi": [
-        "Carita fiksi anu ngandung amanat",
-        "Laporan ngeunaan kajadian anu anyar sarta penting dipikanyaho ku balaréa",
-        "Dongéng anu diwariskeun sacara turun-tumurun",
-        "Karangan ngeunaan pangalaman pribadi",
-        "Paguneman antara dua jalma"
+        "Biantara kudu dilakukeun ku dua jalma atawa leuwih.",
+        "Biantara miboga tujuan jeung susunan anu jelas pikeun nepikeun hiji perkara ka balaréa.",
+        "Biantara ngan ukur bisa dilakukeun dina acara resmi.",
+        "Biantara henteu merlukeun persiapan saméméhna.",
+        "Biantara leuwih ngutamakeun komunikasi dua arah."
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Tujuan utama warta nyaéta...",
+      "pertanyaan": "Dina hiji biantara, panyatur ngamimitian ku ngucapkeun salam, muji sukur ka Gusti, sarta ngahaturkeun nuhun ka panitia. Éta bagian kaasup kana ....",
       "opsi": [
-        "Méré hiburan",
-        "Méré naséhat",
-        "Méré informasi ka masarakat",
-        "Méré kritik",
-        "Méré pujian"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Unsur 5W+1H dina warta anu nuduhkeun \"saha\" nyaéta...",
-      "opsi": [
-        "What",
-        "When",
-        "Where",
-        "Who",
-        "How"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Patalékan \"Iraha kajadian éta lumangsung?\" mangrupa unsur...",
-      "opsi": [
-        "What",
-        "When",
-        "Where",
-        "Who",
-        "How"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Bagian warta anu ngandung inti informasi disebut...",
-      "opsi": [
-        "Judul",
-        "Lead",
+        "Bubuka",
         "Eusi",
         "Panutup",
-        "Ilustrasi"
+        "Kacindekan",
+        "Pedaran"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Perhatikeun sempalan biantara ieu!<br><br><blockquote>\"Hadirin anu ku sim kuring dipihormat, dina kasempetan ieu sim kuring badé ngadugikeun pentingna ngajaga kabersihan lingkungan sakola. Lingkungan anu beresih bakal nyiptakeun suasana diajar anu séhat tur pikaresepeun.\"</blockquote><br>Dumsar kana eusina, sempalan biantara kasebut kaasup kana ....",
+      "opsi": [
+        "Salam bubuka",
+        "Panghormat",
+        "Bubuka",
+        "Salam panutup",
+        "Ucapan nuhun"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Dina nyusun biantara, bagian eusi kudu disusun sacara sistematis. Hal anu paling penting pikeun diperhatikeun nyaéta ....",
+      "opsi": [
+        "Ngagunakeun kecap-kecap anu hésé kaharti.",
+        "Ngulang-ulang gagasan anu sarua.",
+        "Ngagunakeun kalimah panjang dina unggal paragraf.",
+        "Nempatkeun kacindekan dina bagian pangheulana.",
+        "Ngurutkeun gagasan ti anu utama nepi ka panjelasan anu ngarojong."
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Métode biantara anu dilakukeun sacara spontan tanpa persiapan naskah atawa latihan saméméhna disebut ....",
+      "opsi": [
+        "Manuskrip",
+        "Memoriter",
+        "Impromptu",
+        "Ékstémporan",
+        "Naratif"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Hiji panyatur geus nyiapkeun raraga biantara dina wangun poin-poin penting. Nalika nepikeun biantara, manéhna ngajelaskeun unggal poin ku basa sorangan. Métode ieu disebut ....",
+      "opsi": [
+        "Manuskrip",
+        "Impromptu",
+        "Memoriter",
+        "Ékstémporan",
+        "Déskripti"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Naon anu dimaksud biantara?",
+      "opsi": [
+        "Nulis pidangan di harepeun batur",
+        "Kagiatan nyarita di harepeun batur pikeun nepikeun informasi atawa beja",
+        "Ngajelaskeun carita sorangan",
+        "Macakeun sajak di tempat umum",
+        "Ngahaleuang di harepeun batur"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Judul warta anu hadé kudu...",
+      "pertanyaan": "Tujuan utama maca biantara nyaeta…",
       "opsi": [
-        "Panjang jeung rumit",
-        "Ngandung opini panulis",
-        "Singget, écés, sarta ngagambarkeun eusi",
-        "Maké kecap-kecap puitis",
-        "Henteu aya hubungan jeung eusi"
+        "Ngajak, mere informasi, ngayakinkeun",
+        "Ngawurkeun ide anu teu jelas",
+        "Ngalawak pikeun ngahibur",
+        "Nyaritakeun pangalaman sorangan",
+        "Nyaritakeun pangalaman batur"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Salah sahiji ciri biantara anu alus nyaeta…",
+      "opsi": [
+        "Ngagunakeun basa anu kasar",
+        "Henteu runtut jeung teu jelas",
+        "Make basa anu sopan sarta komunikasi anu lancar",
+        "Ngabodor ngenaan diri sorangan",
+        "Nyaritakeun hal anu teu aya hubunganana"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Warta kudu ditulis sacara...",
+      "pertanyaan": "Naha basa Sunda penting dina biantara?",
       "opsi": [
-        "Subjektif",
-        "Émosional",
-        "Objektif",
-        "Imajinatif",
-        "Dramatis"
+        "Pikeun ngajaga budaya jeung identitas",
+        "Sangkan hese dipikaharti ku audiens",
+        "Pikeun ngahibur ku cara anu beda",
+        "Pikeun dipake ku sakumna dunya",
+        "Sangkan gaya kadengena"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Kaunggulan utama métode ékstémporan dibandingkeun métode manuskrip nyaéta ....",
+      "opsi": [
+        "Panyatur bisa leuwih bébas ngajelaskeun gagasan bari tetep nyekel raraga biantara.",
+        "Panyatur henteu kudu ngarti kana materi.",
+        "Biantara bisa ditepikeun tanpa tujuan anu jelas.",
+        "Sakabéh eusi biantara kudu diapalkeun.",
+        "Panyatur henteu kudu merhatikeun pamiarsa."
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Dina biantara resmi, ngagunakeun basa Sunda anu merenah kudu merhatikeun undak-usuk basa. Tujuan utamana nyaéta ....",
+      "opsi": [
+        "Sangkan biantara kadéngé leuwih panjang.",
+        "Sangkan panyatur katingali leuwih pinter.",
+        "Sangkan pamiarsa ngarasa sieun ka panyatur.",
+        "Sangkan sakabéh kecap anu dipaké mangrupa basa buhun.",
+        "Sangkan komunikasi saluyu jeung kaayaan, kalungguhan, sarta jalma anu diajak nyarita."
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Dina nyieun biantara ngeunaan pentingna atikan karakter, panyatur ngasupkeun data ngeunaan ngaronjatna kasus bullying di sakola. Tujuan ngasupkeun data kasebut nyaéta ....",
+      "opsi": [
+        "Sangkan eusi biantara leuwih panjang.",
+        "Sangkan pamiarsa ngarasa sieun.",
+        "Sangkan pamadegan anu ditepikeun miboga dasar anu kuat jeung bisa dipercaya.",
+        "Sangkan biantara robah jadi laporan panalungtikan.",
+        "Sangkan panyatur henteu kudu méré kacindekan."
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Kalimah di handap anu mangrupa fakta nyaéta...",
+      "pertanyaan": "Perhatikeun sempalan biantara ieu!<br><br><blockquote>\"Urang salaku generasi ngora ulah ngan saukur mikaresep budaya deungeun, tapi ogé kudu reueus kana budaya sorangan. Lamun lain urang anu ngamumulé budaya Sunda, saha deui anu bakal ngajaga?\"</blockquote><br>Gaya basa anu digunakeun dina kalimah panungtung nyaéta ....",
       "opsi": [
-        "Festival budaya téh kacida alusna.",
-        "Acara éta paling narik di Jawa Barat",
-        "Festival budaya dilaksanakeun tanggal 10 Méi 2026.",
-        "Kegiatan éta pasti bakal suksés.",
-        "Panitia kacida kreatifna"
+        "Babandingan",
+        "Hiperbola",
+        "Personifikasi",
+        "Pananya rétoris",
+        "Litotes"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Dina hiji acara, panyatur nepikeun biantara ngeunaan kabersihan lingkungan. Tapi lolobana eusi biantara malah ngabahas sajarah kabentukna sakola. Kalemahan utama biantara kasebut nyaéta ....",
+      "opsi": [
+        "Kurangna salam bubuka.",
+        "Teu ngagunakeun métode manuskrip.",
+        "Teu aya ucapan nuhun.",
+        "Teu ngagunakeun basa lemes.",
+        "Eusi biantara henteu saluyu jeung jejer anu geus ditangtukeun."
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Perhatikeun sababaraha pernyataan ieu!<br><ol><li>Nangtukeun jejer biantara.</li><li>Nangtukeun tujuan biantara.</li><li>Nyusun raraga biantara.</li><li>Ngumpulkeun bahan jeung informasi.</li><li>Latihan nepikeun biantara.</li></ol>Urutan persiapan biantara anu paling logis nyaéta ....",
+      "opsi": [
+        "1 – 2 – 4 – 3 – 5",
+        "4 – 1 – 3 – 2 – 5",
+        "2 – 5 – 1 – 4 – 3",
+        "3 – 1 – 5 – 2 – 4",
+        "5 – 4 – 3 – 2 – 1"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Dina hiji acara resmi, panyatur nyebutkeun kalimah, \"Sakitu anu tiasa ku sim kuring didugikeun, hapunten bilih aya kalepatan dina cariosan.\" Kalimah kasebut miboga fungsi pikeun ....",
+      "opsi": [
+        "Ngawanohkeun jejer biantara.",
+        "Méré informasi anyar.",
+        "Nutup biantara bari némbongkeun sikep handap asor.",
+        "Ngajak pamiarsa pikeun ngajawab pananya.",
+        "Ngawanohkeun jalma anu hadir."
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Di handap ieu anu lain ciri-ciri warta nyaéta.....",
+      "pertanyaan": "Dina nepikeun biantara, gerak awak anu kaleuleuwihi bisa ngaganggu perhatian pamiarsa. Ku sabab éta, gerak awak kudu ....",
       "opsi": [
-        "Aktual",
-        "Faktual",
-        "Objektif",
-        "Imajinatif",
+        "Dipaké terus-terusan salila biantara.",
+        "Dihindarkeun sagemblengna.",
+        "Dilakukeun sacara spontan tanpa kontrol.",
+        "Saluyu jeung eusi omongan sarta henteu kaleuleuwihi.",
+        "Dipaké pikeun ngaganti komunikasi lisan."
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikeun sempalan biantara ieu!<br><br><blockquote>\"Hadirin anu dipihormat, kamajuan téknologi geus mawa loba mangpaat pikeun kahirupan urang. Sanajan kitu, lamun henteu digunakeun sacara wijaksana, téknologi ogé bisa mawa pangaruh négatif, utamana pikeun generasi ngora. Ku kituna, urang kudu bisa milih jeung milah informasi anu ditarima.\"</blockquote><br>Kacindekan anu paling luyu jeung sempalan biantara kasebut nyaéta ..",
+      "opsi": [
+        "Téknologi kudu dijauhan ku sakabéh generasi ngora.",
+        "Kamajuan téknologi ngan mawa pangaruh goréng.",
+        "Generasi ngora henteu meunang ngagunakeun internét.",
+        "Téknologi leuwih penting tibatan atikan karakter.",
+        "Téknologi kudu dimangpaatkeun sacara wijaksana sangkan mangpaatna bisa karasa jeung pangaruh goréngna bisa dihindari."
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Dina hiji acara resmi, saurang pejabat nepikeun biantara ku cara maca sakabéh eusi biantara anu geus disusun sacara lengkep. Métode biantara anu digunakeun nyaéta ....",
+      "opsi": [
+        "Dadakan",
+        "Catetan ringkes",
+        "Naskah",
+        "Talaran",
+        "Ékstémporan"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Hiji siswa meunang pancén biantara saminggu saméméh acara. Anjeunna nyusun téks biantara, tuluy ngapalkeun sakabéh eusina sangkan bisa ditepikeun tanpa maca naskah. Métode anu digunakeun nyaéta ....",
+      "opsi": [
+        "Dadakan",
+        "Catetan ringkes",
+        "Naskah",
+        "Ékstémporan",
+        "Talaran"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Bédana anu paling écés antara métode naskah jeung métode talaran dina biantara nyaéta ....",
+      "opsi": [
+        "Métode naskah henteu merlukeun persiapan, sedengkeun talaran merlukeun persiapan.",
+        "Métode naskah nepikeun biantara ku cara maca téks, sedengkeun talaran nepikeun biantara tina eusi anu geus diapalkeun.",
+        "Métode naskah ngan bisa dipaké dina acara hiburan, sedengkeun talaran dina acara resmi.",
+        "Métode naskah ngagunakeun catetan pondok, sedengkeun talaran henteu merlukeun latihan.",
+        "Métode naskah jeung talaran duanana dilakukeun sacara spontan."
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dina hiji acara kaagamaan, panyatur nepikeun biantara anu eusina ngajak pamiarsa pikeun leuwih ngadeukeutkeun diri ka Gusti, ningkatkeun kaimanan, sarta ngalaksanakeun ajaran agama dina kahirupan sapopoé. Biantara kasebut ngagunakeun ....",
+      "opsi": [
+        "Lagam agiator",
+        "Lagam didaktik",
+        "Lagam sentimental",
+        "Lagam religius",
+        "Lagam naratif"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Saurang panyatur nepikeun biantara kalayan sora anu lantang, pinuh ku sumanget, sarta ngagunakeun kecap-kecap anu ngagedurkeun émosi pamiarsa sangkan daék ngalakukeun parobahan. Lagam biantara anu digunakeun nyaéta ....",
+      "opsi": [
+        "Religius",
+        "Didaktik",
+        "Agiator",
+        "Sentimentil",
         "Informatif"
       ],
-      "jawaban": "D"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "Unsur \"where\" dina warta nuduhkeun...",
+      "pertanyaan": "Dina biantarana, saurang guru ngajelaskeun pentingna disiplin, tanggung jawab, jeung tata krama. Anjeunna ogé méré conto sarta naséhat sangkan siswa bisa ngabédakeun kalakuan anu hadé jeung anu goréng. Lagam anu paling luyu nyaéta ....",
       "opsi": [
-        "Waktu kajadian",
-        "Tempat kajadian",
-        "Jalma anu kalibet",
-        "Sabab kajadian",
-        "Cara kajadian"
+        "Religius",
+        "Didaktik",
+        "Agiator",
+        "Sentimentil",
+        "Informatif"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Kecap \"kumaha\" dina unsur warta kaasup...",
+      "pertanyaan": "Perhatikeun opat kaayaan biantara ieu!<br><ol><li>Panyatur ngajak masarakat pikeun babarengan ngalawan korupsi ku cara ngagedurkeun sumanget jeung kawani.</li><li>Panyatur ngajelaskeun ajaran agama sarta ngajak pamiarsa ningkatkeun ibadah.</li><li>Panyatur méré pangajaran ngeunaan pentingna atikan jeung disiplin.</li><li>Panyatur nyaritakeun pangorbanan indung kalayan tujuan ngahudangkeun rasa haru.</li></ol>Runtuyan lagam biantara anu bener nyaéta ....",
       "opsi": [
-        "What",
-        "Who",
-        "Where",
-        "When",
-        "How"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Warta anu eusina ngeunaan kajadian pulitik disebut...",
-      "opsi": [
-        "Warta olahraga",
-        "Warta hiburan",
-        "Warta pulitik",
-        "Warta ékonomi",
-        "Warta pendidikan"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Hal anu kudu dihindari dina nyusun warta nyaéta...",
-      "opsi": [
-        "Fakta",
-        "Data",
-        "Opini pribadi",
-        "Narasumber",
-        "Kajadian nyata"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Narasumber nyaéta...",
-      "opsi": [
-        "Panulis warta",
-        "Jalma anu méré informasi",
-        "Nu maca warta",
-        "Nu nyebarkeun berita",
-        "Panonton acara"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Kecap-kecap dina warta kudu....",
-      "opsi": [
-        "Ambigu",
-        "Sulit dipikaharti",
-        "Basajan tur écés",
-        "Puitis",
-        "Hiperbolis"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Bagian awal dina warta biasana disebut...",
-      "opsi": [
-        "Terasan",
-        "Panutup",
-        "Lampiran",
-        "Catetan",
-        "Ringkesan"
+        "Agiator – Religius – Didaktik – Sentimentil",
+        "Religius – Agiator – Sentimentil – Didaktik",
+        "Didaktik – Religius – Agiator – Sentimentil",
+        "Agiator – Didaktik – Religius – Sentimentil",
+        "Sentimentil – Religius – Didaktik – Agiator"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Unsur \"why\" dina warta ngajelaskeun...",
+      "pertanyaan": "Anu maca biantara disebut…",
       "opsi": [
-        "Tempat",
-        "Jalma",
-        "Alesan kajadian",
-        "Waktu",
-        "Cara"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Warta anu hadé kudu dumasar kana...",
-      "opsi": [
-        "Gosip",
-        "Fakta",
-        "Ramalan",
-        "Khayalan",
-        "Carita rakyat"
+        "Pangarang",
+        "Orator",
+        "Biografer",
+        "Juru tulis",
+        "Koreografer"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Media anu biasa nyebarkeun warta nyaéta...",
+      "pertanyaan": "Naon anu kudu dipigawe lamun biantara diharepeun masyarakat?",
       "opsi": [
-        "Surat kabar",
-        "Radio",
-        "Televisi",
-        "Media Digital",
-        "Leres Sadayana"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Kalimah anu merenah pikeun warta nyaéta...",
-      "opsi": [
-        "Jigana acara éta suksés.",
-        "Panginten loba nu datang",
-        "Acara dihadiran ku 500 urang peserta",
-        "Katingalina hadé pisan.",
-        "Sigana bakal rame"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Informasi anu can pasti kabeneranana disebut...",
-      "opsi": [
-        "Fakta",
-        "Data",
-        "Opini",
-        "Hoaks",
-        "Tiruan"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Warta kudu ngandung unsur aktual, hartina...",
-      "opsi": [
-        "Lucu",
-        "Anyar",
-        "Ringkes",
-        "Panjang",
-        "Lengkep"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Anu kaasup unsur \"what\" nyaéta...",
-      "opsi": [
-        "Saha nu kalibet",
-        "Iraha kajadian",
-        "Naon kajadianana",
-        "Di mana kajadian",
-        "Kumaha kajadian"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Warta anu nyaritakeun pertandingan Persib kaasup...",
-      "opsi": [
-        "Warta budaya",
-        "Warta pulitik",
-        "Warta olahraga",
-        "Warta pendidikan",
-        "Warta ékonomi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Kaobjektifan warta penting sangkan....",
-      "opsi": [
-        "Narik perhatian",
-        "Lucu dibaca",
-        "Dipercaya ku nu maca",
-        "Panjang eusina",
-        "Loba gambarna"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Anu lain sumber informasi pikeun nyusun warta nyaéta",
-      "opsi": [
-        "Wawancara",
-        "Observasi",
-        "Dokumen",
-        "Imajinasi",
-        "Data Lapangan"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Dina piramida tibalik, informasi pangpentingna diteundeun dina bagian",
-      "opsi": [
-        "Akhir",
-        "Tengah",
-        "Awal",
-        "Lampiran",
-        "Catetan"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Kalimah \"Numutkeun katerangan Kapolsek...\" nuduhkeun ayana...",
-      "opsi": [
-        "Judul",
-        "Narasumber",
-        "Opini",
-        "Simpulan",
-        "Komentar"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Warta anu nyaritakeun hasil panén patani kaasup kana widang",
-      "opsi": [
-        "Pertanian",
-        "Hiburan",
-        "Pulitik",
-        "Olahraga",
-        "Kasehatan"
+        "Ngahormat jeung mere salam heula",
+        "Ngobrol langsung ka topic utama",
+        "Henteu ngajenan anu ngadenge",
+        "Cicing terus nyiapkeun tulisan",
+        "Heureuy sangkan nyinggeng nu ngadenge"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Basa anu digunakeun dina warta nyaéta",
+      "pertanyaan": "Naon anu disebut intonasi dina biantara?",
       "opsi": [
-        "Basa ilmiah jeung puitis",
-        "Basa sapopoe anu eces",
-        "Basa sindiran",
-        "Basa kasar",
-        "Basa gaul"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Titénan ieu sempalan warta!<br><br><blockquote>\"Hujan gedé anu turun ti peuting nyababkeun sababaraha wewengkon di Kabupatén Bandung kakeueum. Numutkeun katerangan ti BPBD, cai mimiti naék kira-kira tabuh 03.00 WIB. Warga anu imahna aya di daérah rawan geus dievakuasi ka tempat anu leuwih aman.\"</blockquote><br>Dumasar kana sempalan di luhur, tujuan utama éta warta nyaéta...",
-      "opsi": [
-        "Ngajak masarakat sangkan henteu cicing di Kabupatén Bandung",
-        "Ngabéjaan ka masarakat ngeunaan kajadian caah jeung kaayaan warga",
-        "Ngajelaskeun kumaha cara nyieun tempat évakuasi",
-        "Ngabéjaan yén hujan gedé téh mangrupa kajadian anu biasa",
-        "Ngahibur pamaca ku carita ngeunaan musibah caah"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Dina nulis warta, basa anu digunakeun kudu lugas, écés, sarta dumasar kana fakta. Kalimah mana anu panghadéna pikeun dijadikeun kalimah warta?",
-      "opsi": [
-        "\"Sigana acara éta téh kacida pisan raména nepi ka teu kabayang ku akal.\"",
-        "\"Acara éta kacida éndahna jeung pasti matak resep ka sakabéh jalma.\"",
-        "\"Acara dimimitian tabuh 08.00 WIB sarta diiluan ku 250 urang siswa.\"",
-        "\"Acara éta téh pangalusna dibandingkeun jeung acara-acara séjénna.\"",
-        "\"Tangtu waé sakabéh siswa ngarasa bungah pisan nalika acara lumangsung.\""
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Dina hiji warta aya judul:<br><br><blockquote><b>\"Sakola di Kabupatén Bandung Ngalarapkeun Program Ngurangan Runtah Plastik\"</b></blockquote><br>Kalimah bubuka anu paling luyu jeung prinsip warta nyaéta...",
-      "opsi": [
-        "\"Runtah plastik téh memang geus jadi masalah anu matak pikahariwangeun ku sakabéh jalma.\"",
-        "\"Program ieu téh kacida alusna sarta dipiharep bisa ngarobah kabiasaan siswa.\"",
-        "\"Sababaraha sakola di Kabupatén Bandung mimiti ngalarapkeun program ngurangan runtah plastik pikeun ngurangan pamakéan plastik sakali paké.\"",
-        "\"Urang sadaya kudu sadar yén plastik téh henteu hadé pikeun lingkungan.\"",
-        "\"Sakola-sakola éta tangtu bakal jadi conto pikeun sakabéh sakola séjénna.\""
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Titénan ieu sempalan warta!<br><br><blockquote>\"Dina raraga miéling Poé Basa Indung Internasional, SMK X ngayakeun kagiatan pasanggiri biantara jeung maca sajak basa Sunda. Kagiatan anu dilaksanakeun di aula sakola éta diiluan ku 60 siswa ti kelas X nepi ka kelas XII. Nurutkeun panitia, kagiatan kasebut miboga tujuan pikeun numuwuhkeun rasa reueus siswa kana basa jeung budaya Sunda.\"</blockquote><br>Lamun ditilik tina unsur 5W+1H, informasi anu pangjelasna ngeunaan unsur \"Why\" dina éta warta nyaéta...",
-      "opsi": [
-        "Kagiatan dilaksanakeun di aula sakola",
-        "Kagiatan diiluan ku 60 siswa",
-        "Kagiatan dilaksanakeun dina raraga miéling Poé Basa Indung Internasional",
-        "Kagiatan miboga tujuan pikeun numuwuhkeun rasa reueus siswa kana basa jeung budaya Sunda",
-        "Kagiatan mangrupa pasanggiri biantara jeung maca sajak basa Sunda"
+        "Cara nyarios kalayan sora tarik pisan",
+        "Cara nyerat biantara dina kertas",
+        "Ngagunakeun sora anu datar tanpa variasi",
+        "Parobahan nada sora pikeun nepikeun maksud pesen",
+        "Cara nepikeun fakta tanpa nyarita tegas"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Warta anu hadé kudu miboga unsur 5W+1H. Dina hiji warta disebutkeun yén \"Dinas Pendidikan Kabupatén Bandung ngayakeun pasanggiri maca sajak tingkat SMA di Gedong Budaya Sabilulungan, Saptu (14/9/2026).\" Unsur warta anu can kacumponan dina éta kalimah nyaéta...",
+      "pertanyaan": "Dina hiji pasanggiri biantara, saurang pamilon nepikeun biantara ngeunaan pentingna ngajaga budaya Sunda. Saméméh tampil, manéhna geus nyusun naskah lengkep, tuluy ngapalkeun eusina. Nalika tampil, manéhna henteu maca naskah, tapi nepikeun biantara kalayan lancar. Sanajan kitu, manéhna tetep nyaluyukeun intonasi jeung éksprési sangkan pamiarsa ngarasa reueus kana budaya Sunda. Dumasar kana pedaran kasebut, métode jeung tujuan gaya nepikeun biantara anu digunakeun nyaéta ....",
       "opsi": [
-        "What jeung Who",
-        "When jeung Where",
-        "Why jeung How",
-        "Who jeung Why",
-        "Where jeung How"
+        "Catetan ringkes, kalayan lagam didaktik pikeun méré pangajaran.",
+        "Dadakan, kalayan lagam agiator pikeun ngagedurkeun sumanget.",
+        "Naskah, kalayan lagam religius pikeun nguatkeun kapercayaan.",
+        "Talaran, kalayan lagam sentimentil pikeun ngahudangkeun rasa émosional.",
+        "Talaran, kalayan lagam didaktik pikeun nepikeun pangajaran sacara sistematis."
       ],
-      "jawaban": "C"
+      "jawaban": "D"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Warta kudu nyumponan unsur 5W+1H. Jelaskeun naha unsur-unsur éta penting dina hiji warta sarta naon pangaruhna lamun salah sahiji unsur teu dicantumkeun!"
+      "pertanyaan": "Sebutkeun tilu tujuan utama dilaksanakeunana biantara!"
     },
     {
-      "pertanyaan": "Titénan warta di handap!<br><br><blockquote>\"Dina poé Senén, 2 Juni 2026, SMK Harapan Bangsa ngayakeun kagiatan donor darah di aula sakola. Kagiatan éta diiluan ku 150 siswa jeung guru. Numutkeun katerangan panitia, tujuan éta kagiatan pikeun ngabantu nyumponan kabutuhan stok darah PMI.\"</blockquote><br>Analisis unsur 5W+1H anu aya dina éta warta!"
+      "pertanyaan": "Jelaskeun opat métode nepikeun biantara, nyaéta dadakan, catetan ringkes, naskah, jeung talaran!"
     },
     {
-      "pertanyaan": "Jelaskeun bédana antara fakta jeung opini dina warta. Teras jieun masing-masing dua conto kalimah fakta jeung dua conto kalimah opini!"
+      "pertanyaan": "Naon bédana lagam religious jeung didaktik dina biantara? Jelaskeun masing-masing sarta pasihan conto jejer biantara anu cocok!"
     },
     {
-      "pertanyaan": "Wartawan dituntut pikeun objektif nalika nyusun warta. Kumaha cara ngajaga kaobjektifan dina nulis warta? Jelaskeun sahenteuna opat cara!"
+      "pertanyaan": "Hiji siswa meunang pancén nepikeun biantara dina acara miéling Poé Pendidikan Nasional. Nurutkeun hidep, métode jeung lagam biantara naon anu paling cocok dipaké? Jelaskeun alesanana!"
     },
     {
-      "pertanyaan": "Jieun hiji conto lead (terasan) warta ngeunaan kagiatan sakola dina 3--4 kalimah!"
+      "pertanyaan": "Jieun hiji conto paragraf biantara dina basa Sunda kalayan jejer \"Pentingna Ngamumulé Budaya Sunda di Kalangan Generasi Ngora\". Paragraf kudu ngandung ajakan ka pamiarsa sarta ngagunakeun basa anu merenah!"
     }
   ]
 }
