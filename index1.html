@@ -104,10 +104,13 @@
       --bg-card: rgba(30, 41, 59, 0.85);
       --bg-input: rgba(15, 23, 42, 0.6);
       --bg-modal: #1e293b;
+      --bg-table-head: rgba(56, 189, 248, 0.15);
+      --bg-table-stripe: rgba(255, 255, 255, 0.02);
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
       --text-heading: #38bdf8;
-      --border-color: rgba(255, 255, 255, 0.1);
+      --border-color: rgba(255, 255, 255, 0.12);
+      --table-border: rgba(255, 255, 255, 0.2);
       --option-hover: rgba(56, 189, 248, 0.08);
       --option-selected-bg: rgba(16, 185, 129, 0.15);
       --option-selected-border: #10b981;
@@ -122,10 +125,13 @@
       --bg-card: #ffffff;
       --bg-input: #f8fafc;
       --bg-modal: #ffffff;
+      --bg-table-head: #e0f2fe;
+      --bg-table-stripe: #f8fafc;
       --text-main: #1e293b;
       --text-muted: #64748b;
       --text-heading: #0284c7;
       --border-color: rgba(0, 0, 0, 0.08);
+      --table-border: #cbd5e1;
       --option-hover: rgba(2, 132, 199, 0.05);
       --option-selected-bg: rgba(16, 185, 129, 0.08);
       --option-selected-border: #10b981;
@@ -203,7 +209,7 @@
 
     @keyframes pulseWarning { from { opacity: 1; } to { opacity: 0.6; } }
 
-    .container { max-width: 600px; margin: 0 auto; padding: 12px 12px 0 12px; }
+    .container { max-width: 680px; margin: 0 auto; padding: 12px 12px 0 12px; }
     .subject-title { font-size: 16px; font-weight: 800; color: var(--text-main); margin-bottom: 12px; text-align: center; }
 
     .question-grid-container {
@@ -287,15 +293,144 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    .question-header { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
-    .question-number { background: var(--text-heading); color: #ffffff; font-weight: 800; font-size: 11px; padding: 3px 8px; border-radius: 6px; flex-shrink: 0; }
-    .soal-text { font-size: 14px; line-height: 1.5; color: var(--text-main); flex: 1; word-break: break-word; }
-    .soal-text img { max-width: 100%; height: auto; border-radius: 8px; margin-top: 8px; }
+    /* Tata letak header soal responsif agar ruang konten penuh */
+    .question-header {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .question-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .question-number {
+      background: var(--text-heading);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    .zoom-hint {
+      font-size: 10px;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    .soal-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-main);
+      width: 100%;
+      overflow-wrap: break-word;
+    }
+
+    /* Gambar standar di luar tabel */
+    .soal-text > img,
+    .soal-text p > img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 10px 0;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    /* ==========================================================
+       OPTIMASI TABEL & GAMBAR DI DALAM TABEL UNTUK SMARTPHONE
+       ========================================================== */
+    .table-scroll-container {
+      width: 100%;
+      margin: 12px 0;
+    }
+
+    .table-scroll-hint {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-heading);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .table-responsive-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 10px;
+      border: 1px solid var(--table-border);
+      background: var(--bg-input);
+    }
+
+    .table-responsive-wrapper::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .table-responsive-wrapper::-webkit-scrollbar-thumb {
+      background: var(--text-muted);
+      border-radius: 4px;
+    }
+
+    .soal-text table,
+    .option-text table {
+      width: max-content;
+      min-width: 100%;
+      border-collapse: collapse !important;
+      margin: 0 !important;
+      font-size: 13px;
+    }
+
+    .soal-text th,
+    .soal-text td,
+    .option-text th,
+    .option-text td {
+      border: 1px solid var(--table-border) !important;
+      padding: 10px 12px !important;
+      vertical-align: middle;
+      text-align: left;
+      min-width: 90px; /* Mencegah kolom gepeng */
+      line-height: 1.45;
+    }
+
+    .soal-text th,
+    .option-text th {
+      background-color: var(--bg-table-head) !important;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .soal-text tr:nth-child(even) td {
+      background-color: var(--bg-table-stripe);
+    }
+
+    /* Mencegah gambar di dalam tabel menyusut terlalu kecil */
+    .soal-text table img,
+    .option-text table img {
+      min-width: 135px !important;
+      max-width: 280px !important;
+      width: auto !important;
+      height: auto !important;
+      display: block;
+      margin: 4px auto;
+      border-radius: 6px;
+      background: #ffffff; /* Latar putih agar diagram/grafik transparan tetap terbaca jelas di dark mode */
+      padding: 4px;
+      cursor: zoom-in;
+    }
+
+    /* ========================================================== */
 
     .options-group { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
     .option-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       background: var(--bg-input);
       border: 1px solid var(--border-color);
       border-radius: 10px;
@@ -306,11 +441,12 @@
     }
     .option-item:active { background: var(--option-hover); }
     .option-item input[type="radio"] { position: absolute; opacity: 0; cursor: pointer; }
-    .option-custom-radio { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--text-muted); margin-right: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .option-custom-radio { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--text-muted); margin-right: 10px; margin-top: 2px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
     .option-item input[type="radio"]:checked + .option-custom-radio { border-color: #10b981; background: #10b981; }
     .option-item input[type="radio"]:checked + .option-custom-radio::after { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #ffffff; }
     .option-item.selected { background: var(--option-selected-bg); border-color: var(--option-selected-border); }
-    .option-text { font-size: 13px; color: var(--text-main); line-height: 1.3; }
+    .option-text { font-size: 13px; color: var(--text-main); line-height: 1.4; flex: 1; overflow-x: auto; }
+    .option-text > img { max-width: 100%; height: auto; border-radius: 6px; margin-top: 6px; display: block; cursor: zoom-in; }
 
     textarea { width: 100%; background: var(--bg-input); border: 1px solid var(--border-color); border-radius: 10px; padding: 12px; color: var(--text-main); font-size: 13px; outline: none; resize: vertical; margin-top: 8px; }
 
@@ -354,7 +490,8 @@
     .btn-next { background: var(--text-heading); color: #ffffff; border: none; }
     .btn-submit-exam { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: none; }
 
-    .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 1000; justify-content: center; align-items: center; padding: 16px; }
+    /* Modals */
+    .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 1000; justify-content: center; align-items: center; padding: 16px; }
     .modal-content { background: var(--bg-modal); padding: 24px 18px; border-radius: 16px; box-shadow: 0 15px 30px var(--shadow-color); text-align: center; max-width: 360px; width: 100%; border: 1px solid var(--border-color); animation: modalAppear 0.2s ease-out; }
     @keyframes modalAppear { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
     .modal-icon { font-size: 32px; margin-bottom: 8px; }
@@ -366,6 +503,43 @@
     .modal-btn-confirm { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; }
     .modal-btn-cancel { background: var(--border-color); color: var(--text-main); }
     .modal-btn-ok { background: var(--text-heading); color: #ffffff; font-weight: 700; }
+
+    /* Modal Lightbox Zoom Gambar */
+    .image-zoom-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.88);
+      z-index: 2000;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .image-zoom-modal img {
+      max-width: 95%;
+      max-height: 80vh;
+      border-radius: 10px;
+      background: #ffffff;
+      padding: 6px;
+      object-fit: contain;
+    }
+
+    .image-zoom-close {
+      margin-top: 16px;
+      padding: 10px 24px;
+      border-radius: 20px;
+      border: none;
+      background: #ffffff;
+      color: #0f172a;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -423,6 +597,12 @@
         </button>
       </div>
     </form>
+  </div>
+
+  <!-- Modal Zoom Gambar -->
+  <div id="imageZoomModal" class="image-zoom-modal" onclick="closeImageZoom()">
+    <img id="zoomedImage" src="" alt="Perbesaran Gambar">
+    <button type="button" class="image-zoom-close" onclick="closeImageZoom()">✕ Tutup Gambar</button>
   </div>
 
   <!-- Modals -->
@@ -483,7 +663,7 @@
     let timeLeft = 90 * 60;
     let timerInterval;
     let isAutoSubmitted = false;
-    let isSubmitting = false; // Flag anti-spam submit
+    let isSubmitting = false;
 
     // Theme Switcher
     function updateThemeUI(theme) {
@@ -499,6 +679,68 @@
       updateThemeUI(newTheme);
     };
     updateThemeUI(localStorage.getItem('cbt_theme') || 'dark');
+
+    // Modal Zoom Gambar
+    window.openImageZoom = function(src) {
+      const modal = document.getElementById('imageZoomModal');
+      const img = document.getElementById('zoomedImage');
+      img.src = src;
+      modal.style.display = 'flex';
+    };
+
+    window.closeImageZoom = function() {
+      document.getElementById('imageZoomModal').style.display = 'none';
+    };
+
+    // Merapikan tabel & gambar setelah soal dimuat
+    function enhanceTablesAndImages() {
+      const contentEl = document.getElementById("content");
+
+      // 1. Bungkus semua tabel agar bisa di-scroll horizontal tanpa gepeng
+      contentEl.querySelectorAll("table").forEach(table => {
+        if (table.parentElement.classList.contains("table-responsive-wrapper")) return;
+
+        // Hapus atribut width statis bawaan dari editor soal jika terlalu sempit
+        table.removeAttribute("width");
+        table.style.width = "";
+
+        const container = document.createElement("div");
+        container.className = "table-scroll-container";
+
+        const hint = document.createElement("div");
+        hint.className = "table-scroll-hint";
+        hint.innerHTML = "<span>⇄ Geser tabel ke samping untuk melihat seluruh kolom</span>";
+
+        const wrapper = document.createElement("div");
+        wrapper.className = "table-responsive-wrapper";
+
+        table.parentNode.insertBefore(container, table);
+        container.appendChild(hint);
+        wrapper.appendChild(table);
+        container.appendChild(wrapper);
+      });
+
+      // 2. Aktifkan klik-untuk-perbesar pada semua gambar di soal/tabel/opsi
+      contentEl.querySelectorAll("img").forEach(img => {
+        // Hapus width/height inline kecil jika berasal dari copy-paste Word/HTML
+        if (img.closest("table")) {
+          img.removeAttribute("width");
+          img.removeAttribute("height");
+        }
+
+        const card = img.closest(".question-card");
+        if (card) {
+          const hint = card.querySelector(".zoom-hint");
+          if (hint) hint.style.display = "inline-block";
+        }
+
+        img.addEventListener("click", function(e) {
+          e.preventDefault();
+          e.stopPropagation(); // Mencegah radio button ikut terklik saat zoom gambar opsi
+          openImageZoom(this.src);
+        });
+      });
+    }
 
     async function loadSoal() {
       try {
@@ -541,7 +783,10 @@
 
             card.innerHTML = `
               <div class="question-header">
-                <span class="question-number">#${qIndex}</span>
+                <div class="question-meta-row">
+                  <span class="question-number">Soal #${qIndex}</span>
+                  <span class="zoom-hint">🔍 Ketuk gambar untuk perbesar</span>
+                </div>
                 <div class="soal-text">${q.pertanyaan}</div>
               </div>
               <div class="options-group">${opsiHtml}</div>
@@ -561,7 +806,10 @@
 
             card.innerHTML = `
               <div class="question-header">
-                <span class="question-number">E${i+1}</span>
+                <div class="question-meta-row">
+                  <span class="question-number">Essay #${i+1}</span>
+                  <span class="zoom-hint">🔍 Ketuk gambar untuk perbesar</span>
+                </div>
                 <div class="soal-text">${q.pertanyaan}</div>
               </div>
               <textarea rows="4" name="essay${i}" placeholder="Tuliskan jawaban Anda..." oninput="onInputAnswer(${qIndex})"></textarea>
@@ -571,6 +819,7 @@
         }
 
         totalQuestionsCount = qIndex;
+        enhanceTablesAndImages();
         renderGridNav();
         showQuestion(1);
 
@@ -614,7 +863,6 @@
       activeGridBtn.classList.add('active');
       activeGridBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
-      // Update Nav Buttons
       document.getElementById("btnPrev").disabled = (index === 1);
       
       const btnNext = document.getElementById("btnNext");
@@ -628,7 +876,6 @@
         btnNext.onclick = () => navigateQuestion(1);
       }
 
-      // Update State Ragu
       const btnRagu = document.getElementById("btnRagu");
       if (raguState[index]) {
         btnRagu.classList.add("active");
