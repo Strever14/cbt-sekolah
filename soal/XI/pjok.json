@@ -1,406 +1,351 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Lari jarak pendek disebut juga dengan istilah ....",
+      "pertanyaan": "Dalam perlombaan lari sprint 100 meter, seorang pelari memiliki kecepatan reaksi yang baik, tetapi mengalami keterlambatan saat mencapai kecepatan maksimal. Faktor teknik yang paling perlu diperbaiki adalah ....",
       "opsi": [
-        "Marathon",
-        "Jogging",
-        "Sprint",
-        "Jalan cepat",
-        "Cross country"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Salah satu nomor yang termasuk lari jarak pendek adalah ....",
-      "opsi": [
-        "100 meter",
-        "1.000 meter",
-        "5.000 meter",
-        "10.000 meter",
-        "42 kilometer"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Start yang digunakan dalam perlombaan lari jarak pendek adalah ....",
-      "opsi": [
-        "Start berdiri",
-        "Start jongkok",
-        "Start melayang",
-        "Start berjalan",
-        "Start bebas"
+        "Posisi badan saat melewati garis finis",
+        "Koordinasi gerakan lengan dan tungkai saat akselerasi",
+        "Teknik pernapasan ketika berlari",
+        "Panjang langkah saat melakukan pendinginan",
+        "Posisi kaki ketika melakukan start berdiri"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Tujuan utama melakukan start dengan baik dalam lari jarak pendek adalah ....",
+      "pertanyaan": "Pada teknik start jongkok, posisi lutut kaki belakang sebaiknya berada di ....",
       "opsi": [
-        "Menghemat tenaga",
-        "Memperlambat gerakan",
-        "Menjaga tubuh tetap tegak",
-        "Mendapatkan dorongan dan kecepatan sejak awal",
-        "Mengurangi panjang langkah"
+        "Samping telapak kaki depan",
+        "Belakang garis start",
+        "Atas garis start",
+        "Dekat tumit kaki depan",
+        "Tanah di belakang garis start dengan posisi terlalu jauh"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Alat yang digunakan untuk membantu pelari melakukan start jongkok disebut ....",
+      "pertanyaan": "Seorang pelari melakukan start dengan mengangkat pinggul terlalu tinggi sehingga pusat gravitasi tubuh bergeser ke depan secara berlebihan. Dampak yang paling mungkin terjadi adalah ....",
       "opsi": [
-        "Tongkat estafet",
-        "Peluit",
-        "Starting block",
-        "Matras",
-        "Net"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Gerakan lengan saat melakukan lari jarak pendek dilakukan dengan cara ....",
-      "opsi": [
-        "Diam di samping badan",
-        "Diayunkan ke depan dan belakang secara aktif",
-        "Diayunkan ke samping",
-        "Diletakkan di pinggang",
-        "Diangkat ke atas kepala"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Saat melakukan start jongkok, posisi kedua tangan berada ....",
-      "opsi": [
-        "Di pinggang",
-        "Di atas kepala",
-        "Di belakang tubuh",
-        "Di samping badan",
-        "Di belakang garis start sebagai tumpuan"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Pada aba-aba \"siap\" dalam start jongkok, posisi pinggul sebaiknya ....",
-      "opsi": [
-        "Diangkat dan siap melakukan tolakan",
-        "Menyentuh tanah",
-        "Diturunkan serendah mungkin",
-        "Diputar ke samping",
-        "Diletakkan di belakang kaki"
+        "Dorongan awal menjadi kurang efektif dan keseimbangan terganggu",
+        "Frekuensi langkah meningkat secara otomatis",
+        "Kecepatan maksimal langsung tercapai",
+        "Panjang langkah menjadi lebih optimal",
+        "Waktu reaksi menjadi lebih cepat"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Aba-aba yang menandakan pelari mulai berlari adalah ....",
+      "pertanyaan": "Pada aba-aba \"Bersedia\" dalam start jongkok, posisi kedua tangan yang benar adalah ....",
       "opsi": [
-        "Bersedia",
-        "Siap",
-        "Ya atau bunyi pistol/pistol start",
-        "Berhenti",
-        "Istirahat"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Pelari yang melakukan gerakan sebelum aba-aba start yang sah dapat dinyatakan melakukan?",
-      "opsi": [
-        "Finish",
-        "False start",
-        "Sprint",
-        "Passing",
-        "Blocking"
+        "Mengepal di samping pinggang",
+        "Bertumpu pada tanah tepat di belakang garis start",
+        "Bertumpu pada tanah dengan posisi melewati garis start",
+        "Diletakkan di atas lutut",
+        "Diangkat sejajar dengan bahu"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Saat mendekati garis finis, pelari sebaiknya ....",
+      "pertanyaan": "Dalam lari sprint, gerakan ayunan lengan memiliki fungsi utama untuk ....",
       "opsi": [
-        "Berhenti sebelum garis finis",
-        "Memajukan dada ke depan",
-        "Duduk di lintasan",
-        "Berbalik arah",
-        "Melompat ke samping"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Latihan yang paling sesuai untuk meningkatkan kecepatan lari adalah ....",
-      "opsi": [
-        "Jalan santai",
-        "Latihan pernapasan",
-        "Sprint jarak pendek secara berulang",
-        "Duduk santai",
-        "Peregangan pasif saja"
+        "Mengurangi panjang langkah",
+        "Memperlambat gerakan tungkai",
+        "Menjaga keseimbangan dan membantu koordinasi gerakan tubuh",
+        "Mengurangi kebutuhan energi otot",
+        "Menggantikan fungsi dorongan kaki"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Lari estafet adalah nomor lari yang dilakukan secara ....",
+      "pertanyaan": "Seorang siswa melakukan latihan plank selama 90 detik. Komponen kebugaran jasmani yang paling dominan dikembangkan melalui latihan tersebut adalah ....",
       "opsi": [
-        "Individu tanpa pergantian",
-        "Bebas tanpa aturan",
-        "Berpasangan tanpa alat",
-        "Sendiri-sendiri",
-        "Bergantian dalam satu regu"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Alat yang digunakan dalam perlombaan lari estafet disebut ....",
-      "opsi": [
-        "Peluit",
-        "Starting block",
-        "Tongkat estafet",
-        "Bendera",
-        "Net"
+        "Kecepatan reaksi",
+        "Kelincahan",
+        "Daya tahan otot inti tubuh (core endurance)",
+        "Daya ledak tungkai",
+        "Ketepatan gerak"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Jumlah pelari dalam satu regu pada lari estafet 4 × 100 meter adalah ....",
+      "pertanyaan": "Dalam latihan kebugaran jasmani, prinsip <i>progressive overload</i> harus diterapkan secara bertahap. Apabila beban latihan ditingkatkan secara berlebihan dalam waktu singkat, risiko yang paling mungkin terjadi adalah ....",
       "opsi": [
-        "4 orang",
-        "2 orang",
-        "3 orang",
-        "5 orang",
-        "6 orang"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Tujuan utama pergantian tongkat dalam lari estafet adalah ....",
-      "opsi": [
-        "Mengurangi kecepatan pelari",
-        "Memberikan waktu istirahat",
-        "Mengubah lintasan",
-        "Memindahkan tongkat kepada pelari berikutnya tanpa mengganggu kecepatan",
-        "Menghentikan pelari"
+        "Peningkatan kemampuan secara instan",
+        "Penurunan kebutuhan pemulihan",
+        "Peningkatan kelentukan secara otomatis",
+        "Cedera dan kelelahan berlebihan akibat tubuh belum beradaptasi",
+        "Peningkatan koordinasi tanpa latihan"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Teknik menerima tongkat dengan melihat ke arah pemberi tongkat disebut teknik ....",
+      "pertanyaan": "Seorang siswa melakukan lari bolak-balik sejauh 10 meter dengan perubahan arah sebanyak beberapa kali dalam waktu secepat mungkin. Bentuk tes tersebut bertujuan mengukur ....",
       "opsi": [
-        "Visual",
-        "Nonvisual",
-        "Melayang",
-        "Jongkok",
-        "Berputar"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Dalam teknik nonvisual, penerima tongkat ....",
-      "opsi": [
-        "Selalu melihat ke belakang",
-        "Tidak melihat ke arah pemberi tongkat",
-        "Berhenti sebelum menerima tongkat",
-        "Berbalik arah",
-        "Duduk menunggu tongkat"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Pergantian tongkat estafet harus dilakukan di ....",
-      "opsi": [
-        "Garis finis",
-        "Tengah lapangan",
-        "Zona pergantian",
-        "Luar lintasan",
-        "Garis start saja"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Salah satu faktor penting dalam lari estafet adalah ....",
-      "opsi": [
-        "Panjang rambut",
-        "Banyaknya penonton",
-        "Warna pakaian",
-        "Ukuran sepatu",
-        "Kecepatan dan kerja sama tim"
+        "Daya tahan jantung dan paru-paru",
+        "Kekuatan otot perut",
+        "Kelentukan sendi pinggul",
+        "Daya tahan otot lengan",
+        "Kelincahan (agility)"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Saat memberikan tongkat, pelari sebaiknya ....",
+      "pertanyaan": "Seorang siswa ingin meningkatkan daya tahan jantung dan paru-paru. Program latihan yang paling tepat adalah ....",
       "opsi": [
-        "Berhenti total",
-        "Melempar tongkat",
-        "Menjatuhkan tongkat",
-        "Memberikan tongkat dengan teknik yang tepat kepada penerima",
-        "Berlari ke arah berlawanan"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Tongkat estafet sebaiknya diberikan dengan ....",
-      "opsi": [
-        "Dilempar ke udara",
-        "Diletakkan di tanah",
-        "Diserahkan secara terkontrol ke tangan penerima",
-        "Diputar terlebih dahulu",
-        "Didorong dengan kaki"
+        "Push-up dengan beban maksimal sebanyak satu kali",
+        "Latihan sit-up selama 20 detik",
+        "Lari kontinu dengan intensitas sedang selama 20–30 menit",
+        "Latihan lompat vertikal sebanyak tiga kali",
+        "Latihan peregangan statis selama 15 menit"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Pelari yang menerima tongkat harus mempersiapkan diri dengan ....",
+      "pertanyaan": "Seorang atlet melakukan latihan <i>circuit training</i> yang terdiri atas push-up, sit-up, squat jump, shuttle run, dan plank. Keunggulan utama metode latihan tersebut adalah ....",
       "opsi": [
-        "Duduk di lintasan",
-        "Berlari atau bergerak sesuai tanda dan waktu pergantian",
-        "Membelakangi lintasan",
-        "Berhenti di garis finis",
-        "Berjalan ke luar lintasan"
+        "Mengembangkan beberapa komponen kebugaran jasmani dalam satu rangkaian latihan",
+        "Hanya meningkatkan kekuatan otot lengan",
+        "Menghilangkan kebutuhan pemanasan",
+        "Mengembangkan satu kelompok otot saja",
+        "Mengurangi variasi gerakan dalam latihan"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Dalam perlombaan estafet 4 × 100 meter, seorang penerima tongkat mulai berlari terlalu lambat sehingga pemberi tongkat harus mengurangi kecepatannya. Dampak utama dari kesalahan tersebut adalah ....",
+      "opsi": [
+        "Waktu tempuh tim menjadi lebih singkat",
+        "Jarak pergantian tongkat menjadi lebih panjang",
+        "Kecepatan tim meningkat secara otomatis",
+        "Terjadi kehilangan momentum sehingga waktu tempuh tim bertambah",
+        "Penerima tongkat mendapatkan keuntungan saat finis"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Dalam teknik pergantian tongkat <i>downsweep</i>, posisi tangan penerima yang paling tepat adalah ....",
+      "opsi": [
+        "Telapak tangan menghadap ke atas dengan jari-jari terbuka",
+        "Tangan berada di belakang tubuh dengan telapak menghadap ke bawah",
+        "Kedua tangan diletakkan di depan dada",
+        "Tangan mengepal kuat di samping badan",
+        "Telapak tangan menghadap ke samping"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Hal yang paling menentukan keberhasilan pergantian tongkat adalah ....",
+      "pertanyaan": "Dalam lari estafet, seorang penerima tongkat melakukan gerakan mengulurkan tangan terlalu jauh ke belakang hingga tubuhnya kehilangan keseimbangan. Perbaikan teknik yang paling tepat adalah ....",
       "opsi": [
-        "Banyaknya penonton",
-        "Warna tongkat",
-        "Kecepatan suara aba-aba",
-        "Bentuk lapangan",
-        "Ketepatan waktu dan koordinasi antara pemberi dan penerima"
+        "Mengurangi kecepatan lari secara drastis",
+        "Memutar badan sepenuhnya ke belakang",
+        "Menyesuaikan posisi tangan agar stabil tanpa mengganggu gerakan lari",
+        "Menghentikan langkah sebelum menerima tongkat",
+        "Menggunakan kedua tangan untuk menerima tongkat"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Dalam perlombaan estafet 4 × 100 meter, seorang pelari menjatuhkan tongkat ketika melakukan pergantian. Apabila tongkat jatuh, prinsip yang harus diperhatikan ketika mengambilnya kembali adalah ....",
+      "opsi": [
+        "Tongkat boleh diambil oleh pelari dari tim mana pun",
+        "Pelari boleh keluar lintasan sejauh yang diperlukan",
+        "Pelari berikutnya harus langsung melanjutkan perlombaan tanpa tongkat",
+        "Tongkat harus dibiarkan sampai perlombaan selesai",
+        "Pelari yang menjatuhkan harus mengambilnya kembali tanpa menghalangi pelari lain"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Kemampuan tubuh untuk mengubah arah gerakan dengan cepat dan tepat disebut ....",
+      "pertanyaan": "Keberhasilan pergantian tongkat dalam estafet sangat dipengaruhi oleh komunikasi antarpelari. Bentuk komunikasi yang paling efektif dalam pergantian tongkat nonvisual adalah ....",
       "opsi": [
-        "Kekuatan",
-        "Kecepatan",
-        "Daya tahan",
-        "Kelentukan",
-        "Kelincahan"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Kebugaran jasmani adalah kemampuan tubuh untuk ....",
-      "opsi": [
-        "Melakukan aktivitas sehari-hari tanpa mengalami kelelahan berlebihan",
-        "Berolahraga sepanjang hari",
-        "Mengangkat beban seberat-beratnya",
-        "Berlari dengan kecepatan maksimal",
-        "Beristirahat sepanjang waktu"
+        "Menggunakan aba-aba suara yang telah disepakati",
+        "Menoleh ke belakang terus-menerus",
+        "Berteriak tanpa memperhatikan jarak",
+        "Menghentikan lari sebelum tongkat diberikan",
+        "Memberikan isyarat dengan kedua tangan"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Kemampuan otot untuk melakukan suatu gerakan dengan menggunakan tenaga disebut ....",
+      "pertanyaan": "Tujuan utama pelaksanaan tes <i>Bleep Test</i> dalam pengukuran kebugaran jasmani adalah ....",
       "opsi": [
-        "Kelentukan",
-        "Kekuatan",
-        "Kecepatan",
-        "Keseimbangan",
-        "Kelincahan"
+        "Mengukur kekuatan maksimal otot tungkai",
+        "Mengukur kelentukan persendian tubuh",
+        "Mengukur kemampuan koordinasi mata dan tangan",
+        "Mengukur daya tahan jantung dan paru-paru melalui aktivitas lari bertahap",
+        "Mengukur kecepatan reaksi terhadap rangsangan visual"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Dalam pelaksanaan <i>Bleep Test</i>, peserta harus berlari bolak-balik sejauh 20 meter mengikuti bunyi sinyal. Apabila peserta semakin lama semakin kesulitan mencapai garis sebelum bunyi berikutnya, hal tersebut menunjukkan ....",
+      "opsi": [
+        "Intensitas latihan semakin menurun",
+        "Kecepatan lari yang harus dipertahankan semakin meningkat",
+        "Jarak lintasan semakin panjang",
+        "Waktu istirahat semakin bertambah",
+        "Jumlah peserta semakin berkurang"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Latihan yang dilakukan secara teratur dapat meningkatkan ....",
+      "pertanyaan": "Seorang siswa mampu mencapai level 10 pada <i>Bleep Test</i>, sedangkan temannya hanya mencapai level 6. Berdasarkan hasil tersebut, kesimpulan yang paling tepat adalah ....",
       "opsi": [
-        "Rasa malas",
-        "Ketegangan tubuh",
-        "Kelelahan tubuh",
-        "Kebugaran jasmani",
-        "Risiko cedera"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Kemampuan tubuh melakukan aktivitas dalam waktu lama tanpa mengalami kelelahan berlebihan disebut ....",
-      "opsi": [
-        "Kecepatan",
-        "Kekuatan",
-        "Daya tahan",
-        "Kelentukan",
-        "Keseimbangan"
+        "Siswa pertama pasti memiliki kekuatan otot lebih besar",
+        "Siswa kedua memiliki kecepatan sprint lebih tinggi",
+        "Siswa pertama menunjukkan kemampuan daya tahan aerobik yang lebih baik berdasarkan hasil tes",
+        "Siswa kedua memiliki kelentukan lebih baik",
+        "Kedua siswa mempunyai kapasitas aerobik yang sama"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Renang gaya dada sering disebut juga dengan istilah ....",
+      "pertanyaan": "Peningkatan kecepatan pada setiap level <i>Bleep Test</i> bertujuan untuk ....",
       "opsi": [
-        "Gaya katak",
-        "Gaya bebas",
-        "Gaya punggung",
-        "Gaya kupu-kupu",
-        "Gaya samping"
+        "Mengurangi beban kerja jantung",
+        "Meningkatkan tuntutan kerja sistem kardiovaskular secara bertahap",
+        "Mengurangi frekuensi pernapasan secara langsung",
+        "Menghilangkan kebutuhan energi tubuh",
+        "Memperpendek jarak lintasan"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang peserta memiliki $VO_2\\max$ yang tinggi. Hal tersebut menunjukkan bahwa ....",
+      "opsi": [
+        "Tubuh mampu mempertahankan keseimbangan statis",
+        "Otot mampu melakukan kontraksi tanpa oksigen",
+        "Tubuh mampu melakukan peregangan secara maksimal",
+        "Tubuh mampu menghasilkan kekuatan maksimal dalam satu gerakan",
+        "Tubuh memiliki kemampuan menggunakan oksigen secara optimal ketika aktivitas intensif"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Tujuan utama permainan galah asin adalah ....",
+      "opsi": [
+        "Memasukkan bola ke daerah lawan sebanyak mungkin",
+        "Menjatuhkan seluruh pemain lawan",
+        "Menguasai garis tengah lapangan selama permainan",
+        "Mempertahankan bola agar tidak direbut lawan",
+        "Melewati penjagaan lawan hingga mencapai garis akhir dan kembali ke garis awal"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Dalam permainan galah asin, pemain penjaga harus memiliki kemampuan utama berupa ....",
+      "opsi": [
+        "Kecepatan melempar dan menangkap bola",
+        "Kelincahan bergerak serta kemampuan membaca arah pergerakan lawan",
+        "Kekuatan melompat setinggi mungkin",
+        "Ketepatan menendang bola",
+        "Kemampuan mempertahankan keseimbangan saat membawa bola"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Apabila seorang pemain penyerang berhasil melewati penjaga pertama, tetapi kemudian tersentuh penjaga pada garis berikutnya, maka ....",
+      "opsi": [
+        "Penyerang dinyatakan gagal sesuai aturan permainan yang disepakati",
+        "Penyerang boleh mengulang dari garis awal tanpa konsekuensi",
+        "Penyerang tetap memperoleh poin",
+        "Penjaga harus keluar dari lapangan",
+        "Permainan langsung dihentikan"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Gerakan kedua kaki pada renang gaya dada dilakukan dengan cara ....",
+      "pertanyaan": "Dalam permainan boy-boyan, strategi paling efektif bagi kelompok penyusun ketika tumpukan genting hampir selesai disusun adalah ....",
       "opsi": [
-        "Diluruskan terus-menerus",
-        "Diayunkan bergantian seperti gaya bebas",
-        "Ditekuk, dibuka, kemudian ditendangkan dan dirapatkan",
-        "Tidak digerakkan",
-        "Digerakkan ke atas dan bawah secara bersamaan"
+        "Memusatkan seluruh pemain di satu tempat",
+        "Membagi tugas antara pemain yang menyusun dan pemain yang mengalihkan perhatian lawan",
+        "Membiarkan satu pemain menyelesaikan seluruh susunan",
+        "Menghindari bola dengan berlari keluar lapangan",
+        "Menghentikan permainan sementara"
       ],
-      "jawaban": "C"
+      "jawaban": "B"
     },
     {
-      "pertanyaan": "Gerakan tangan pada renang gaya dada dilakukan dengan cara ....",
+      "pertanyaan": "Jika seorang pemain berhasil menjatuhkan tumpukan genting dengan lemparannya, tindakan kelompok penyusun selanjutnya adalah ....",
       "opsi": [
-        "Menarik tangan ke samping kemudian kembali ke depan",
-        "Mengayunkan satu tangan secara bergantian",
-        "Menggerakkan tangan ke atas kepala",
-        "Menahan tangan di samping badan",
-        "Menggerakkan tangan ke belakang terus-menerus"
+        "Langsung meninggalkan lapangan",
+        "Mengganti seluruh anggota kelompok",
+        "Menyerahkan bola kepada kelompok lawan",
+        "Menghentikan permainan",
+        "Berusaha menyusun kembali tumpukan genting sambil menghindari lemparan lawan"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Karakteristik utama renang gaya dada yang membedakannya dari gaya bebas adalah ....",
+      "opsi": [
+        "Gerakan kaki menyerupai tendangan katak dan dilakukan secara bersamaan",
+        "Kedua lengan bergerak secara bergantian",
+        "Gerakan kaki dilakukan secara bergantian",
+        "Posisi tubuh selalu miring ke samping",
+        "Pernapasan dilakukan dengan memutar kepala ke samping"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Koordinasi gerakan tangan, kaki, dan pernapasan dalam gaya dada bertujuan untuk ....",
+      "pertanyaan": "Dalam renang gaya dada, gerakan pengambilan napas yang paling tepat dilakukan ketika ...",
       "opsi": [
-        "Menghentikan gerakan tubuh",
-        "Mengurangi keseimbangan",
-        "Memperlambat gerakan",
-        "Menghasilkan gerakan renang yang efektif dan teratur",
-        "Membuat tubuh tenggelam"
+        "Kedua kaki sedang melakukan tendangan",
+        "Kedua lengan melakukan tarikan dan kepala terangkat ke atas permukaan air",
+        "Tubuh berada dalam posisi meluncur sepenuhnya",
+        "Kedua kaki diluruskan ke belakang",
+        "Kepala berada di bawah permukaan air"
       ],
-      "jawaban": "D"
+      "jawaban": "B"
     },
     {
-      "pertanyaan": "Setelah mengambil napas, wajah pada renang gaya dada sebaiknya ....",
+      "pertanyaan": "Kesalahan yang sering menyebabkan hambatan air semakin besar dalam renang gaya dada adalah ....",
       "opsi": [
-        "Tetap berada di atas air",
-        "Menoleh ke samping",
-        "Kembali masuk ke dalam air",
-        "Menghadap ke belakang",
-        "Menghadap ke atas terus-menerus"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Salah satu kesalahan yang perlu dihindari dalam renang gaya dada adalah ....",
-      "opsi": [
-        "Melakukan gerakan kaki secara terkoordinasi",
-        "Menahan napas terlalu lama dan tidak mengatur pernapasan dengan baik",
-        "Melakukan gerakan tangan ke depan",
         "Menjaga posisi tubuh tetap streamline",
-        "Mengatur irama gerakan"
+        "Melakukan gerakan kaki secara bersamaan",
+        "Melakukan gerakan meluncur setelah tendangan",
+        "Mengangkat kepala terlalu tinggi ketika mengambil napas",
+        "Meluruskan kedua lengan ke depan"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Urutan koordinasi gerakan renang gaya dada yang paling tepat adalah ....",
+      "opsi": [
+        "Tendangan kaki – meluncur – mengambil napas – tarikan tangan",
+        "Tarikan tangan – tendangan kaki – mengambil napas – meluncur",
+        "Meluncur – tendangan kaki – tarikan tangan – mengambil napas",
+        "Mengambil napas – meluncur – tendangan kaki – tarikan tangan",
+        "Tarikan tangan dan pengambilan napas – pemulihan tangan – tendangan kaki – meluncur"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Pada fase tarikan tangan renang gaya dada, kedua telapak tangan sebaiknya ....",
+      "opsi": [
+        "Mengarah ke belakang sepanjang waktu tanpa perubahan sudut",
+        "Menghadap ke luar dan ke belakang untuk membantu mendorong tubuh ke depan",
+        "Saling bertumpuk di depan dada",
+        "Bergerak bergantian seperti gaya bebas",
+        "Tetap lurus di atas permukaan air"
       ],
       "jawaban": "B"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Jelaskan pengertian lari jarak pendek (sprint) dan jelaskan tujuan utama dalam perlombaan lari jarak pendek!"
+      "pertanyaan": "Jelaskan tahapan teknik start jongkok dalam lari sprint mulai dari aba-aba “bersedia”, “siap”, hingga “ya”, serta analisis pengaruh setiap tahapan terhadap kecepatan awal pelari!"
     },
     {
-      "pertanyaan": "Jelaskan secara lengkap teknik start jongkok dalam lari jarak pendek!"
+      "pertanyaan": "Jelaskan perbedaan teknik pemberian tongkat estafet secara visual dan nonvisual. Analisis kelebihan dan kekurangan masing-masing teknik dalam perlombaan lari estafet!"
     },
     {
-      "pertanyaan": "Jelaskan teknik memberikan dan menerima tongkat dalam lari estafet!"
+      "pertanyaan": "Sebutkan dan jelaskan lima komponen kebugaran jasmani beserta contoh bentuk latihannya!"
     },
     {
-      "pertanyaan": "Jelaskan pengertian kekuatan dan berikan contoh latihan untuk meningkatkan kekuatan otot!"
+      "pertanyaan": "Sebutkan dan jelaskan empat teknik dasar yang harus dikuasai dalam renang gaya dada!"
     },
     {
-      "pertanyaan": "Jelaskan bagaimana teknik pengambilan napas pada renang gaya dada!"
+      "pertanyaan": "Jelaskan pengertian $VO_2\\max$ dan mengapa kemampuan tersebut penting bagi kebugaran jasmani seseorang!"
     }
   ]
 }
