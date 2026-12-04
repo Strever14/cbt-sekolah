@@ -1,65 +1,32 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Berpikir komputasional adalah cara berpikir untuk menyelesaikan masalah dengan ...",
+      "pertanyaan": "Proses mengatur sekumpulan data ke dalam urutan tertentu, baik dari nilai terkecil ke terbesar maupun sebaliknya, disebut ....",
       "opsi": [
-        "Menghafalkan semua rumus pemrograman",
-        "Menggunakan logika, sistematis, dan terstruktur",
-        "Mengandalkan perangkat keras komputer saja",
-        "Menyalin solusi orang lain",
-        "Menggunakan bahasa asing"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Empat pilar utama dalam berpikir komputasional adalah ...",
-      "opsi": [
-        "Dekomposisi, pengenalan pola, abstraksi, dan algoritma",
-        "Input, proses, output, dan storage",
-        "Hardware, software, brainware, dan network",
-        "Sorting, searching, stacking, dan queuing",
-        "Variabel, konstanta, operator, dan ekspresi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah diselesaikan disebut ...",
-      "opsi": [
-        "Abstraksi",
-        "Dekomposisi",
-        "Pengenalan pola",
-        "Algoritma",
-        "Enkapsulasi"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Mengabaikan detail yang tidak perlu dan fokus pada informasi penting disebut ...",
-      "opsi": [
-        "Dekomposisi",
-        "Pengenalan pola",
-        "Abstraksi",
-        "Algoritma",
-        "Iterasi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Mengurutkan data dari nilai terkecil ke terbesar disebut pengurutan ...",
-      "opsi": [
-        "Descending",
-        "Ascending",
-        "Random",
+        "Searching",
+        "Sorting",
         "Stacking",
-        "Queuing"
+        "Queueing",
+        "Filtering"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Algoritma sorting yang bekerja dengan cara membandingkan dua elemen bersebelahan dan menukarnya jika urutannya salah, lalu mengulang proses hingga seluruh data terurut disebut ...",
+      "pertanyaan": "Pengurutan data yang dilakukan mulai dari nilai terbesar menuju nilai terkecil (misalnya dari Z ke A atau 100 ke 1) disebut pengurutan secara ....",
       "opsi": [
-        "Insertion Sort",
+        "Ascending",
+        "Descending",
+        "Linear",
+        "Sequential",
+        "Random"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Metode pengurutan yang bekerja dengan cara membandingkan dua elemen yang bersebelahan dan menukarnya jika urutannya salah secara berulang-ulang disebut ....",
+      "opsi": [
         "Selection Sort",
+        "Insertion Sort",
         "Bubble Sort",
         "Merge Sort",
         "Quick Sort"
@@ -67,62 +34,51 @@
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Algoritma sorting yang bekerja dengan cara menyisipkan setiap elemen ke posisi yang tepat pada bagian data yang sudah terurut disebut ...",
+      "pertanyaan": "Perhatikan deretan angka berikut: [15, 8, 22, 4, 11]. Jika dilakukan pengurutan secara <i>ascending</i> menggunakan Selection Sort, angka berapakah yang akan menempati posisi paling kiri pada langkah pertama?",
       "opsi": [
-        "Insertion Sort",
-        "Selection Sort",
-        "Bubble Sort",
-        "Merge Sort",
-        "Quick Sort"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Algoritma sorting yang bekerja dengan cara mencari nilai terkecil dari data yang belum terurut, lalu menukarnya dengan elemen pada posisi paling awal disebut ...",
-      "opsi": [
-        "Insertion Sort",
-        "Selection Sort",
-        "Bubble Sort",
-        "Merge Sort",
-        "Quick Sort"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Algoritma sorting yang menggunakan pendekatan divide and conquer dengan cara membagi data menjadi dua bagian, mengurutkan masing-masing, lalu menggabungkannya kembali disebut ...",
-      "opsi": [
-        "Insertion Sort",
-        "Selection Sort",
-        "Bubble Sort",
-        "Merge Sort",
-        "Quick Sort"
+        "15",
+        "8",
+        "22",
+        "4",
+        "11"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Algoritma sorting yang memilih sebuah elemen sebagai pivot, lalu mempartisi data menjadi dua bagian (lebih kecil dan lebih besar dari pivot) disebut ...",
+      "pertanyaan": "Teknik pengurutan yang cara kerjanya mirip dengan saat seseorang mengurutkan kartu remi di tangannya dengan cara menyisipkan elemen ke posisi yang tepat disebut ....",
       "opsi": [
-        "Insertion Sort",
-        "Selection Sort",
         "Bubble Sort",
-        "Merge Sort",
-        "Quick Sort"
+        "Selection Sort",
+        "Insertion Sort",
+        "Heap Sort",
+        "Radix Sort"
       ],
-      "jawaban": "E"
+      "jawaban": "C"
     },
     {
-      "pertanyaan": "Struktur data yang menerapkan prinsip LIFO (Last In First Out) adalah ...",
+      "pertanyaan": "Berikut ini yang merupakan manfaat utama penerapan algoritma <i>sorting</i> dalam kehidupan sehari-hari maupun sistem komputer adalah ....",
       "opsi": [
-        "Queue",
-        "Stack",
-        "Array",
-        "Linked List",
-        "Tree"
+        "Menambah kapasitas penyimpanan harddisk",
+        "Mempercepat proses pencarian (searching) data",
+        "Menghapus data yang terduplikasi secara otomatis",
+        "Mengubah tipe data teks menjadi angka",
+        "Mempercepat koneksi jaringan internet"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Operasi untuk menambahkan elemen ke dalam stack disebut ...",
+      "pertanyaan": "Struktur data linear yang menerapkan prinsip LIFO (<i>Last In, First Out</i>) adalah ....",
+      "opsi": [
+        "Queue",
+        "Array",
+        "Stack",
+        "Tree",
+        "Graph"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Pada struktur data Stack, operasi untuk menambahkan elemen baru ke bagian paling atas tumpukan disebut ....",
       "opsi": [
         "Pop",
         "Push",
@@ -133,274 +89,318 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Operasi untuk mengambil dan menghapus elemen dari stack disebut ...",
+      "pertanyaan": "Operasi yang digunakan untuk menghapus sekaligus mengambil elemen teratas pada struktur data Stack disebut ....",
       "opsi": [
         "Push",
+        "Insert",
         "Pop",
-        "Enqueue",
         "Dequeue",
-        "Insert"
+        "Append"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Sebuah stack kosong menerima urutan operasi berikut: Push(10), Push(20), Pop(), Push(30), Push(40), Pop(). Elemen apakah yang berada di posisi paling atas (TOP) setelah seluruh operasi selesai?",
+      "opsi": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "Kosong"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Penerapan nyata dari konsep struktur data Stack pada aplikasi perkantoran atau peramban web adalah ....",
+      "opsi": [
+        "Daftar antrean pencetakan dokumen pada printer",
+        "Fitur Undo (Ctrl+Z) dan tombol Back pada browser",
+        "Daftar putar lagu secara berurutan dari awal",
+        "Sistem antrean pengambilan nomor di bank",
+        "Pengurutan nama siswa berdasarkan abjad"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Struktur data yang menerapkan prinsip FIFO (First In First Out) adalah ...",
+      "pertanyaan": "Kondisi ketika kita mencoba melakukan operasi <i>Pop</i> pada sebuah Stack yang tidak memiliki elemen sama sekali disebut ....",
+      "opsi": [
+        "Stack Overflow",
+        "Stack Underflow",
+        "Deadlock",
+        "Syntax Error",
+        "Buffer Full"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Struktur data yang bekerja berdasarkan prinsip FIFO (<i>First In, First Out</i>) adalah ....",
       "opsi": [
         "Stack",
         "Queue",
-        "Array",
-        "Graph",
-        "Tree"
+        "Record",
+        "Pointer",
+        "Matrix"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Operasi untuk menambahkan elemen ke dalam queue disebut ...",
+      "pertanyaan": "Pada struktur data Queue, proses penambahan data baru selalu dilakukan pada bagian ujung belakang yang disebut ....",
       "opsi": [
+        "Front / Head",
+        "Top",
+        "Rear / Tail",
+        "Root",
+        "Base"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Istilah operasi untuk mengeluarkan atau menghapus elemen yang berada di posisi paling depan pada Queue adalah ....",
+      "opsi": [
+        "Enqueue",
         "Push",
         "Pop",
-        "Enqueue",
         "Dequeue",
         "Peek"
       ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Operasi untuk mengambil dan menghapus elemen dari queue disebut ...",
-      "opsi": [
-        "Push",
-        "Pop",
-        "Enqueue",
-        "Dequeue",
-        "Insert"
-      ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Contoh penerapan queue dalam kehidupan sehari-hari adalah ...",
+      "pertanyaan": "Sebuah antrean (Queue) menerima perintah berikut secara berurutan: Enqueue('A'), Enqueue('B'), Dequeue(), Enqueue('C'), Dequeue(). Elemen apa yang tersisa di dalam antrean tersebut?",
       "opsi": [
-        "Tumpukan piring",
-        "Antrian pembelian tiket",
-        "Undo pada aplikasi",
-        "Back button browser",
-        "Tumpukan buku"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Contoh penerapan stack dalam kehidupan sehari-hari adalah ...",
-      "opsi": [
-        "Antrian bank",
-        "Antrian kasir",
-        "Fitur Undo pada aplikasi pengolah kata",
-        "Antrian tol",
-        "Antrian rumah sakit"
+        "A",
+        "B",
+        "C",
+        "A dan B",
+        "B dan C"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Integrasi aplikasi perkantoran berarti ...",
+      "pertanyaan": "Berikut ini yang merupakan contoh penerapan prinsip Queue dalam sistem komputer adalah ....",
       "opsi": [
-        "Menggabungkan beberapa aplikasi perkantoran agar saling terhubung dan dapat bertukar data",
-        "Menghapus aplikasi perkantoran",
-        "Menginstal ulang sistem operasi",
-        "Membuat aplikasi baru dari nol",
-        "Menjual aplikasi perkantoran"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Berikut ini yang termasuk aplikasi perkantoran adalah ...",
-      "opsi": [
-        "Microsoft Word, Excel, dan PowerPoint",
-        "Photoshop, CorelDraw, dan Illustrator",
-        "Visual Studio, Eclipse, dan NetBeans",
-        "WinRAR, 7-Zip, dan WinZip",
-        "VLC, Media Player, dan Spotify"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Fitur Mail Merge pada Microsoft Word digunakan untuk ...",
-      "opsi": [
-        "Menggabungkan dokumen utama dengan sumber data untuk membuat surat massal",
-        "Menghitung nilai rata-rata",
-        "Membuat presentasi",
-        "Mengedit foto",
-        "Membuat animasi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Integrasi antara Microsoft Excel dan Microsoft Word dapat dilakukan dengan cara ...",
-      "opsi": [
-        "Copy-Paste atau OLE (Object Linking and Embedding)",
-        "Menghapus file Excel",
-        "Mengubah format file menjadi JPG",
-        "Menginstal ulang Windows",
-        "Mematikan komputer"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Berikut ini yang bukan merupakan manfaat integrasi aplikasi perkantoran adalah ...",
-      "opsi": [
-        "Meningkatkan efisiensi kerja",
-        "Mengurangi kesalahan input data",
-        "Mempercepat proses pembuatan laporan",
-        "Membuat pekerjaan menjadi lebih lambat",
-        "Memudahkan berbagi data antar aplikasi"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Perhatikan data berikut: 5, 3, 8, 1, 9. Jika diurutkan secara ascending menggunakan Bubble Sort, hasil akhirnya adalah ...",
-      "opsi": [
-        "1, 3, 5, 8, 9",
-        "9, 8, 5, 3, 1",
-        "5, 3, 8, 1, 9",
-        "1, 5, 3, 8, 9",
-        "9, 1, 8, 3, 5"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perhatikan data berikut: 7, 2, 9, 4, 6. Jika diurutkan secara ascending menggunakan Selection Sort, hasil akhirnya adalah ...",
-      "opsi": [
-        "2, 4, 6, 7, 9",
-        "9, 7, 6, 4, 2",
-        "7, 2, 9, 4, 6",
-        "2, 7, 4, 9, 6",
-        "6, 4, 9, 2, 7"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perhatikan data berikut: 4, 1, 3, 2. Jika diurutkan secara ascending menggunakan Insertion Sort, urutan langkah yang benar adalah ...",
-      "opsi": [
-        "1, 4, 3, 2 → 1, 3, 4, 2 → 1, 2, 3, 4",
-        "4, 1, 3, 2 → 4, 3, 1, 2 → 4, 3, 2, 1",
-        "1, 2, 3, 4 → 4, 3, 2, 1",
-        "4, 3, 2, 1 → 1, 2, 3, 4",
-        "1, 4, 2, 3 → 1, 2, 4, 3 → 1, 2, 3, 4"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Algoritma sorting yang paling efisien untuk data berukuran besar adalah ...",
-      "opsi": [
-        "Bubble Sort",
-        "Insertion Sort",
-        "Selection Sort",
-        "Merge Sort dan Quick Sort",
-        "Semua sama efisien"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Kompleksitas waktu rata-rata algoritma Quick Sort adalah ...",
-      "opsi": [
-        "O(n)",
-        "O(n log n)",
-        "O(n^2)",
-        "O(log n)",
-        "O(1)"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Kompleksitas waktu terburuk algoritma Bubble Sort adalah ...",
-      "opsi": [
-        "O(n)",
-        "O(n log n)",
-        "O(n^2)",
-        "O(log n)",
-        "O(1)"
+        "Tumpukan piring bersih di rak dapur",
+        "Riwayat penelusuran halaman web (History Back)",
+        "Antrean dokumen yang dikirim ke printer (Print Spooler)",
+        "Pemanggilan fungsi rekursif dalam pemrograman",
+        "Membatalkan ketikan terakhir menggunakan Ctrl+Z"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Dalam konteks berpikir komputasional, membuat langkah-langkah penyelesaian masalah secara runtut dan logis disebut ...",
+      "pertanyaan": "Perbedaan mendasar antara struktur data Stack dan Queue terletak pada ....",
       "opsi": [
-        "Dekomposisi",
-        "Abstraksi",
-        "Pengenalan pola",
-        "Algoritma",
-        "Evaluasi"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Perhatikan pernyataan berikut!<br><br><blockquote>\"Sebuah tumpukan piring di dapur. Piring yang terakhir diletakkan akan menjadi piring yang pertama diambil.\"</blockquote><br>Pernyataan tersebut merupakan contoh dari struktur data ...",
-      "opsi": [
-        "Queue",
-        "Stack",
-        "Array",
-        "Tree",
-        "Graph"
+        "Jenis data yang dapat disimpan di dalamnya",
+        "Aturan urutan masuk dan keluarnya elemen data",
+        "Kapasitas maksimal memori yang digunakan",
+        "Bahasa pemrograman yang digunakan untuk membuatnya",
+        "Kecepatan prosesor saat membaca data"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perhatikan pernyataan berikut!<br><br><blockquote>\"Di loket pembayaran, orang yang datang pertama akan dilayani terlebih dahulu.\"</blockquote><br>Pernyataan tersebut merupakan contoh dari struktur data ...",
+      "pertanyaan": "Tiga komponen utama pembentuk sistem komputer yang saling berkaitan dan tidak dapat dipisahkan adalah ....",
       "opsi": [
-        "Stack",
-        "Queue",
-        "Array",
-        "Tree",
-        "Graph"
+        "Input, Process, dan Output",
+        "Hardware, Software, dan Brainware",
+        "CPU, RAM, dan Harddisk",
+        "Monitor, Keyboard, dan Mouse",
+        "Windows, Linux, dan MacOS"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perintah untuk menggabungkan data dari Microsoft Excel ke Microsoft Word dengan tetap terhubung ke sumber data disebut ...",
+      "pertanyaan": "Komponen CPU yang bertugas melakukan perhitungan aritmatika (penjumlahan, pengurangan) serta operasi logika (perbandingan) adalah ....",
       "opsi": [
-        "Copy-Paste biasa",
-        "Object Linking and Embedding (OLE)",
-        "Screenshot",
-        "Export to PDF",
-        "Print Screen"
+        "Control Unit (CU)",
+        "Arithmetic Logic Unit (ALU)",
+        "Register",
+        "Random Access Memory (RAM)",
+        "Read Only Memory (ROM)"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Berikut ini yang merupakan contoh integrasi antara aplikasi pengolah kata dan aplikasi presentasi adalah ...",
+      "pertanyaan": "Perangkat keras berikut yang seluruhnya termasuk ke dalam kategori perangkat keluaran (<i>Output Device</i>) adalah ....",
       "opsi": [
-        "Menyisipkan tabel dari Word ke PowerPoint",
-        "Mengedit foto di Photoshop",
-        "Menghitung nilai di Excel",
-        "Mengirim email",
-        "Mencetak dokumen"
+        "Keyboard, Scanner, dan Microphone",
+        "Monitor, Printer, dan Speaker",
+        "Mouse, Joystick, dan Webcam",
+        "Flashdisk, Harddisk, dan SSD",
+        "Processor, Motherboard, dan RAM"
       ],
-      "jawaban": "A"
+      "jawaban": "B"
     },
     {
-      "pertanyaan": "Manfaat utama dari integrasi aplikasi perkantoran dalam dunia kerja adalah ...",
+      "pertanyaan": "Memori utama komputer yang bersifat <i>volatile</i> (data akan hilang jika aliran listrik mati) dan berfungsi menyimpan data sementara saat program berjalan adalah ....",
       "opsi": [
-        "Meningkatkan efisiensi dan produktivitas kerja",
-        "Membuat pekerjaan menjadi lebih rumit",
-        "Menambah biaya operasional",
-        "Mengurangi jumlah karyawan",
-        "Memperlambat proses kerja"
+        "Hard Disk Drive (HDD)",
+        "Solid State Drive (SSD)",
+        "Random Access Memory (RAM)",
+        "Read Only Memory (ROM)",
+        "Compact Disc (CD)"
       ],
-      "jawaban": "A"
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Perangkat lunak yang berfungsi menjembatani komunikasi antara perangkat keras komputer dengan pengguna serta mengelola seluruh sumber daya komputer disebut ....",
+      "opsi": [
+        "Perangkat lunak aplikasi (Application Software)",
+        "Sistem operasi (Operating System)",
+        "Perangkat lunak pemrograman (Programming Software)",
+        "Perangkat lunak utilitas (Utility Software)",
+        "Perangkat keras masukan (Input Device)"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam siklus pemrosesan data pada sistem komputer, urutan tahapan kerja yang benar adalah ....",
+      "opsi": [
+        "Process – Input – Output – Storage",
+        "Input – Process – Output – Storage",
+        "Storage – Input – Output – Process",
+        "Input – Output – Process – Storage",
+        "Output – Process – Input – Storage"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Bidang ilmu yang mempelajari hubungan, perancangan, evaluasi, dan implementasi sistem komputer yang interaktif untuk digunakan oleh manusia disebut ....",
+      "opsi": [
+        "Jaringan Komputer (Computer Network)",
+        "Kecerdasan Artifisial (Artificial Intelligence)",
+        "Interaksi Manusia dan Komputer (Human-Computer Interaction)",
+        "Rekayasa Perangkat Lunak (Software Engineering)",
+        "Keamanan Siber (Cyber Security)"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Jenis antarmuka pengguna yang memungkinkan interaksi dilakukan melalui elemen visual seperti ikon, jendela, tombol, dan menu menggunakan pointer disebut ....",
+      "opsi": [
+        "Command Line Interface (CLI)",
+        "Graphical User Interface (GUI)",
+        "Voice User Interface (VUI)",
+        "Text-Based Interface",
+        "Natural Language Interface"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Keunggulan utama penggunaan Command Line Interface (CLI) dibandingkan Graphical User Interface (GUI) bagi teknisi jaringan atau administrator sistem adalah ....",
+      "opsi": [
+        "Tampilan visual lebih menarik dan penuh warna",
+        "Sangat mudah dipelajari oleh pengguna awam tanpa menghafal perintah",
+        "Penggunaan sumber daya memori (RAM) lebih ringan dan eksekusi tugas lebih cepat",
+        "Tidak memerlukan keyboard untuk mengoperasikannya",
+        "Semua perintah dapat dilakukan hanya dengan mengklik ikon"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Contoh penerapan interaksi manusia dan komputer berbasis suara (<i>Voice User Interface</i>) yang sering dijumpai pada perangkat pintar masa kini adalah ....",
+      "opsi": [
+        "Mengetik perintah di Command Prompt",
+        "Menggeser layar ponsel menggunakan jari (Touchscreen)",
+        "Menggunakan asisten virtual seperti Google Assistant atau Siri",
+        "Menggerakkan kursor menggunakan mouse",
+        "Memindai kode QR menggunakan kamera"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Salah satu prinsip penting dalam perancangan antarmuka (UI/UX) yang baik agar pengguna tidak bingung saat berpindah antar halaman aplikasi adalah ....",
+      "opsi": [
+        "Menggunakan warna latar dan teks yang sangat mencolok",
+        "Menampilkan seluruh informasi dalam satu halaman penuh tanpa jeda",
+        "Konsistensi tata letak, ikon, dan navigasi di seluruh bagian aplikasi",
+        "Menyembunyikan tombol bantuan agar tampilan terlihat bersih",
+        "Mengubah fungsi tombol di setiap halaman yang berbeda"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Tujuan utama dari integrasi antar aplikasi perkantoran (seperti pengolah kata, pengolah angka, dan presentasi) adalah ....",
+      "opsi": [
+        "Memperbesar ukuran file dokumen agar lebih aman",
+        "Menggabungkan objek atau data dari satu aplikasi ke aplikasi lain secara efisien",
+        "Menggantikan fungsi sistem operasi komputer",
+        "Menghapus kebutuhan penggunaan jaringan internet",
+        "Mengubah semua dokumen menjadi format gambar"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Fitur pada aplikasi pengolah kata (Microsoft Word) yang digunakan untuk membuat surat massal dengan isi utama sama namun data tujuan penerima berbeda-beda yang diambil dari aplikasi pengolah angka (Excel) disebut ....",
+      "opsi": [
+        "Track Changes",
+        "Mail Merge",
+        "Table of Contents",
+        "SmartArt",
+        "Macro"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perbedaan antara metode <i>Embed</i> (menyematkan) dan <i>Link</i> (menautkan) saat memasukkan tabel Excel ke dalam dokumen Word adalah ....",
+      "opsi": [
+        "Metode Link memperbesar ukuran file Word secara drastis, sedangkan Embed tidak",
+        "Pada metode Link, perubahan data di file Excel asli akan otomatis memperbarui tabel di Word",
+        "Metode Embed membutuhkan koneksi internet, sedangkan Link bersifat offline",
+        "Pada metode Embed, tabel tidak dapat diedit sama sekali di dalam Word",
+        "Metode Link hanya bisa digunakan untuk file gambar, bukan tabel"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perintah pintasan keyboard (<i>shortcut</i>) yang digunakan untuk melakukan proses <i>Copy</i>, <i>Cut</i>, dan <i>Paste</i> secara berturut-turut pada sistem operasi Windows adalah ....",
+      "opsi": [
+        "Ctrl+X, Ctrl+C, Ctrl+V",
+        "Ctrl+C, Ctrl+V, Ctrl+X",
+        "Ctrl+C, Ctrl+X, Ctrl+V",
+        "Ctrl+V, Ctrl+C, Ctrl+X",
+        "Ctrl+A, Ctrl+C, Ctrl+P"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang siswa akuntansi ingin menampilkan grafik laporan keuangan yang dibuat di Microsoft Excel ke dalam slide presentasi PowerPoint agar terlihat menarik dan mudah dipahami. Langkah integrasi yang paling tepat adalah ....",
+      "opsi": [
+        "Mengetik ulang seluruh angka grafik secara manual di PowerPoint",
+        "Menyalin grafik dari Excel lalu menempelkannya menggunakan opsi <i>Keep Source Formatting & Link Data</i>",
+        "Mengubah file Excel menjadi format MP3 terlebih dahulu",
+        "Mencetak grafik dari Excel lalu memfotonya dengan kamera",
+        "Menggunakan fitur Mail Merge di dalam PowerPoint"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam penggunaan fitur <i>Mail Merge</i>, istilah <i>Data Source</i> merujuk pada ....",
+      "opsi": [
+        "Dokumen utama yang berisi kerangka teks surat",
+        "File yang berisi daftar rincian data penerima seperti nama dan alamat",
+        "Hasil akhir dokumen yang siap dicetak ke printer",
+        "Jenis huruf yang digunakan dalam penulisan surat resmi",
+        "Aplikasi peramban yang digunakan untuk mengirim email"
+      ],
+      "jawaban": "B"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Jelaskan apa yang dimaksud dengan berpikir komputasional dan sebutkan empat pilarnya!"
+      "pertanyaan": "Perhatikan deretan bilangan berikut: <b>[24, 12, 30, 8, 18]</b>. Urutkan bilangan tersebut dari yang terkecil ke terbesar (<i>ascending</i>) menggunakan metode <b>Bubble Sort</b> dan tuliskan langkah-langkah pertukarannya pada setiap tahap (<i>pass</i>)!"
     },
     {
-      "pertanyaan": "Jelaskan perbedaan antara algoritma Bubble Sort, Selection Sort, dan Insertion Sort!"
+      "pertanyaan": "Jelaskan perbedaan antara struktur data <b>Stack</b> dan <b>Queue</b> berdasarkan prinsip kerjanya, serta berikan masing-masing 2 contoh penerapannya dalam aktivitas komputer maupun kehidupan sehari-hari!"
     },
     {
-      "pertanyaan": "Jelaskan cara kerja algoritma Merge Sort dan Quick Sort, serta sebutkan kelebihan masing-masing!"
+      "pertanyaan": "Jelaskan peran dan hubungan antara tiga komponen utama sistem komputer (<b>Hardware, Software, dan Brainware</b>) sehingga sebuah komputer dapat beroperasi dan menghasilkan informasi yang bermanfaat!"
     },
     {
-      "pertanyaan": "Jelaskan perbedaan antara Stack dan Queue beserta contoh penerapannya dalam kehidupan sehari-hari!"
+      "pertanyaan": "Dalam Interaksi Manusia dan Komputer (IMK), dikenal dua jenis antarmuka populer yaitu <b>GUI (Graphical User Interface)</b> dan <b>CLI (Command Line Interface)</b>. Jelaskan perbedaan keduanya beserta kelebihan dan kekurangan masing-masing!"
     },
     {
-      "pertanyaan": "Jelaskan apa yang dimaksud dengan integrasi aplikasi perkantoran dan berikan tiga contoh penerapannya!"
+      "pertanyaan": "Sebuah panitia OSIS SMK ingin membuat 150 lembar sertifikat lomba untuk peserta yang nama dan asal kelasnya sudah tersimpan rapi di file Microsoft Excel. Jelaskan langkah-langkah pemanfaatan fitur integrasi aplikasi perkantoran yang paling efektif untuk menyelesaikan pekerjaan tersebut tanpa harus mengetik nama satu per satu!"
     }
   ]
 }
