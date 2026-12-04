@@ -1,406 +1,345 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "I often see Meilina puts some papers inside a black bag. Those papers are .........",
-      "opsi": [
-        "you",
-        "them",
-        "her",
-        "hers",
-        "my"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "We run out of sugar this morning. There ......... no sugar left inside the jar.",
-      "opsi": [
-        "is",
-        "are",
-        "is not",
-        "am",
-        "are not"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Those diligent students ......... Mr. Kurnia in teacher's room.",
-      "opsi": [
-        "helping",
-        "is helps",
-        "help",
-        "helps",
-        "are help"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "In the end, Farhan and Rehan do not even protect .........",
-      "opsi": [
-        "our",
-        "we",
-        "ours",
-        "theirs",
-        "us"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "sundanese - Batik - expensive - The - silk - maroon<br><br>The best order from this jumbled words is .........",
-      "opsi": [
-        "The silk maroon expensive sundanese Batik",
-        "The expensive maroon silk sundanese Batik",
-        "The sundanese silk expensive maroon Batik",
-        "The expensive maroon sundanese silk Batik",
-        "The maroon expensive silk sundanese Batik"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Those fishes aren't ......... Don't touch them!",
-      "opsi": [
-        "they",
-        "yours",
-        "your",
-        "theirs",
-        "you"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Please call ......... tonight. We need to talk.",
-      "opsi": [
-        "me",
-        "my",
-        "I",
-        "mine",
-        "my mine"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Our teachers always care about their students.<br><br>The interrogative form of the sentence is .........",
-      "opsi": [
-        "Do our teachers cares always about their students?",
-        "Does our teachers always cares about their students?",
-        "Do our teachers always care about their students?",
-        "Does our teachers always care about their students?",
-        "Do our teachers always cares about their students?"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Alvino ......... the strong knight. He fights like a hero.",
-      "opsi": [
-        "aren't",
-        "is",
-        "are",
-        "am",
-        "be"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Look at the picture!<br><br><img src='soal/img/X/inggris/Picture1.jpg' width='300'><br><br>The best description of the picture is",
-      "opsi": [
-        "Rectangle light-blue cute case pencil",
-        "Cute rectangle light-blue pencil case",
-        "Light-blue rectangle cute pencil case",
-        "Cute light-blue rectangle pencil case",
-        "Cute light-blue rectangle case pencil"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Sefila always wears ...... favorite blue bracelet.",
-      "opsi": [
-        "he",
-        "hers",
-        "she",
-        "his",
-        "her"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Each day, some students ...... me in the school laboratory.",
-      "opsi": [
-        "assists",
-        "is assists",
-        "assist",
-        "assisting",
-        "are assist"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "...... Rahma's feet okay?",
+      "pertanyaan": "............. Miss Susi and Mr. Fadli always wear glasses when they read the newspaper in the morning?",
       "opsi": [
         "Do",
-        "Am",
-        "Are",
+        "Has",
+        "Is",
         "Does",
-        "Is"
+        "Are"
       ],
-      "jawaban": "C"
+      "jawaban": "A"
     },
     {
-      "pertanyaan": "Mumtaz serves many customers at restaurant every day.<br><br>The negative form of the sentence is",
+      "pertanyaan": "Look at those stray cats in front of the gate. They ............. very hungry and thin.",
       "opsi": [
-        "Mumtaz don't serves many customers at restaurant every day.",
-        "Mumtaz don't serve many customers at restaurant every day.",
-        "Mumtaz doesn't serves many customers at restaurant every day.",
-        "Mumtaz doesn't serve many customers at restaurant every day.",
-        "Mumtaz do not serve many customers at restaurant every day."
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Redja always tells me stories about fairytales and legends.<br><br>The interrogative form of the sentence is",
-      "opsi": [
-        "Does Redja always tells me stories about fairytales and legends?",
-        "Do Redja always tell me stories about fairytales and legends?",
-        "Do Redja always tells me stories about fairytales and legends?",
-        "Does not Redja always tells me stories about fairytales and legends?",
-        "Does Redja always tell me stories about fairytales and legends?"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "egyptian - Some - items - ancient - unique<br><br>1 2 3 4 5<br><br>The best order from this jumbled words is",
-      "opsi": [
-        "Some ancient unique egyptian items",
-        "Some unique ancient egyptian items",
-        "Some egyptian ancient unique items",
-        "Some ancient egyptian unique items",
-        "Some unique egyptian ancient items"
+        "Does",
+        "Are",
+        "Have",
+        "Is",
+        "Do"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "The tall women in room 4 ...... professional photographers.",
+      "pertanyaan": "Look at this picture!<br><br><img src='soal/img/X/inggris/Picture1.jpg' width='500'><br><br>Which sentence does best describe it?",
       "opsi": [
-        "isn't",
-        "are is",
+        "The woman’s hair is long and blonde",
+        "She has a room full of flowers beautiful",
+        "Daria is a woman with his blue eyes",
+        "Her plain apron is dark green",
+        "Daria wears a dark brown hat and gloves"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Read the following text below to answer the questions number 4 – 8 !<br><br><blockquote>Almost everyone at school knows Mrs. Ratna, the lady who runs the small food stall near the school gate beside Batagor stall. She is in her late forties, a bit short, and has a chubby body that makes her look like a warm mother. She has a round face, rosy cheeks, and little lines around her eyes when she laughs. Her dark hair is always tied into a neat bun under her floral headscarf. Every morning, she puts on a clean yellow apron over her batik shirt so her clothes stay clean while cooking.<br><br>Even though she wakes up at 4 a.m. every day to cook fried rice and Indonesian snack named “gorengan”, Mrs. Ratna is never in a bad mood. Her hobby is trying new chili recipes from different places and growing herbs in small plastic pots behind her stall. She is very kind and often gives extra tempe to students who do not have enough pocket money. That is why her stall is always full of students during break time.</blockquote><br>What happens to Mrs. Ratna’s face when she laughs?",
+      "opsi": [
+        "She covers her face with her yellow apron",
+        "She looks very strict and scary to the students",
+        "Little lines appear around her eyes.",
+        "Her floral headscarf falls off her head",
+        "Her round face turns pale and tired"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Where does Mrs. Ratna grow her herbs?",
+      "opsi": [
+        "In front of the school gate",
+        "Inside her kitchen at home",
+        "Next to the teacher's office",
+        "Along the school corridor",
+        "In small plastic pots behind her stall"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "What generic structure is the first paragraph of the text?",
+      "opsi": [
+        "Orientation",
+        "Identification",
+        "Description",
+        "Complication",
+        "Resolution"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "What does Mrs. Ratna like to do as a hobby?",
+      "opsi": [
+        "Selling batik shirts to teachers",
+        "Trying new chili recipes and growing herbs",
+        "Waking up late on school holidays",
+        "Counting pocket money during break time",
+        "Traveling to different places every weekend"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Why is Mrs. Ratna’s food stall always crowded during break time?",
+      "opsi": [
+        "Her food stall is the only one near the school gate",
+        "She sells her food at the cheapest price in town",
+        "She cooks good food and treats students kindly",
+        "She forces students to buy her fried rice every morning",
+        "Students want to see her plants behind the stall"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Why ............. your little brother always leave his dirty shoes in the living room?",
+      "opsi": [
         "is",
-        "are",
-        "am"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Look! Mila is teaching in that class. Is ...... the new science teacher?",
-      "opsi": [
-        "she",
-        "his",
-        "he",
-        "it",
-        "her"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Does Jihan meet the popular Korean boyband?<br><br>The negative form of the sentence is",
-      "opsi": [
-        "Jihan does not meeting the popular Korean boyband.",
-        "Jihan doesn't meet the popular Korean boyband.",
-        "Jihan don't meets the popular Korean boyband.",
-        "Jihan doesn't meets the popular Korean boyband.",
-        "Jihan do not meet the popular Korean boyband."
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Look at the picture!<br><br><img src='soal/img/X/inggris/Picture2.jpg' width='300'><br><br>The best description of the picture is",
-      "opsi": [
-        "Three medium simple green plastic tumblers",
-        "Three simple medium plastic green tumblers",
-        "Three simple medium green plastic tumblers",
-        "Three medium simple plastic green tumblers",
-        "Three simple plastic medium green tumblers"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "They ...... birthday surprise for me. Not even once.",
-      "opsi": [
-        "doesn't make",
-        "don't make",
-        "does do not make",
-        "doesn't makes",
-        "don't makes"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "young - A - student - tall - indonesian - lazy<br><br>1 2 3 4 5 6<br><br>The best order from this jumbled words is",
-      "opsi": [
-        "2-6-4-1-5-3",
-        "2-5-6-1-4-3",
-        "2-6-1-4-5-3",
-        "2-6-4-5-1-3",
-        "2-4-6-1-5-3"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Do Nabilla's parents always take care of her?<br><br>The affirmative form of the sentence is .........",
-      "opsi": [
-        "Nabilla's parents doesn't always take care of her.",
-        "Nabilla's parents don't always take care of her.",
-        "Nabilla's parents always takes care of her.",
-        "Does Nabilla's parents always take care of her?",
-        "Nabilla's parents always take care of her."
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Dinda and Aira ......... librarians in this school.",
-      "opsi": [
         "do",
         "does",
-        "is",
-        "am",
+        "has",
         "are"
       ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Two staffs don't clean the café.<br><br>The interrogative form of the sentence is .........",
-      "opsi": [
-        "Does two staffs clean the café?",
-        "Doesn't two staffs clean the café?",
-        "Do two staffs clean the café?",
-        "Does two staffs clean the café?",
-        "Do two staffs clean the café?"
-      ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "My mom is so talented. Every day, ......... cooks tasty european dishes.",
+      "pertanyaan": "Look at this picture!<br><br><img src='soal/img/X/inggris/Picture2.jpg' width='500'><br><br>Which sentence does best describe it?",
       "opsi": [
-        "she",
-        "his",
-        "he",
-        "her",
-        "hers"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Do crazy people wash their hands?<br><br>The negative form of the sentence is .........",
-      "opsi": [
-        "Crazy people doesn't washes their hands.",
-        "Crazy people don't wash their hands.",
-        "Crazy people doesn't wash their hands.",
-        "Crazy people do not washes their hands.",
-        "Crazy people don't washes their hands."
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "......... Jiko's cousin often ......... sick kittens?",
-      "opsi": [
-        "Do, cures",
-        "Does, cure",
-        "Do, not",
-        "Does, cures",
-        "Do, cure"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "makes - chair - old - cousin - Your - wooden<br><br>The best order from this jumbled words is .........",
-      "opsi": [
-        "Your cousin makes old chair wooden.",
-        "Your wooden chair makes old cousin.",
-        "Your old cousin makes wooden chair.",
-        "Your wooden cousin makes old chair.",
-        "Your old chair makes wooden cousin."
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Salova's big sister ......... the best farmer in town.",
-      "opsi": [
-        "are",
-        "am",
-        "does",
-        "do",
-        "is"
+        "The boy plays tennis ball",
+        "Tyson’s hair is straight and short",
+        "He has light beige skin",
+        "Tyson wears a wonderful blue hair band",
+        "His red sneakers shoes are cool"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "The real fisherman always ......... many fishes at once.",
+      "pertanyaan": "The water in this blue bottle ............. cold anymore because I left it on the table for hours.",
       "opsi": [
-        "catches",
-        "is catch",
-        "are catch",
-        "catch",
-        "catching"
+        "don't",
+        "aren’t",
+        "hasn’t",
+        "doesn’t",
+        "isn’t"
       ],
-      "jawaban": "A"
+      "jawaban": "E"
     },
     {
-      "pertanyaan": "Look at the picture!<br><br><img src='soal/img/X/inggris/Picture3.png' width='300'><br><br>The best description of the picture is",
+      "pertanyaan": "Read carefully this text below to answer the questions number 12 – 16 !<br><br><blockquote>There is one friendly security guard at my school. Everyone calls him Mang Ujang. Every morning before the bell rings, he already stands by the main gate to greet the students. He is around forty-five years old, tall, and has a big, strong body with broad shoulders. He has dark brown skin, a neat mustache, and thick eyebrows. His appearance makes him look a bit scary at first. However, once he gives a wide smile with his bright eyes, you can immediately tell he is very kind. He always wears his neat blue security uniform, black boots, and a dark blue cap.<br><br>When the school gets quiet during lessons, Mang Ujang likes to sit in his small post near the gate. His hobbies are doing crossword puzzles in the newspaper and watering the flowers along the front fence. He has a great memory and knows almost every student’s name. When it rains in the afternoon, he gladly lends his big umbrella to students waiting for their parents.</blockquote><br>What is the purpose of the text above?",
       "opsi": [
-        "Brown small square classic radio",
-        "Small classic square brown radio",
-        "Square classic small brown radio",
-        "Classic small square brown radio",
-        "Small square brown classic radio"
+        "To explain the daily rules at the school gate",
+        "To tell a story about a friendly security guard at school",
+        "To describe Mang Ujang’s look, habits, and personality",
+        "To tell the description of the safety condition around the school",
+        "To describe Mang Ujang’s family and his daily life"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Which statement is true about Mang Ujang’s physical look?",
+      "opsi": [
+        "He is short and thin with long curly hair",
+        "He has a big, strong body, broad shoulders, and a neat mustache",
+        "He has pale skin and thin, light eyebrows",
+        "He always wears casual t-shirts and sandals to work",
+        "He has a long beard and wears thick round glasses"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "What does Mang Ujang enjoy doing during quiet class hours?",
+      "opsi": [
+        "Sleeping inside his security post",
+        "Cleaning the classrooms and teachers' office",
+        "Reading storybooks to the students",
+        "Doing crossword puzzles and watering flowers",
+        "Fixing broken fences around the school"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Veli ...... many kids at kindergarten school every day because she is a teacher.",
+      "pertanyaan": "Does Mang Ujang forget the names of the students at school?",
       "opsi": [
-        "are manages",
-        "manages",
-        "manage",
-        "is manages",
-        "is manage"
+        "Yes, he don’t",
+        "No, he isn’t",
+        "Yes, he is",
+        "No, he doesn’t",
+        "Yes, he does"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Why might new students feel a little scared when they first see Mang Ujang, before he smiles?",
+      "opsi": [
+        "Because he often shouts loudly at the school gate",
+        "Because his big body, broad shoulders, and thick eyebrows look serious",
+        "Because he never wears a neat uniform to work",
+        "Because he refuses to open the gate for late students",
+        "Because he always carries a big umbrella everywhere"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "The clever students? Aziz sees ...... around the library every Wednesday.",
+      "pertanyaan": "My father and my uncle ............. a tall men, just like my grandfather.",
       "opsi": [
-        "our",
-        "us",
-        "her",
-        "him",
-        "them"
+        "is",
+        "are",
+        "do",
+        "has",
+        "does"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Our school library ............. very quiet during break time because many students like to read there.",
+      "opsi": [
+        "is",
+        "do",
+        "does",
+        "are",
+        "has"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Rudi’s handwriting ............. neat, so his teacher sometimes asks him to rewrite his notes.",
+      "opsi": [
+        "haven't",
+        "don’t",
+        "doesn't",
+        "aren’t",
+        "isn't"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Our country Indonesia ...... in danger because of the volcano.",
+      "pertanyaan": "Look at this picture!<br><br><img src='soal/img/X/inggris/Picture3.jpg' width='500'><br><br>These sentences are true to describe the picture, except?",
       "opsi": [
-        "is",
-        "does",
-        "are",
-        "are not",
-        "am"
+        "He closes his eyes when he plays his violin",
+        "The grandpa sits on a park bench",
+        "He wears a dark brown dress",
+        "Mr. Smith has thick moustache",
+        "His hair is totally white"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Read the following text to answer the questions number 21 – 25 !<br><br><blockquote>Dimas is my sixteen-year-old neighbor whose house is right in front of mine. He is quite tall and thin, with long arms and big, strong hands. He has tanned skin, a pointed chin, and short spiky hair. There is a small scar on his left eyebrow because he fell off his bicycle when he was little. He rarely wears neat clothes. He prefers wearing a big hoodie, shorts, and flip-flops or simple sandals every day.<br><br>Even though he looks a bit rough from the outside, Dimas is actually a very nice and helpful boy. His favorite hobbies are fixing old bicycles in his front yard and playing his guitar in the evening. Whenever my mother carries heavy bags from the market, Dimas quickly runs over to help carry them into our kitchen. He also loves playing badminton with the little kids on our street every Sunday afternoon.</blockquote><br>Who is Dimas?",
+      "opsi": [
+        "The writer’s older brother who works at a bike shop",
+        "A professional badminton player on the street playing with professionals",
+        "A music teacher who plays the guitar with kids after school",
+        "The writer’s classmate from junior high school",
+        "A sixteen-year-old boy who lives across from the writer’s house"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "What special mark does Dimas have on his face?",
+      "opsi": [
+        "Deep dimples on both cheeks",
+        "Tiny brown spots on his nose",
+        "A small scar on his left eyebrow",
+        "Little lines around his eyes",
+        "A neat mustache above his lips"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "When does Dimas usually play badminton with the little kids?",
+      "opsi": [
+        "Every morning before going to school",
+        "Every evening after playing his guitar",
+        "Every Saturday night in his front yard",
+        "Every Sunday afternoon",
+        "Whenever it rains in the afternoon"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "\"Even though he looks a bit rough from the outside, Dimas is actually a very nice and helpful boy.\"<br>Based on the sentence, what message do we get?",
+      "opsi": [
+        "People who wear big hoodies are always dangerous",
+        "Do not judge someone's heart just from how they look",
+        "Tall and thin boys are usually good at fixing bicycles",
+        "Everyone should learn how to play the guitar",
+        "Scary eyebrows make someone look very friendly"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Is Dimas a rude and careless neighbor?",
+      "opsi": [
+        "Yes, he does",
+        "Yes, he is",
+        "No, he isn’t",
+        "No, he does not",
+        "Yes, he doesn’t"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Look at this picture!<br><br><img src='soal/img/X/inggris/Picture4.jpg' width='500'><br><br>These sentences are correct to describe the picture, except?",
+      "opsi": [
+        "Fatimah always comes to the library alone",
+        "Students at the background look at her",
+        "She wears blue hijab and brown sling bag",
+        "The woman brings three books on her hands",
+        "Her skin color is dark brown"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "My aunt ............. have much free time on weekdays because she takes care of three little kids.",
+      "opsi": [
+        "don't",
+        "isn't",
+        "haven’t",
+        "doesn't",
+        "aren’t"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "............. you thirsty after running around the school field three times?",
+      "opsi": [
+        "Have",
+        "Is",
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Look at this picture!<br><br><img src='soal/img/X/inggris/Picture5.jpg' width='500'><br><br>Which sentence does true to describe it?",
+      "opsi": [
+        "The baker hates to smile",
+        "His plain apron color is pale yellow",
+        "Mr. Zach’s has small and short body",
+        "He wears long denim pants",
+        "He has black curly hair"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Sintiya’s niece ............. come to visit her by bus.",
+      "opsi": [
+        "don't",
+        "aren’t",
+        "doesn’t",
+        "hasn’t",
+        "isn’t"
       ],
       "jawaban": "A"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Translate these Indonesian sentences into the correct English version and explain how you translate each sentence!<br><br>36. Laki-laki tampan bertubuh besar itu selalu menolong saya."
+      "pertanyaan": "<img src='soal/img/X/inggris/Picture6.png' width='500'><br><br>Choose one character from six characters below !<br>Describe the character you choose!"
     },
     {
-      "pertanyaan": "Translate these Indonesian sentences into the correct English version and explain how you translate each sentence!<br><br>37. Luna adalah teman sekelas saya yang cantik."
+      "pertanyaan": "Transform these simple present tense sentences into negative or yes/no interrogative based on the mark provided !<ol type='a'><li>Eric works inside his office as a good staff every weekday<br>( – ) .............</li><li>The air is cold at night<br>( ? ) .............</li></ol>"
     },
     {
-      "pertanyaan": "Translate these Indonesian sentences into the correct English version and explain how you translate each sentence!<br><br>38. Jam tangan kecil kekuningan berbentuk kotak itu bukan milikku."
-    },
-    {
-      "pertanyaan": "Translate these Indonesian sentences into the correct English version and explain how you translate each sentence!<br><br>39. Apakah keponakan perempuannya Erwin adalah seorang bidan?"
-    },
-    {
-      "pertanyaan": "Translate these Indonesian sentences into the correct English version and explain how you translate each sentence!<br><br>40. Panji tidak membuat masakan itali yang enak ini."
+      "pertanyaan": "Translate these Indonesian questions below into their English version !<ol type='a'><li>Ibunya Anna adalah wanita muda yang kuat dan cantik</li><li>Apakah Daniel mendengarkan musik setiap hari?</li></ol>"
     }
   ]
 }
