@@ -625,7 +625,7 @@
       <div class="modal-title">Terima Kasih!</div>
       <div class="modal-message">Jawaban ujian Anda berhasil tersimpan.</div>
       <div class="modal-buttons">
-        <button class="modal-btn modal-btn-ok" onclick="goToLogin()">Selesai</button>
+        <button class="modal-btn modal-btn-ok" onclick="goToExit()">Selesai</button>
       </div>
     </div>
   </div>
@@ -1018,6 +1018,11 @@
     window.goToLogin = function() {
       localStorage.clear();
       window.location.href = "login.html";
+    };
+
+    window.goToExit = function() {
+      localStorage.clear();
+      window.location.href = "exit.html";
     };
 
     window.autoSubmitAndRedirect = function() {
