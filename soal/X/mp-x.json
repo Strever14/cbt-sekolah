@@ -1,351 +1,351 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Berpikir komputasional adalah cara berpikir untuk ...",
+      "pertanyaan": "Berpikir komputasional merupakan cara berpikir untuk ....",
       "opsi": [
-        "Menghafalkan semua bahasa pemrograman",
+        "Menghafalkan seluruh bahasa pemrograman",
         "Menyelesaikan masalah secara logis, sistematis, dan terstruktur",
-        "Menggunakan komputer setiap hari",
-        "Membuat perangkat keras komputer",
-        "Mengoperasikan jaringan internet"
+        "Menggunakan komputer untuk bermain game",
+        "Mengoperasikan komputer tanpa aturan",
+        "Membuat desain gambar menggunakan komputer"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Salah satu pilar utama dalam berpikir komputasional adalah dekomposisi. Dekomposisi berarti ...",
+      "pertanyaan": "Tujuan utama berpikir komputasional adalah ....",
       "opsi": [
-        "Menggabungkan beberapa masalah menjadi satu",
-        "Menghilangkan masalah yang sulit",
-        "Memecah masalah besar menjadi bagian-bagian yang lebih kecil",
-        "Menghafalkan langkah penyelesaian masalah",
-        "Mengubah masalah menjadi gambar"
+        "Mempercepat penggunaan internet",
+        "Mengurangi penggunaan perangkat komputer",
+        "Membantu menyelesaikan masalah secara efektif dan efisien",
+        "Menghafalkan kode program",
+        "Menghindari penggunaan teknologi"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Contoh penerapan dekomposisi dalam kehidupan sehari-hari adalah ...",
+      "pertanyaan": "Memecah masalah besar menjadi beberapa bagian kecil disebut ....",
       "opsi": [
-        "Membagi tugas membersihkan kelas menjadi menyapu, mengepel, dan merapikan meja",
-        "Mengerjakan semua tugas sekaligus",
-        "Mengabaikan tugas yang sulit",
-        "Menghafalkan jadwal pelajaran",
-        "Menggunakan komputer untuk bermain game"
+        "Abstraksi",
+        "Algoritma",
+        "Dekomposisi",
+        "Evaluasi",
+        "Simulasi"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang siswa menemukan bahwa setiap hari ia mengalami kesulitan menentukan jadwal belajar. Ia kemudian melihat pola kegiatan yang selalu berulang setiap minggu. Kegiatan tersebut merupakan contoh ....",
+      "opsi": [
+        "Dekomposisi",
+        "Pengenalan pola",
+        "Abstraksi",
+        "Pengkodean",
+        "Percabangan"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam berpikir komputasional, abstraksi adalah proses ....",
+      "opsi": [
+        "Menghapus seluruh data yang tersedia",
+        "Memecah masalah menjadi bagian kecil",
+        "Menemukan kesalahan dalam komputer",
+        "Memusatkan perhatian pada informasi penting dan mengabaikan hal yang tidak relevan",
+        "Menjalankan program komputer"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Berikut ini yang termasuk contoh penerapan berpikir komputasional di lingkungan sekolah adalah ....",
+      "opsi": [
+        "Menghafalkan nama seluruh siswa",
+        "Membuat jadwal piket berdasarkan pembagian tugas secara sistematis",
+        "Bermain komputer sepanjang hari",
+        "Menggunakan komputer tanpa tujuan",
+        "Menyalin pekerjaan teman"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Algoritma dalam kehidupan sehari-hari dapat diartikan sebagai ....",
+      "opsi": [
+        "Kumpulan perangkat keras komputer",
+        "Urutan langkah-langkah untuk menyelesaikan suatu pekerjaan",
+        "Program yang hanya dapat dijalankan komputer",
+        "Bahasa yang digunakan untuk membuat website",
+        "Kumpulan data dalam komputer"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Berikut ini merupakan urutan langkah yang benar dalam membuat mi instan adalah ....",
+      "opsi": [
+        "Makan mi – merebus air – memasukkan mi",
+        "Memasukkan mi – makan mi – merebus air",
+        "Merebus air – memasukkan mi – menunggu matang – mencampurkan bumbu – menyajikan",
+        "Mencampurkan bumbu – makan mi – merebus air",
+        "Menyajikan mi – merebus air – memasukkan mi"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Mengapa urutan langkah dalam sebuah algoritma harus benar?",
+      "opsi": [
+        "Agar pekerjaan menjadi lebih rumit",
+        "Agar hasil penyelesaian masalah sesuai dengan tujuan",
+        "Agar komputer menjadi lebih mahal",
+        "Agar program sulit dipahami",
+        "Agar proses membutuhkan waktu lebih lama"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Ketika seseorang akan berangkat ke sekolah, langkah pertama yang sebaiknya dilakukan adalah ....",
+      "opsi": [
+        "Berangkat tanpa persiapan",
+        "Menentukan tujuan dan mempersiapkan kebutuhan sekolah",
+        "Pulang kembali ke rumah",
+        "Membeli perlengkapan komputer",
+        "Mematikan seluruh peralatan sekolah"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Contoh algoritma dalam kegiatan transaksi di koperasi sekolah adalah ....",
+      "opsi": [
+        "Mengambil barang tanpa membayar",
+        "Membayar sebelum mengetahui barang yang dibeli",
+        "Memilih barang, menghitung total harga, membayar, dan menerima kembalian",
+        "Mengambil uang tanpa melakukan transaksi",
+        "Menentukan harga setelah transaksi selesai"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Jika langkah-langkah dalam suatu pekerjaan dilakukan secara tidak berurutan, kemungkinan yang terjadi adalah ....",
+      "opsi": [
+        "Pekerjaan selalu selesai lebih cepat",
+        "Hasil pekerjaan menjadi lebih baik",
+        "Terjadi kesalahan atau pekerjaan tidak selesai dengan benar",
+        "Tidak ada pengaruh terhadap hasil",
+        "Semua pekerjaan menjadi otomatis"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Algoritma pemrograman adalah ....",
+      "opsi": [
+        "Urutan instruksi logis untuk menyelesaikan masalah yang akan diterapkan dalam program komputer",
+        "Perangkat keras untuk menjalankan komputer",
+        "Aplikasi untuk mengedit gambar",
+        "Sistem operasi komputer",
+        "Jaringan untuk menghubungkan komputer"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Pengenalan pola dalam berpikir komputasional digunakan untuk ...",
+      "pertanyaan": "Salah satu ciri algoritma yang baik adalah ....",
       "opsi": [
-        "Menemukan kesamaan atau pola dari beberapa masalah",
-        "Menghapus semua data",
-        "Membuat komputer menjadi lebih cepat",
+        "Memiliki langkah yang tidak jelas",
+        "Tidak memiliki tujuan",
+        "Memiliki langkah-langkah yang logis dan berhingga",
+        "Selalu menggunakan bahasa Inggris",
+        "Tidak menghasilkan keluaran"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Dalam penyusunan algoritma, istilah IPO merupakan singkatan dari ....",
+      "opsi": [
+        "Internet, Program, Output",
+        "Input, Process, Output",
+        "Input, Program, Operator",
+        "Information, Process, Operation",
+        "Instruction, Program, Output"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Dalam pemrograman, variabel digunakan untuk ....",
+      "opsi": [
+        "Menyimpan nilai atau data yang digunakan dalam program",
+        "Menghapus sistem operasi",
+        "Menghubungkan komputer ke internet",
         "Mengganti perangkat keras",
-        "Menghentikan proses komputer"
+        "Mematikan komputer"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Seorang siswa mengamati bahwa setiap kali hujan deras, halaman sekolah menjadi tergenang. Kegiatan tersebut merupakan contoh ...",
+      "pertanyaan": "Perhatikan algoritma berikut:<br>(1) Masukkan nilai panjang.<br>(2) Masukkan nilai lebar.<br>(3) Hitung luas = panjang × lebar.<br>(4) Tampilkan luas.<br>Berdasarkan algoritma tersebut, proses perkalian panjang dan lebar termasuk bagian ....",
       "opsi": [
-        "Algoritma",
-        "Dekomposisi",
-        "Abstraksi",
-        "Pengenalan pola",
-        "Debugging"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Abstraksi dalam berpikir komputasional berarti ...",
-      "opsi": [
-        "Menambahkan semua informasi ke dalam masalah",
-        "Menghilangkan masalah utama",
-        "Memusatkan perhatian pada informasi penting dan mengabaikan detail yang tidak diperlukan",
-        "Mengurutkan semua data secara acak",
-        "Membagi komputer menjadi beberapa bagian"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Ketika membuat denah sederhana sekolah, informasi seperti posisi ruang kelas dan laboratorium lebih penting dibandingkan warna cat setiap ruangan. Hal tersebut merupakan penerapan ...",
-      "opsi": [
-        "Dekomposisi",
-        "Abstraksi",
-        "Pengenalan pola",
-        "Algoritma",
-        "Evaluasi"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Algoritma adalah ...",
-      "opsi": [
-        "Sekumpulan perangkat keras komputer",
-        "Langkah-langkah logis dan sistematis untuk menyelesaikan suatu masalah",
-        "Program antivirus komputer",
-        "Bahasa yang digunakan komputer untuk berkomunikasi",
-        "Kumpulan data yang belum diolah"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Urutan yang tepat untuk membuat mi instan adalah ...",
-      "opsi": [
-        "Makan -- memasak -- merebus air -- menyiapkan mi",
-        "Merebus air -- memasukkan mi -- memasak -- menyiapkan bumbu -- mencampurkan",
-        "Memasukkan bumbu -- makan -- merebus air -- memasak",
-        "Memasak -- makan -- menyiapkan mi -- merebus air",
-        "Makan -- menyiapkan bumbu -- memasak -- merebus air"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Berikut ini yang merupakan contoh algoritma adalah ...",
-      "opsi": [
-        "Daftar nama siswa",
-        "Langkah-langkah melakukan login ke komputer",
-        "Gambar komputer",
-        "Foto laboratorium",
-        "Warna kabel jaringan"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tujuan utama penggunaan algoritma dalam menyelesaikan masalah adalah ...",
-      "opsi": [
-        "Membuat masalah menjadi lebih rumit",
-        "Menyediakan langkah penyelesaian yang jelas dan terurut",
-        "Menghilangkan seluruh data",
-        "Mengurangi penggunaan komputer",
-        "Membuat masalah tidak dapat diselesaikan"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Contoh penerapan berpikir komputasional dalam bidang jaringan komputer adalah ...",
-      "opsi": [
-        "Memilih warna casing komputer",
-        "Menganalisis gangguan jaringan berdasarkan beberapa kemungkinan penyebab",
-        "Menghafalkan merek komputer",
-        "Menggambar logo jaringan",
-        "Mengganti wallpaper komputer"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Perhatikan langkah berikut:<br><br>1. Masukkan username<br>2. Masukkan password<br>3. Klik tombol Login<br>4. Sistem memeriksa data<br><br>Urutan tersebut merupakan contoh ...",
-      "opsi": [
-        "Pola",
-        "Abstraksi",
-        "Algoritma",
-        "Dekomposisi",
-        "Kompresi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Salah satu ciri algoritma yang baik adalah ...",
-      "opsi": [
-        "Memiliki langkah yang tidak beraturan",
-        "Langkah-langkahnya tidak memiliki tujuan",
-        "Sulit dipahami oleh pengguna",
-        "Memiliki langkah yang jelas dan logis",
-        "Tidak memiliki akhir penyelesaian"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Berikut yang merupakan contoh algoritma dalam kehidupan sehari-hari adalah ...",
-      "opsi": [
-        "Warna pakaian",
-        "Langkah-langkah membuat kopi",
-        "Bentuk meja",
-        "Ukuran ruangan",
-        "Nama seseorang"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Dalam algoritma, langkah-langkah harus disusun secara ...",
-      "opsi": [
-        "Acak",
-        "Tidak beraturan",
-        "Sistematis dan berurutan",
-        "Berulang tanpa tujuan",
-        "Berdasarkan warna"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Simbol flowchart yang digunakan untuk menunjukkan <b>mulai dan selesai</b> adalah ...",
-      "opsi": [
-        "Persegi panjang",
-        "Jajar genjang",
-        "Belah ketupat",
-        "Oval/terminator",
-        "Lingkaran"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Simbol <b>persegi panjang (rectangle)</b> pada flowchart digunakan untuk ...",
-      "opsi": [
-        "Menunjukkan proses",
-        "Menunjukkan Keputusan",
-        "Menunjukkan input/output",
-        "Menunjukkan mulai",
-        "Menunjukkan arah aliran"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Simbol <b>jajar genjang (parallelogram)</b> pada flowchart digunakan untuk ...",
-      "opsi": [
-        "Proses",
-        "Keputusan",
-        "Input dan output",
-        "Terminator",
-        "Penghubung"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Simbol <b>belah ketupat (diamond)</b> digunakan untuk menunjukkan ...",
-      "opsi": [
-        "Proses",
         "Input",
         "Output",
-        "Keputusan atau percabangan",
-        "Awal program"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Fungsi tanda panah pada flowchart adalah ...",
-      "opsi": [
-        "Menunjukkan nama program",
-        "Menunjukkan arah aliran proses",
-        "Menunjukkan input data",
-        "Menunjukkan Keputusan",
-        "Mengakhiri program"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Perhatikan urutan berikut:<br><br>1. Mulai<br>2. Masukkan nilai<br>3. Tampilkan nilai<br>4. Selesai<br><br>Urutan tersebut merupakan contoh algoritma ...",
-      "opsi": [
-        "Percabangan",
-        "Perulangan",
-        "Sederhana/sekuensial",
-        "Acak",
-        "Paralel"
+        "Proses",
+        "Deklarasi",
+        "Terminator"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Dalam flowchart, setelah simbol keputusan biasanya terdapat ...",
+      "pertanyaan": "Diketahui algoritma: harga barang = Rp10.000, jumlah barang = 3, total = harga × jumlah. Hasil output dari algoritma tersebut adalah ....",
       "opsi": [
-        "Satu alur tanpa kondisi",
-        "Dua atau lebih kemungkinan alur berdasarkan kondisi",
-        "Hanya simbol terminator",
-        "Hanya simbol input",
-        "Tidak boleh ada alur"
+        "Rp10.000",
+        "Rp20.000",
+        "Rp25.000",
+        "Rp30.000",
+        "Rp40.00"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Flowchart adalah ....",
+      "opsi": [
+        "Bahasa pemrograman untuk membuat website",
+        "Diagram yang menggambarkan urutan proses atau langkah-langkah suatu algoritma",
+        "Perangkat untuk menyimpan data",
+        "Aplikasi untuk membuat presentasi",
+        "Sistem operasi komputer"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Jika sebuah algoritma memiliki kondisi <b>\"Jika nilai ≥ 75 maka Lulus, jika tidak maka Tidak Lulus\"</b>, struktur algoritma yang digunakan adalah ...",
+      "pertanyaan": "Simbol flowchart yang digunakan untuk menunjukkan awal dan akhir suatu proses adalah ....",
       "opsi": [
-        "Sekuensial",
-        "Percabangan",
-        "Perulangan",
-        "Input",
-        "Output"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Algoritma untuk menghitung luas persegi panjang membutuhkan data ...",
-      "opsi": [
-        "Panjang dan lebar",
-        "Panjang dan warna",
-        "Lebar dan warna",
-        "Nama dan panjang",
-        "Warna dan tinggi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Jika ingin membuat flowchart untuk menentukan apakah sebuah bilangan <b>genap atau ganjil</b>, simbol yang digunakan untuk menentukan kondisi adalah ...",
-      "opsi": [
-        "Oval",
         "Persegi panjang",
         "Jajar genjang",
         "Belah ketupat",
+        "Oval (Terminator)",
         "Panah"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Struktur algoritma yang menjalankan langkah secara berurutan dari awal sampai akhir disebut ...",
+      "pertanyaan": "Simbol flowchart berbentuk persegi panjang digunakan untuk menunjukkan ....",
       "opsi": [
-        "Percabangan",
-        "Perulangan",
-        "Sekuensial",
-        "Rekursif",
-        "Paralel"
+        "Awal atau akhir proses",
+        "Proses atau instruksi pengolahan",
+        "Input dan output",
+        "Keputusan atau kondisi",
+        "Arah aliran"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Simbol berbentuk belah ketupat pada flowchart digunakan untuk ....",
+      "opsi": [
+        "Menampilkan data",
+        "Memulai program",
+        "Menentukan keputusan atau percabangan",
+        "Mengakhiri program",
+        "Menyimpan data"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Manakah urutan dasar flowchart yang paling tepat untuk sebuah program sederhana?",
+      "pertanyaan": "Dalam flowchart, simbol jajar genjang biasanya digunakan untuk ....",
       "opsi": [
-        "Proses → Mulai → Selesai → Input",
-        "Selesai → Input → Mulai → Proses",
-        "Mulai → Input → Proses → Output → Selesai",
-        "Input → Selesai → Proses → Mulai",
-        "Output → Proses → Input → Selesai"
+        "Proses perhitungan",
+        "Pengambilan keputusan",
+        "Input dan output data",
+        "Awal dan akhir program",
+        "Penghubung halaman"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Koding adalah ...",
+      "pertanyaan": "Dalam sebuah flowchart terdapat kondisi: “Apakah nilai siswa lebih besar atau sama dengan 75?” Jika jawabannya Ya, siswa dinyatakan lulus. Jika Tidak, siswa dinyatakan belum lulus. Simbol yang tepat untuk kondisi tersebut adalah ....",
       "opsi": [
-        "Aplikasi ponsel dan situs web yang dipakai sehari-hari",
-        "Peluang kerja baru di bidang teknologi",
-        "Instruksi atau perintah dalam bahasa pemrograman agar komputer dapat mengerti dan melakukan tugas tertentu",
-        "Bahasa mesin yang diterjemahkan ke dalam Bahasa manusia",
-        "Semua salah"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Berikut adalah beberapa manfaat utama kecerdasan artifisial dalam kehidupan sehari-hari, kecuali ...",
-      "opsi": [
-        "AI membantu mengotomatiskan tugas-tugas rutin yang berulang sehingga menghemat waktu.",
-        "Asisten virtual seperti Siri atau Google Assistant membantu mengatur jadwal, mencari informasi, atau membalas pesan dengan cepat melalui perintah suara",
-        "AI membantu dokter membaca hasil rontgen atau MRI dengan tingkat ketelitian yang tinggi.",
-        "AI menggantikan manusia seluruhnya dalam bekerja di suatu Perusahaan.",
-        "Aplikasi kebugaran di ponsel pintar dapat mencatat aktivitas fisik dan merancang pola hidup sehat yang disesuaikan dengan kondisi tubuh Anda."
+        "Oval",
+        "Persegi panjang",
+        "Jajar genjang",
+        "Belah ketupat",
+        "Lingkaran kecil"
       ],
       "jawaban": "D"
+    },
+    {
+      "pertanyaan": "HTML merupakan singkatan dari ....",
+      "opsi": [
+        "Hyper Text Markup Language",
+        "High Text Machine Language",
+        "Hyper Transfer Main Language",
+        "Home Tool Markup Language",
+        "Hyperlink Text Management Language"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Fungsi utama HTML dalam pembuatan website adalah ....",
+      "opsi": [
+        "Mengatur koneksi internet",
+        "Membuat struktur dan konten halaman web",
+        "Mengelola perangkat keras komputer",
+        "Menghapus virus komputer",
+        "Mengatur sistem operasi"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Tag HTML yang digunakan untuk membuat judul utama atau heading terbesar adalah ....",
+      "opsi": [
+        "&lt;p&gt;",
+        "&lt;h1&gt;",
+        "&lt;br&gt;",
+        "&lt;img&gt;",
+        "&lt;table&gt;"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Tag HTML yang digunakan untuk membuat paragraf adalah ....",
+      "opsi": [
+        "&lt;body&gt;",
+        "&lt;title&gt;",
+        "&lt;p&gt;",
+        "&lt;head&gt;",
+        "&lt;html&gt;"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Perhatikan kode HTML berikut:<br><pre>&lt;html&gt;\n  &lt;head&gt;\n    &lt;title&gt;Website Sekolah&lt;/title&gt;\n  &lt;/head&gt;\n  &lt;body&gt;\n    &lt;h1&gt;Selamat Datang&lt;/h1&gt;\n    &lt;p&gt;SMK Hebat&lt;/p&gt;\n  &lt;/body&gt;\n&lt;/html&gt;</pre>Teks “Selamat Datang” akan ditampilkan sebagai ....",
+      "opsi": [
+        "Judul tab browser",
+        "Paragraf biasa",
+        "Heading utama",
+        "Gambar",
+        "Tabel"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Tag HTML yang digunakan untuk membuat hyperlink atau tautan ke halaman lain adalah ....",
+      "opsi": [
+        "&lt;img&gt;",
+        "&lt;a&gt;",
+        "&lt;br&gt;",
+        "&lt;h1&gt;",
+        "&lt;p&gt;"
+      ],
+      "jawaban": "B"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Jelaskan apa yang dimaksud dengan <b>berpikir komputasional</b> dengan menggunakan bahasa Anda sendiri!"
+      "pertanyaan": "Jelaskan pengertian HTML dan apa fungsi HTML dalam pembuatan sebuah website!"
     },
     {
-      "pertanyaan": "Sebutkan dan jelaskan <b>empat pilar utama dalam berpikir komputasional</b>!"
+      "pertanyaan": "Sebutkan dan jelaskan fungsi dari tag HTML berikut:<ol type='a'><li>&lt;html&gt;</li><li>&lt;head&gt;</li><li>&lt;title&gt;</li><li>&lt;body&gt;</li></ol>"
     },
     {
-      "pertanyaan": "Berikan contoh masalah sederhana di lingkungan sekolah yang dapat diselesaikan menggunakan <b>berpikir komputasional</b>!"
+      "pertanyaan": "Jelaskan perbedaan antara tag &lt;h1&gt; sampai &lt;h6&gt; dengan tag &lt;p&gt; dalam HTML!"
     },
     {
-      "pertanyaan": "Buatlah algoritma untuk menentukan apakah sebuah bilangan yang dimasukkan pengguna merupakan <b>bilangan genap atau ganjil</b>!"
+      "pertanyaan": "Buatlah contoh kode HTML sederhana yang menampilkan:<ol type='a'><li>Judul halaman \"Belajar HTML\"</li><li>Heading \"Selamat Datang\"</li><li>Paragraf berisi perkenalan diri</li></ol>"
     },
     {
-      "pertanyaan": "Sebutkan dan jelaskan fungsi dari simbol flowchart berikut:<br><br>1. Terminator<br>2. Process<br>3. Input/Output<br>4. Decision"
+      "pertanyaan": "Jelaskan perbedaan Web statis dan dinamis !"
     }
   ]
 }
