@@ -1,406 +1,351 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Kata sejarah dalam bahasa Arab berasal dari kata syajaratun yang berarti ....",
+      "pertanyaan": "Kata sejarah berasal dari bahasa Arab, yaitu <i>syajaratun</i> yang memiliki arti ....",
       "opsi": [
-        "waktu",
-        "peristiwa",
-        "pohon",
-        "kehidupan",
-        "cerita"
+        "Peristiwa masa lalu",
+        "Pohon atau silsilah",
+        "Kehidupan manusia",
+        "Perjalanan waktu",
+        "Catatan kehidupan"
       ],
-      "jawaban": "C"
+      "jawaban": "B"
     },
     {
-      "pertanyaan": "Sejarah dapat dipahami sebagai ilmu karena sejarah ....",
+      "pertanyaan": "Sejarah sebagai ilmu memiliki ciri-ciri berikut, kecuali ....",
       "opsi": [
-        "hanya berisi cerita masa lalu",
-        "didasarkan pada khayalan penulis",
-        "menggunakan metode dan langkah penelitian tertentu",
-        "selalu menceritakan tokoh terkenal",
-        "hanya mempelajari kehidupan manusia purba"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Unsur utama dalam sejarah yang berperan sebagai pelaku sekaligus objek peristiwa adalah ....",
-      "opsi": [
-        "ruang",
-        "waktu",
-        "budaya",
-        "lingkungan",
-        "manusia"
+        "Empiris",
+        "Memiliki objek kajian",
+        "Memiliki teori",
+        "Memiliki metode",
+        "Berdasarkan khayalan"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Proklamasi Kemerdekaan Indonesia dilaksanakan pada 17 Agustus 1945 di Jakarta. Pernyataan tersebut menunjukkan adanya unsur sejarah berupa ....",
+      "pertanyaan": "Unsur utama dalam sejarah yang tidak dapat dipisahkan adalah ....",
       "opsi": [
-        "manusia dan budaya",
-        "ruang dan waktu",
-        "ekonomi dan politik",
-        "perubahan dan kesinambungan",
-        "sebab dan akibat"
+        "Manusia, ruang, dan waktu",
+        "Manusia, budaya, dan ekonomi",
+        "Ruang, budaya, dan politik",
+        "Waktu, ekonomi, dan sosial",
+        "Manusia, alam, dan teknologi"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Cara berpikir diakronik dalam sejarah adalah cara berpikir yang ....",
+      "opsi": [
+        "Meluas dalam ruang dan terbatas dalam waktu",
+        "Memanjang dalam waktu dan terbatas dalam ruang",
+        "Hanya membahas kehidupan sosial",
+        "Mengutamakan keadaan ekonomi",
+        "Tidak memperhatikan urutan waktu"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Konsep waktu sangat penting dalam sejarah karena ....",
+      "pertanyaan": "Perbedaan utama antara konsep sinkronik dan diakronik adalah ....",
       "opsi": [
-        "semua peristiwa sejarah terjadi secara bersamaan",
-        "sejarah hanya mempelajari masa depan",
-        "peristiwa sejarah berlangsung dalam rentang waktu tertentu",
-        "waktu tidak memengaruhi kehidupan manusia",
-        "setiap peristiwa selalu terjadi satu kali"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Cara berpikir sejarah yang menekankan proses perkembangan suatu peristiwa dari waktu ke waktu disebut ....",
-      "opsi": [
-        "sinkronis",
-        "diakronis",
-        "geografis",
-        "ekonomis",
-        "sosiologis"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Ciri utama berpikir diakronis adalah ....",
-      "opsi": [
-        "meluas dalam ruang dan terbatas dalam waktu",
-        "mengabaikan urutan waktu",
-        "memanjang dalam waktu",
-        "hanya membahas kondisi sosial",
-        "hanya membandingkan dua wilayah"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Cara berpikir sinkronis dalam sejarah lebih menekankan pada ....",
-      "opsi": [
-        "perkembangan peristiwa dari masa ke masa",
-        "urutan waktu suatu peristiwa",
-        "kajian suatu peristiwa pada satu kurun waktu secara mendalam",
-        "ramalan terhadap masa depan",
-        "hubungan antargenerasi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Urutan: (1) Jepang menyerah kepada Sekutu, (2) Rengasdengklok, (3) penyusunan teks proklamasi, (4) Proklamasi Kemerdekaan. Urutan tersebut menunjukkan cara berpikir ....",
-      "opsi": [
-        "sinkronis",
-        "diakronis",
-        "spekulatif",
-        "geografis",
-        "tematis"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Perubahan dalam sejarah berarti ....",
-      "opsi": [
-        "keadaan masyarakat selalu tetap",
-        "terjadi pergeseran keadaan dari kondisi sebelumnya menuju kondisi berikutnya",
-        "semua peristiwa terjadi berulang",
-        "tidak adanya perkembangan dalam masyarakat",
-        "hilangnya seluruh kebudayaan lama"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Contoh konsep kesinambungan dalam sejarah adalah ....",
-      "opsi": [
-        "perubahan sistem pemerintahan setelah kemerdekaan",
-        "penggunaan teknologi digital dalam pembelajaran",
-        "pergantian presiden setiap periode",
-        "tradisi gotong royong yang tetap dilakukan meskipun zaman berubah",
-        "perubahan alat transportasi"
+        "Sinkronik memanjang dalam waktu, diakronik meluas dalam ruang",
+        "Sinkronik hanya membahas masa depan",
+        "Diakronik tidak memperhatikan waktu",
+        "Sinkronik meluas dalam ruang, diakronik memanjang dalam waktu",
+        "Keduanya tidak memiliki perbedaan"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Peristiwa sejarah dapat disebut memiliki hubungan sebab-akibat apabila ....",
+      "pertanyaan": "Peristiwa Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945 merupakan contoh sejarah sebagai ....",
       "opsi": [
-        "satu peristiwa tidak berhubungan dengan peristiwa lainnya",
-        "suatu peristiwa menjadi faktor yang memengaruhi terjadinya peristiwa lain",
-        "semua peristiwa terjadi secara kebetulan",
-        "peristiwa hanya dilihat dari waktunya",
-        "sejarah hanya membahas akibat tanpa sebab"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Contoh hubungan sebab-akibat dalam sejarah adalah ....",
-      "opsi": [
-        "Proklamasi terjadi pada 17 Agustus 1945",
-        "Indonesia berada di kawasan Asia Tenggara",
-        "Soekarno dan Hatta merupakan tokoh proklamasi",
-        "Jakarta menjadi tempat pembacaan proklamasi",
-        "pendudukan Jepang menimbulkan berbagai penderitaan rakyat sehingga memperkuat semangat perjuangan"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Sejarah memiliki fungsi edukatif. Artinya sejarah dapat ....",
-      "opsi": [
-        "memberikan hiburan semata",
-        "menjadi sarana memperoleh keuntungan",
-        "memberikan pelajaran dari pengalaman masa lalu",
-        "menggantikan ilmu pengetahuan lain",
-        "digunakan untuk meramalkan semua kejadian"
+        "Dongeng",
+        "Imajinasi",
+        "Peristiwa",
+        "Legenda",
+        "Mitos"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Fungsi inspiratif sejarah ditunjukkan oleh ....",
+      "pertanyaan": "Sejarah disebut sebagai peristiwa yang unik karena ....",
       "opsi": [
-        "mempelajari kesalahan masa lalu",
-        "mengambil semangat perjuangan tokoh masa lalu untuk diterapkan dalam kehidupan",
-        "menghafalkan tanggal-tanggal penting",
-        "mengetahui nama-nama kerajaan",
-        "membaca sumber sejarah"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Salah satu manfaat mempelajari sejarah bagi kehidupan sehari-hari adalah ....",
-      "opsi": [
-        "membuat seseorang selalu hidup di masa lalu",
-        "membantu mengambil pelajaran dari pengalaman masa lalu",
-        "menghilangkan kebutuhan terhadap ilmu lain",
-        "memastikan masa depan secara tepat",
-        "menghindari semua perubahan"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Sumber sejarah yang berasal langsung dari pelaku atau saksi suatu peristiwa disebut ....",
-      "opsi": [
-        "sumber sekunder",
-        "sumber tersier",
-        "sumber primer",
-        "sumber pelengkap",
-        "sumber tambahan"
+        "Selalu terjadi berulang kali",
+        "Dapat diubah sesuai keinginan penulis",
+        "Hanya terjadi satu kali dan tidak terulang secara persis",
+        "Tidak memiliki hubungan dengan masa kini",
+        "Tidak memiliki bukti nyata"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Berikut yang termasuk sumber sejarah tertulis adalah ....",
+      "pertanyaan": "Manfaat mempelajari sejarah bagi kehidupan masa kini adalah ....",
       "opsi": [
-        "prasasti",
-        "tradisi lisan",
-        "wawancara",
-        "kesenian rakyat",
-        "cerita turun-temurun"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Sebuah foto asli yang diambil ketika suatu peristiwa berlangsung dapat digunakan sebagai ....",
-      "opsi": [
-        "sumber sejarah primer",
-        "sumber sejarah sekunder",
-        "sumber sejarah tersier",
-        "sumber sejarah fiktif",
-        "sumber sejarah tambahan"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Seorang siswa mewawancarai seorang veteran yang mengalami langsung peristiwa perjuangan mempertahankan kemerdekaan. Hasil wawancara tersebut merupakan ....",
-      "opsi": [
-        "sumber primer",
-        "sumber sekunder",
-        "sumber tersier",
-        "sumber fiksi",
-        "sumber interpretasi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Buku sejarah yang ditulis oleh seorang sejarawan berdasarkan berbagai sumber sejarah termasuk ....",
-      "opsi": [
-        "sumber primer",
-        "sumber sekunder",
-        "sumber benda",
-        "sumber lisan primer",
-        "sumber artefak"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tahap penelitian sejarah yang berupa pencarian dan pengumpulan sumber disebut ....",
-      "opsi": [
-        "interpretasi",
-        "historiografi",
-        "verifikasi",
-        "heuristik",
-        "periodisasi"
+        "Menghindari seluruh perubahan zaman",
+        "Mengetahui masa depan secara pasti",
+        "Menghafalkan seluruh nama tokoh",
+        "Mengambil pelajaran dari pengalaman masa lalu",
+        "Menghilangkan kebudayaan lama"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Setelah sumber sejarah dikumpulkan, peneliti perlu menguji keaslian dan kredibilitas sumber. Tahap tersebut disebut ....",
+      "pertanyaan": "Langkah pertama dalam melakukan penelitian sejarah adalah ....",
       "opsi": [
-        "heuristik",
-        "interpretasi",
-        "verifikasi",
-        "historiografi",
-        "kronologi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Kritik eksternal dalam penelitian sejarah digunakan untuk ....",
-      "opsi": [
-        "mengetahui makna isi sumber",
-        "menguji keaslian fisik sumber",
-        "menulis hasil penelitian",
-        "menyusun kesimpulan",
-        "menentukan tema penelitian"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Kritik internal bertujuan untuk ....",
-      "opsi": [
-        "menguji bahan kertas sumber",
-        "mengetahui usia benda",
-        "menguji kredibilitas atau kebenaran isi sumber",
-        "menemukan sumber baru",
-        "menentukan tempat penelitian"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Setelah sumber dinyatakan valid, sejarawan menghubungkan fakta-fakta yang diperoleh untuk memperoleh makna tertentu. Tahap ini disebut ....",
-      "opsi": [
-        "heuristik",
-        "verifikasi",
-        "interpretasi",
-        "historiografi",
-        "observasi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Tahap terakhir dalam penelitian sejarah berupa penulisan hasil penelitian disebut ....",
-      "opsi": [
-        "heuristik",
-        "verifikasi",
-        "interpretasi",
-        "historiografi",
-        "kritik sumber"
+        "Historiografi",
+        "Interpretasi",
+        "Heuristik",
+        "Menentukan topik penelitian",
+        "Kritik sumber"
       ],
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Urutan tahapan penelitian sejarah yang tepat adalah ....",
+      "pertanyaan": "Tahap heuristik dalam penelitian sejarah merupakan kegiatan ....",
       "opsi": [
-        "interpretasi -- heuristik -- historiografi -- verifikasi",
-        "heuristik -- verifikasi -- interpretasi -- historiografi",
-        "verifikasi -- historiografi -- heuristik -- interpretasi",
-        "historiografi -- interpretasi -- verifikasi -- heuristik",
-        "heuristik -- interpretasi -- verifikasi -- historiografi"
+        "Menulis hasil penelitian",
+        "Mengumpulkan sumber-sumber sejarah",
+        "Menafsirkan fakta sejarah",
+        "Menguji keaslian sumber",
+        "Menyusun kesimpulan"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Seorang siswa menemukan dua sumber yang memberikan informasi berbeda mengenai suatu peristiwa. Sikap yang paling tepat adalah ....",
+      "pertanyaan": "Berikut yang termasuk sumber sejarah primer adalah ....",
       "opsi": [
-        "memilih sumber yang paling sesuai dengan pendapat pribadi",
-        "mengabaikan kedua sumber",
-        "melakukan kritik dan membandingkan kedua sumber",
-        "memilih sumber yang paling baru tanpa pemeriksaan",
-        "langsung menulis salah satu informasi"
+        "Buku pelajaran sejarah",
+        "Artikel opini tentang sejarah",
+        "Naskah asli Proklamasi Kemerdekaan",
+        "Novel berlatar sejarah",
+        "Buku sejarah terbitan terbaru"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Seorang peneliti sejarah menemukan surat yang diklaim ditulis pada tahun 1945. Untuk memastikan surat tersebut benar-benar berasal dari masa tersebut, peneliti harus melakukan ....",
+      "pertanyaan": "Kritik eksternal dalam penelitian sejarah bertujuan untuk ....",
       "opsi": [
-        "kritik eksternal",
-        "interpretasi",
-        "historiografi",
-        "periodisasi",
-        "generalisasi"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Seorang siswa ingin mengetahui sejarah berdirinya sekolahnya. Ia mencari dokumen pendirian sekolah, mewawancarai kepala sekolah terdahulu, dan mengumpulkan foto-foto lama. Kegiatan tersebut merupakan tahap ....",
-      "opsi": [
-        "interpretasi",
-        "historiografi",
-        "heuristik",
-        "verifikasi",
-        "eksplanasi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Pembagian sejarah ke dalam beberapa babak atau periode berdasarkan karakteristik tertentu disebut ....",
-      "opsi": [
-        "kronologi",
-        "periodisasi",
-        "sinkronisasi",
-        "interpretasi",
-        "verifikasi"
+        "Mengetahui isi sumber sejarah",
+        "Menguji keaslian sumber sejarah",
+        "Menentukan kesimpulan penelitian",
+        "Menyusun cerita sejarah",
+        "Menafsirkan makna peristiwa"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Kronologi diperlukan dalam mempelajari sejarah agar ....",
+      "pertanyaan": "Kritik internal dilakukan untuk mengetahui ....",
       "opsi": [
-        "peristiwa disusun berdasarkan urutan waktu",
-        "semua peristiwa dianggap sama",
-        "sejarah menjadi lebih singkat",
-        "fakta dapat diubah sesuai kebutuhan",
-        "peristiwa masa lalu dapat diprediksi secara pasti"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perubahan teknologi komunikasi dari surat, telepon, SMS, hingga aplikasi pesan daring menunjukkan bahwa kehidupan manusia mengalami perubahan. Namun, tujuan komunikasi untuk menyampaikan informasi kepada orang lain tetap ada. Konsep sejarah yang paling tepat adalah ....",
-      "opsi": [
-        "sinkronis dan kronologis",
-        "sebab dan akibat",
-        "pengulangan dan konflik",
-        "ruang dan waktu",
-        "perubahan dan kesinambungan"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Seorang siswa menyimpulkan bahwa suatu peristiwa sejarah terjadi hanya karena satu faktor. Setelah penelitian, ternyata terdapat faktor politik, ekonomi, sosial, dan budaya yang saling berhubungan. Hal ini menunjukkan bahwa memahami sejarah diperlukan ....",
-      "opsi": [
-        "pemikiran yang sederhana",
-        "hafalan fakta sebanyak mungkin",
-        "analisis terhadap berbagai faktor yang saling berkaitan",
-        "penggunaan satu sumber saja",
-        "pengabaian terhadap konteks peristiwa"
+        "Keaslian bahan kertas",
+        "Umur sebuah dokumen",
+        "Kebenaran dan kredibilitas isi sumber",
+        "Bentuk fisik peninggalan",
+        "Tempat ditemukannya sumber"
       ],
       "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Tahap interpretasi dalam penelitian sejarah adalah ....",
+      "opsi": [
+        "Mengumpulkan dokumen",
+        "Menentukan topik",
+        "Menafsirkan fakta-fakta sejarah",
+        "Menguji keaslian sumber",
+        "Menyusun daftar pustaka"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Tahap terakhir dalam metode penelitian sejarah adalah ....",
+      "opsi": [
+        "Heuristik",
+        "Kritik sumber",
+        "Interpretasi",
+        "Historiografi",
+        "Observasi"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Historiografi tradisional pada umumnya memiliki ciri ....",
+      "opsi": [
+        "Berpusat pada kehidupan rakyat biasa",
+        "Mengutamakan pendekatan ilmiah modern",
+        "Bersifat istana-sentris dan religio-magis",
+        "Menggunakan teori ekonomi modern",
+        "Tidak membahas kehidupan raja"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Berikut yang merupakan contoh sumber sejarah lisan adalah ....",
+      "opsi": [
+        "Prasasti Yupa",
+        "Naskah kuno",
+        "Wawancara dengan pelaku sejarah",
+        "Foto dokumentasi",
+        "Bangunan candi"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Seorang peneliti menemukan dua sumber sejarah yang memberikan informasi berbeda mengenai suatu peristiwa. Sikap yang tepat adalah ....",
+      "opsi": [
+        "Memilih sumber yang paling menarik",
+        "Mengabaikan kedua sumber tersebut",
+        "Menggunakan sumber yang mendukung pendapat pribadi",
+        "Membandingkan dan menguji kredibilitas kedua sumber",
+        "Mengambil informasi dari salah satu sumber secara langsung"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Penulisan sejarah harus dilakukan secara objektif, artinya ....",
+      "opsi": [
+        "Berdasarkan pendapat pribadi",
+        "Tidak memihak dan berdasarkan bukti yang dapat dipertanggungjawabkan",
+        "Mengutamakan cerita yang menarik",
+        "Mengikuti keinginan masyarakat",
+        "Mengubah fakta agar mudah dipahami"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Berikut yang termasuk sumber sejarah benda adalah ....",
+      "opsi": [
+        "Wawancara saksi sejarah",
+        "Cerita rakyat",
+        "Candi dan arca",
+        "Buku biografi",
+        "Rekaman pidato"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Masa praaksara adalah masa ketika manusia ....",
+      "opsi": [
+        "Belum mengenal kehidupan sosial",
+        "Belum mengenal tulisan",
+        "Belum mengenal alat-alat kehidupan",
+        "Belum mengenal kebudayaan",
+        "Belum mengenal api"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Salah satu jenis manusia purba yang ditemukan oleh Eugene Dubois di Trinil, Ngawi, Jawa Timur adalah ....",
+      "opsi": [
+        "<i>Homo sapiens</i>",
+        "<i>Meganthropus paleojavanicus</i>",
+        "<i>Pithecanthropus erectus</i>",
+        "<i>Homo wajakensis</i>",
+        "<i>Homo floresiensis</i>"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Fosil <i>Meganthropus paleojavanicus</i> ditemukan oleh ....",
+      "opsi": [
+        "Eugene Dubois",
+        "Von Koenigswald",
+        "R. Soekmono",
+        "Ter Haar",
+        "P. V. van Stein Callenfels"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Manusia purba yang memiliki ciri rahang besar dan tubuh tegap adalah ....",
+      "opsi": [
+        "<i>Homo sapiens</i>",
+        "<i>Homo wajakensis</i>",
+        "<i>Meganthropus paleojavanicus</i>",
+        "<i>Homo floresiensis</i>",
+        "<i>Homo soloensis</i>"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "<i>Abris sous roche</i> merupakan ....",
+      "opsi": [
+        "Tumpukan kulit kerang",
+        "Tempat tinggal berupa ceruk atau gua batu",
+        "Bangunan pemujaan roh nenek moyang",
+        "Alat berburu dari batu",
+        "Tempat penyimpanan hasil pertanian"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perubahan pola kehidupan manusia dari <i>food gathering</i> menjadi <i>food producing</i> ditandai dengan ....",
+      "opsi": [
+        "Mulai mengenal tulisan",
+        "Mulai hidup berburu saja",
+        "Mulai bercocok tanam dan beternak",
+        "Mulai membangun kerajaan",
+        "Mulai mengenal perdagangan internasional"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Alat-alat batu yang digunakan pada masa Neolitikum umumnya sudah dibuat dengan teknik ....",
+      "opsi": [
+        "Dibakar hingga meleleh",
+        "Diasah hingga halus",
+        "Dicetak menggunakan logam",
+        "Dibentuk menggunakan mesin",
+        "Ditempa dengan besi"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Bangunan batu besar yang digunakan sebagai tempat pemujaan roh nenek moyang disebut ....",
+      "opsi": [
+        "Nekara",
+        "Kapak corong",
+        "Menhir",
+        "Perhiasan",
+        "Gerabah"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Nekara merupakan salah satu hasil kebudayaan pada masa ....",
+      "opsi": [
+        "Paleolitikum",
+        "Mesolitikum",
+        "Neolitikum",
+        "Perundagian",
+        "Masa berburu sederhana"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Perhatikan pernyataan berikut:<br>(1) Manusia mulai hidup menetap.<br>(2) Manusia mulai mengenal bercocok tanam.<br>(3) Manusia mulai menghasilkan makanan sendiri.<br>(4) Manusia sepenuhnya bergantung pada hasil berburu.<br>Perubahan kehidupan manusia pada masa Neolitikum ditunjukkan oleh nomor ....",
+      "opsi": [
+        "1, 2, dan 3",
+        "1 dan 4",
+        "2 dan 4",
+        "3 dan 4",
+        "1, 2, 3, dan 4"
+      ],
+      "jawaban": "A"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Jelaskan pengertian sejarah sebagai peristiwa, kisah, ilmu, dan seni!"
+      "pertanyaan": "Seorang siswa berpendapat bahwa mempelajari sejarah hanya membuang waktu karena membahas kejadian yang sudah berlalu dan tidak dapat diubah. Menurut pendapatmu, apakah pernyataan tersebut benar? Berikan penilaian kritis disertai minimal tiga alasan mengenai pentingnya mempelajari sejarah bagi kehidupan generasi muda."
     },
     {
-      "pertanyaan": "Jelaskan perbedaan cara berpikir diakronis dan sinkronis dalam sejarah serta berikan masing-masing satu contoh!"
+      "pertanyaan": "Salah satu jenis manusia purba yang ditemukan di kepulauan Indonesia berjenis <i>Homo</i>, sebutkan macam-macam manusia purba jenis <i>Homo</i> yang ditemukan di Indonesia dengan lokasi dan penemunya!"
     },
     {
-      "pertanyaan": "Jelaskan empat tahapan utama dalam penelitian sejarah mulai dari heuristik sampai historiografi!"
+      "pertanyaan": "Berdasarkan ilmu geologi proses pembentukan kulit bumi terbagi kedalam beberapa periode, sebutkan!"
     },
     {
-      "pertanyaan": "Mengapa seorang sejarawan harus melakukan kritik sumber sebelum menggunakan suatu sumber sejarah? Jelaskan perbedaan kritik eksternal dan kritik internal!"
+      "pertanyaan": "Sebutkan 5 situs kuno di Indonesia dan 5 ilmu bantu sejarah yang kamu ketahui!"
     },
     {
-      "pertanyaan": "Peristiwa Proklamasi Kemerdekaan Indonesia tidak dapat dipahami hanya dengan melihat peristiwa tanggal 17 Agustus 1945. Untuk memahaminya secara utuh, perlu dikaji berbagai peristiwa sebelumnya, seperti kekalahan Jepang, perbedaan pendapat golongan muda dan golongan tua, Rengasdengklok, hingga penyusunan teks proklamasi. Jelaskan mengapa pemahaman kronologis dan hubungan sebab-akibat penting dalam mempelajari sejarah!"
+      "pertanyaan": "Sebutkan hasil kebudayaan manusia purba di zaman perundagian!"
     }
   ]
 }
