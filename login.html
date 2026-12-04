@@ -55,6 +55,44 @@
       z-index: 0;
     }
 
+    /* Top Left Logout / Exit Button */
+    .logoutButton {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      z-index: 10;
+    }
+
+    .btn-logout {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(239, 68, 68, 0.12);
+      color: #fca5a5;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      padding: 10px 16px;
+      border-radius: 50px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(239, 68, 68, 0.25);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .btn-logout:hover {
+      background: rgba(239, 68, 68, 0.25);
+      border-color: rgba(239, 68, 68, 0.5);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .btn-logout:active {
+      transform: translateY(0);
+    }
+
     /* Top Susulan Toggle Header */
     .susulan-toggle {
       position: absolute;
@@ -147,6 +185,7 @@
       max-width: 380px;
       text-align: center;
       z-index: 1;
+      margin-top: 32px;
       animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
@@ -426,16 +465,27 @@
 
     /* Mobile Responsive */
     @media (max-width: 480px) {
+      .logoutButton {
+        top: 16px;
+        left: 16px;
+      }
+      .btn-logout {
+        padding: 7px 12px;
+        font-size: 11px;
+        gap: 6px;
+      }
       .susulan-toggle {
         top: 16px;
         right: 16px;
         padding: 6px 12px;
+        gap: 8px;
       }
       .susulan-label {
         font-size: 11px;
       }
       .container {
         padding: 32px 20px;
+        margin-top: 44px;
       }
     }
   </style>
@@ -443,6 +493,16 @@
 <body>
   <div class="bg-glow"></div>
   <div class="bg-glow-2"></div>
+
+  <!-- Tombol Keluar Aplikasi -->
+  <div class="logoutButton">
+    <a href="https://strever14.github.io/cbt-sekolah/exit.html" class="btn-logout" title="Keluar dari Aplikasi CBT">
+      <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+      </svg>
+      <span>Keluar</span>
+    </a>
+  </div>
 
   <!-- Toggle Switch Mode Susulan -->
   <div class="susulan-toggle">
