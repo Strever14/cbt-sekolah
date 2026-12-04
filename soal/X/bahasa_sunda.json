@@ -1,158 +1,15 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Proses mindahkeun hiji basa kana basa sejenna, disebut proses . . .",
+      "pertanyaan": "“Saya berangkat ke sekolah pukul 06.00, sedangkan Ayah berangkat bekerja pukul 07.00”.<br>Kalimah di luhur lamun ditarjamahkeun kana basa Sundakeun jadi . . .",
       "opsi": [
-        "Transliterasi",
-        "Tarjamahan",
-        "Alih wangun",
-        "Alih aksara",
-        "Transkripsi"
+        "Abdi angkat ka sakola tabuh 6.00, sedengkeun Bapa abdi angkat damel tabuh 7.00",
+        "Abdi angkat ka sakola tabuh 6.00, sedengkeun pun Bapa angkat damel tabuh 7.00",
+        "Abdi mios ka sakola tabuh 6.00, sedengkeun pun Bapa angkat damel tabuh 7.00",
+        "Abdi indit ka sakola tabuh 6.00, sedengkeun Bapa Abdi angkat damel tabuh 7.00",
+        "Abdi angkat ka sakola jam 6.00, sedengkeun Bapa angkat damel jam 7.00"
       ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Fungsi tarjamahan nyaeta . . .",
-      "opsi": [
-        "Pikeun ngabengharan basa",
-        "Pikeun ngarbah eusi bacaan",
-        "Pikeun ngarobah makna basa",
-        "Pikeun ngabeungharan karya sastra",
-        "Pikeun nambahan kosa kata"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Cara sangkan urang ahli dina narjamahkeun kana basa Sunda nyaeta . . .",
-      "opsi": [
-        "kudu loba nulis tulisan basa Sunda",
-        "kudu loba nyieun karya sastra",
-        "kudu loba nyarita make basa Sunda",
-        "kudu loba maca bacaan basa Sunda",
-        "kudu loba maca bacaan basa Indonesia"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "\"Tebih keneh, Bu? Ceuk Diran, ngareret ka Bu Eni.\"<br><br>Tarjamahan bahasa Indonesia nu pantes tina kalimah di luhur nyaeta . . .",
-      "opsi": [
-        "\"Apakah masih jauh Bu? Kata Diran, sambil melihat Bu Eni.\"",
-        "\"Masih jauh, Bu? Tanya Diran, sambil menoleh ke Bu Eni.\"",
-        "\"Masih jauh ya? Tanya Diran, sambil melotot ke Bu Eni.\"",
-        "\"Udah deket ya Bu? Kata Diran, sambil melihat ke Bu Eni.\"",
-        "\"Bagaimana Bu, masih jauh? Tanya Diran ke Bu Eni.\""
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Ngasakan kadaharan ku cara ngasupkeun kana jero lebu panas, biasana sampeu, hui boled disebut . . .",
-      "opsi": [
-        "Mais",
-        "Meuleum",
-        "Mubuy",
-        "Nyangray",
-        "Nyeupan"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Ngasakan kadaharan ku cara diseupan, samemehna dibungkus heula ku daun cau, disebut . . .",
-      "opsi": [
-        "Mais",
-        "Meuleum",
-        "Nyangray",
-        "Manggang",
-        "Ngaliwet"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Tarjamahan kecap \"<b><i>tumorojog</i></b>\" nyaeta . . .",
-      "opsi": [
-        "Datang membawa oleh-oleh",
-        "Datang bersama-sama",
-        "Tidak jadi datang",
-        "Datang tanpa memberi tahu",
-        "Kembali tanpa hasil apa-apa"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "\"Dia sedang bermain di halaman rumah\".<br><br>Kalimah di luhur lamun diterjemahkeun kana basa Sunda nu merenah, nyaeta . . .",
-      "opsi": [
-        "Manehna keur ulin di halaman imah.",
-        "Barudak eta keur ulin di buruan imah.",
-        "Manehna ulin di buruan imah.",
-        "Manehna arulin di hareupeun imah.",
-        "Manehna keur ulin di buruan imah."
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Kecap \"<b><i>nyangkaruk</i></b>\" sarua hartina jeung . . .",
-      "opsi": [
-        "Nyesa",
-        "Cicing",
-        "Namper",
-        "Nambleug",
-        "Namru"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Kecap \"<b><i>gedengeun</i></b>\" sarua harti jeung . . .",
-      "opsi": [
-        "Luhureun",
-        "Handapeun",
-        "Gigireun",
-        "Hareupeun",
-        "Tukangeun"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Kalimah basa Indonesia \"Saya sangat bangga menjadi anak Indonesia\"<br><br>Lamun ditarjamahkeun ku tatakrama basa sunda lemes anu merenah nyaeta . . .",
-      "opsi": [
-        "Abdi kacida reueusna jadi budak Indonesia.",
-        "Urang bungah pisan jadi urang Indonesia.",
-        "Aing bangga jadi warga Indonesia.",
-        "Sim kuring kacida reueusna janten putra Indonesia.",
-        "Pribados bangga pisan janten budak Indonesia."
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Kecap \"Wilueung Sumping\" lamun ditarjamahkeun kana basa Indonesia, nyaeta . . .",
-      "opsi": [
-        "Selamat tinggal",
-        "Selamat pagi",
-        "Selamat sampai tujuan",
-        "Selamat siang",
-        "Selamat datang"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Nalika urang narjamahkeun teks tina basa Indonesia kana basa Sunda, urang kudu merhatikeun undak-usuk basa. Kalimah 'Saya mau makan dulu' lamun ditarjamahkeun kana basa Sunda lemes pikeun dirisorangan nyaeta . . .",
-      "opsi": [
-        "Abdi hoyong neda hela.",
-        "Simkuring hoyong emam hela.",
-        "Abdi bade tuang hela.",
-        "Pribados bade emam hela.",
-        "Kuring hayang dahar hela."
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Babasan/paribasa Indonesia 'Seperti air di daun talas' lamun ditarjamahkeun ku pendekatan kultural kana babasan Sunda hartina sarua jeung . . .",
-      "opsi": [
-        "Kawas cikaracak ninggang batu.",
-        "Kawas minyak jeung cai.",
-        "Kawas bogo gugunturan.",
-        "Kawas cai dina daun taleus.",
-        "Kawas ucing jeung anying."
-      ],
-      "jawaban": "B"
+      "jawaban": ""
     },
     {
       "pertanyaan": "Kecap-kecap basa Sunda anu hese ditarjamahkeun kana basa Indonesia, nyaeta kecap . . .",
@@ -163,142 +20,120 @@
         "Sulur",
         "Parentah"
       ],
-      "jawaban": "B"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Carita rekaan anu ngandung unsur pamohalan disebut . . .",
+      "pertanyaan": "Paribasa Indonesia “biar lambat asal selamat” hartina mirip jeung paribasa Sunda . . .",
+      "opsi": [
+        "Kajeun panas tonggong asa tiis beuteung.",
+        "Kajeun kendor asal ngagembol.",
+        "Kaduhung tara tiheula.",
+        "Jauh-jauh panjang gagang.",
+        "Ulah gancang pincang."
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Proses narjamahkeun teh dimimitian ku . . .",
+      "opsi": [
+        "Mariksa teks asli, narjamahkeun, mariksa hasil tarjamahan",
+        "Mariksa teks asli, narjamahkeun, narjamahkeun deui",
+        "Mariksa teks asli, mariksa hasil tarjamahan, narjamahkeun",
+        "Mariksa teks asli, teu narjamahkeun, teu mariksa deui",
+        "Mariksa teks asli, teu narjamahkeun, mariksa tarjamahan"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "<i>Saduran</i> nyaeta hasil tarjamahan bebas anu mentingkeun amanat, tapi ngungkarakeunana make kekecapan sorangan. Wandana aya tilu nyaeta . . .",
+      "opsi": [
+        "Tarjamahan sastra, tarjamahan faktual, jeung tarjamahan formal",
+        "Tarjamahan sastra, tarjamahan faktual, jeung tarjamahan budaya",
+        "Tarjamahan sastra, tarjamahan faktual, jeung tarjamahan parafraseu",
+        "Tarjamahan sastra, tarjamahan faktual, jeung tarjamahan harfiah",
+        "Tarjamahan sastra, tarjamahan faktual, jeung tarjamahan literasi"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "“Tebih keneh, Bu? Ceuk Diran, ngareret ka Bu Eni.”<br>Tarjamahan bahasa Indonesia nu pantes tina kalimah di luhur nyaeta . . .",
+      "opsi": [
+        "“Apakah masih jauh Bu? Kata Diran, sambil melihat Bu Eni.”",
+        "“Masih jauh, Bu? Tanya Diran, sambil menoleh ke Bu Eni.”",
+        "“Masih jauh ya? Tanya Diran, sambil melotot ke Bu Eni.”",
+        "“Udah deket ya Bu? Kata Diran, sambil melihat ke Bu Eni.”",
+        "“Bagaimana Bu, masih jauh? Tanya Diran ke Bu Eni.”"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Anu kaasup kana kamampuh basa nu kudu kacangking mun urang rek narjamahkeun, nyaeta . . .",
+      "opsi": [
+        "Semantik",
+        "Linguistik",
+        "Tematik",
+        "Tehnik",
+        "Taktik"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Carita anu wangunanna pondok dina basa lancaran anu eusina ngandung unsur-unsur pamohalan disebutna . . .",
       "opsi": [
         "Carpon",
-        "Novel",
+        "Sketsa",
+        "Biografi",
         "Dongeng",
-        "Esey",
-        "Biografi"
+        "Fiksimini"
       ],
-      "jawaban": "C"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Sasahiji carita dongeng teh <u>anonim</u>, maksudna nyaeta . . .",
+      "pertanyaan": "Aya carita “Nyi Roro Kidul” sumebar di masyarakat. Carita saperti kitu kaasup kana dongeng . . .",
       "opsi": [
-        "Sumebarna sacara lisan",
-        "Sumebarna sacara tinulis",
-        "Kanyahoan anu ngarangna",
-        "Teu kanyahoan saha anu ngarangna",
-        "Ngabogaan amanat"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Dongeng anu asalna ti Kabupaten Garut nyaeta . . .",
-      "opsi": [
-        "Sasakala Kalapa Genep",
-        "Sasakala Situ Bagendit",
-        "Sasakala Leuwi Ronggeng",
-        "Sasakala Citu Cileunca",
-        "Sasakala Gunung Tangkuban Parahu"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Dongeng anu eusina nyaritakeun kahirupan jalma biasa disebut dongeng . . .",
-      "opsi": [
-        "Fabel",
-        "Mite",
-        "Sasakala",
-        "Babad",
-        "Parabel"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Dongeng anu eusina patalina jeung sajarah disebut . . .",
-      "opsi": [
+        "Fable",
+        "Farabel",
         "Sage",
-        "Parabel",
-        "Sasakala",
-        "Fabel",
-        "Mite"
+        "Mite",
+        "Legenda"
       ],
-      "jawaban": "A"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Anu kaasup kana conto dongeng fabel nyaeta . . .",
+      "pertanyaan": "Ieu di handap anu heunteu kaasup kana ciri-ciri dongeng, nyaeta . . .",
       "opsi": [
-        "Sasakala Talagawarna",
-        "Dongeng Kean Santang",
-        "Si Kabayan Ngala Tutut",
-        "Sakadang Kuya jeung Sakadang Monyet",
-        "Sasakala Gunung Tangkuban Parahu"
+        "Ukuran caritana ilaharna pondok",
+        "Teu jelas anu ngarangna",
+        "Sumebarna tatalepa sacara lisan",
+        "Caritana nyata",
+        "Ngandung unsur-unsur pamohalan"
       ],
-      "jawaban": "D"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Anu kaasup kana conto dongeng sage nyaeta . . .",
-      "opsi": [
-        "Sasakala Talagawarna",
-        "Prabu Siliwangi",
-        "Si Kabayan Ngala Tutut",
-        "Sakadang Kuya jeung Sakadang Monyet",
-        "Nyi Roro kidul"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Anu kaasup kana conto dongeng mite nyaeta . . .",
-      "opsi": [
-        "Sasakala Talagawarna",
-        "Prabu Siliwangi",
-        "Si Kabayan Ngala Tutut",
-        "Sakadang Kuya jeung Sakadang Monyet",
-        "Nyi Roro kidul"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Anu henteu kaasup unsur intrinsik dongeng nyaeta . . .",
+      "pertanyaan": "Unsur-unsur carita dina dongeng sarua jeung unsur-unsur prosa fiksi sejenna. Ieu di handap anu teu kaasup kana unsur-unsur carita, nyaeta . . .",
       "opsi": [
         "Tema",
         "Palaku",
+        "Purwakanti",
         "Galur",
-        "Latar",
-        "Sudut pandang"
+        "Latar"
       ],
-      "jawaban": "E"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Runtuyan kajadian anu silih sinambung disebut . . .",
+      "pertanyaan": "Dina dongeng “Sangkuriang”aya unsur pamohalan, diantarana wae, nyaeta . . .",
       "opsi": [
-        "Tema",
-        "Palaku",
-        "Galur",
-        "Latar",
-        "Sudut pandang"
+        "Dayangsumbi kawin jeung Si Tumang.",
+        "Dayangsumbi boga anak Sangkuriang.",
+        "Sangkuriang nyieun parahu.",
+        "Sangkuriang saenyana anak raja.",
+        "Raja kahampangan dina balokeng."
       ],
-      "jawaban": "C"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Waktu jeung tempat anu lumangsung dina carita dongeng nyaeta . . .",
-      "opsi": [
-        "Tema",
-        "Palaku",
-        "Galur",
-        "Latar",
-        "Sudut pandang"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Nu kaasup kana ciri-ciri dongeng nyaeta . . .",
-      "opsi": [
-        "Kapanggih saha nu ngarangna",
-        "Kajadian nyata",
-        "Sumebar sacara tinulis",
-        "Anonim",
-        "Sumebarna sacara lisan"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Baca teks berikut!<br><br><blockquote><b>Si Kabayan Meuleum Lauk</b><br><br>Ku Bapana Si Kabayan dititah masantren di hiji lembur nu rada mencil. Masih keneh tradisional pasanternna teh. Sarena di kobong ngampar samak jeung sababaraha urang baturna. Daharna sangu liwet. Ngaliwetna reremenna mah sorangan-sorangan, tapi sakapeung mah babarengan. Mun ngaliwetna dihijikeun sangu liwetna ditamplokeun kana cecempeh nu diamparan daun cau, terus didalahar babarengan.<br><br>Deungeun sanguna saaya-aya. Mun tas balik mah teu hese, da sok dibekelan ku kolotna, sarundeng, kere, lauk, jeung sajabana. Mun teu boga deungeun sangu Si Kabayan sok nyair di solokan leutik nu teu jauh ti kobongna, sakalin bari neangan suluh keur ngaliwet. Mun nyair, sakapeung teu beubeunangan, sakapeung mah menang berenyit, lele, hurang, jeung lauk sejenna nu kaparengan palid ti balong.<br><br>Hiji mangsa, waktu isuk-isuk nyair di solokan, Si Kabayan meunang anak lauk emas sagede indung leungneun dua siki. Atuh atoheun pisan. Laukna diteundeun buni pisan, bisi dihakan ucing. Si Kabayan nyaliwet, sanggeus asak teu terus meuleum lauk.<br><br>\"Moal waka di beuleum bisi babaturan menta, engke uing moal kabagean,\" ceuk hatena. Atuh baturna dalahar, Si Kabayan mah kalah ka kekedengan.<br><br>\"Can hayang dahar, teu ngareunah awak,\" pokna waktu ditanya ku babaturanna. Rengse dalahar, babaturanana kalaluar ti kobong rek arulin, Si Kabayan hudang terus muru hawu. Ngan seuneuna geus pareum, geus euweuh ruhayan, malah hareupeun hawuna diheesan ucing. Ku Si Kabayan ucingna digebah, tuluy mirun seuneu. Sanggeus suluhna ruhay, anak lauk emas dibeuleum. Bari ngadagoan beuleum lauk asak, Si Kabayan ngala cengek ti pipir kobong, direndos make uyah dina coet.<br><br>Geus kitu, ngeduk liwet tina kastrol, diwadahan kana piring seng. Si Kabayan muru hawu, leungeun katuhuna nanggeuy piring seng, leungeun kencana nyekel coet. Barang diteang, seuneuna geus pareum kawantu suluhna ngan saeutik, malah geus ampir jadi lebu. Atuh beuleum laukna teh kurumuy, hideung jeung pinuh lebu, geus teu mangrupa lauk. Ku si Kabayan dikorehan. Kacida pisan heraneunana, sabab beuleum laukna teh aya tilu.<br><br>\"Timana hiji deui? Tadi mah meuleumna ngan dua. Babaturan pohoeun kitu? Ah, milik mah timana wae,\" ceuk Si Kabayan dina hatena.<br><br>Si Kabayan nyait beuleum anak lauk emas hiji, diasaan, enya lauk, lauk nu hiji beak, Si Kabayan nyait deui lauk nu hiji deui. Diasaan heula, bener lauk. Si Kabayan nuluykeun deui daharna sangu liwetna, mani ngalimed. Kusabab lapar keneh, Si Kabayan nyiuk deui sangu, terus nyait beuleum lauk nu katilu. Waktu diasaan, Si Kabayan nyengir, kusabab rasana haseum jeung bau. \"Ucing bangkawarah,\" pokna gegelendeng, leos ka cai, kekemuna leuwih ti sapuluh kali.</blockquote><br>Dongeng di luhur kaasup kana dongeng . . .",
+      "pertanyaan": "<blockquote><b>Situ Bagendit</b><br><br>Baheula aya hiji Randa beunghar nu ketelah Nyi Endit anu kacida kumedna, ari beungharna mah tetela. Beh kebonna beh sawahna, imahna ge panggedena di salembur eta. Basa usum panen, Nyi Endit nyieun sedekah ngondang lebe jeung sawatara tatangga nu ngariung nepi ka aya ratusan, tapi sadia tumpengna teu sabaraha, nepi ngan sakoteap geus beres bari tingkaretakkeneh.<br><br>Keur kitu aya lalaki bongkok nu nyamperkeun kawawa ku lapar, ari kitu Nyi Endit bet nyarekan pajarkeun teh teu aya kaera, tungtungna aki-aki dititah nyingkah. Aki-aki indit jumarigjeug bari ngomong, “Ngomongna kitu teh ka saksian ku sakur anu aya didinya.<br><br>Sarengsena dalahar, rug reg ngarandeng ting garero : “Ca’ah! Caah!” henteu kanyahoan timana datangna cai, ngan leb bae pakarangan Nyi Endit ka keueum, imahna kakeueum laput, sawahna nu upluk-aplak geus geus aya dasar cai. Lembur sakuriling bungking geus robah ngarupa jadi Situ, anu nepi ayeuna katelah Situ Bagendit.</blockquote><br>Dongeng di luhur kaasup kana dongeng . . .",
       "opsi": [
         "Sasakala",
         "Fabel",
@@ -306,10 +141,10 @@
         "Mite",
         "Pamuk"
       ],
-      "jawaban": "C"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Baca teks berikut!<br><br><blockquote><b>Situ Bagendit</b><br><br>Baheula aya hiji Randa beunghar nu ketelah Nyi Endit anu kacida kumedna, ari beungharna mah tetela. Beh kebonna beh sawahna, imahna ge panggedena di salembur eta. Basa usum panen, Nyi Endit nyieun sedekah ngondang lebe jeung sawatara tatangga nu ngariung nepi ka aya ratusan, tapi sadia tumpengna teu sabaraha, nepi ngan sakoteap geus beres bari tingkaretakkeneh.<br><br>Keur kitu aya lalaki bongkok nu nyamperkeun kawawa ku lapar, ari kitu Nyi Endit bet nyarekan pajarkeun teh teu aya kaera, tungtungna aki-aki dititah nyingkah. Aki-aki indit jumarigjeug bari ngomong, \"Ngomongna kitu teh ka saksian ku sakur anu aya didinya.<br><br>Sarengsena dalahar, rug reg ngarandeng ting garero : \"Ca'ah! Caah!\" henteu kanyahoan timana datangna cai, ngan leb bae pakarangan Nyi Endit ka keueum, imahna kakeueum laput, sawahna nu upluk-aplak geus geus aya dasar cai. Lembur sakuriling bungking geus robah ngarupa jadi Situ, anu nepi ayeuna katelah Situ Bagendit.</blockquote><br>Jejer tina carita di luhur, nyaeta . . .",
+      "pertanyaan": "<blockquote><b>Situ Bagendit</b><br><br>Baheula aya hiji Randa beunghar nu ketelah Nyi Endit anu kacida kumedna, ari beungharna mah tetela. Beh kebonna beh sawahna, imahna ge panggedena di salembur eta. Basa usum panen, Nyi Endit nyieun sedekah ngondang lebe jeung sawatara tatangga nu ngariung nepi ka aya ratusan, tapi sadia tumpengna teu sabaraha, nepi ngan sakoteap geus beres bari tingkaretakkeneh.<br><br>Keur kitu aya lalaki bongkok nu nyamperkeun kawawa ku lapar, ari kitu Nyi Endit bet nyarekan pajarkeun teh teu aya kaera, tungtungna aki-aki dititah nyingkah. Aki-aki indit jumarigjeug bari ngomong, “Ngomongna kitu teh ka saksian ku sakur anu aya didinya.<br><br>Sarengsena dalahar, rug reg ngarandeng ting garero : “Ca’ah! Caah!” henteu kanyahoan timana datangna cai, ngan leb bae pakarangan Nyi Endit ka keueum, imahna kakeueum laput, sawahna nu upluk-aplak geus geus aya dasar cai. Lembur sakuriling bungking geus robah ngarupa jadi Situ, anu nepi ayeuna katelah Situ Bagendit.</blockquote><br>Jejer tina carita di luhur, nyaeta . . .",
       "opsi": [
         "Jelema pedit pisan",
         "Jelema benghar",
@@ -317,101 +152,200 @@
         "Balukar tina kikir nyaeta karuksakan",
         "Jelema benghar nu kumed"
       ],
-      "jawaban": "D"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Dina carita dongeng \"Si kabayan nyair lauk\". Tempat nyair laukna Si Kabayan nyaeta . . .",
+      "pertanyaan": "Ieu di handap mangrupa kecap-kecap anu ilaharna dipake dina kalimah parentah, iwal . . .",
       "opsi": [
-        "Balong",
-        "Kolam",
-        "Dano",
-        "Solokan",
-        "Sagara"
+        "Manga",
+        "Punten",
+        "Cing",
+        "Wah",
+        "Hayu"
       ],
-      "jawaban": "D"
+      "jawaban": ""
     },
     {
-      "pertanyaan": "Bedana dongeng jeung novel nyaeta . . .",
-      "opsi": [
-        "Carita nu aya dina dongeng mah biasana logis, sedengkeun dina novel mah pamohalan",
-        "Carita dongeng mah biasana wawadulan, sedengkeun dina novel mah nyata",
-        "Carita dina dongeng mah asli, sedengkeun dina novel mah wawadulan",
-        "Carita dina dongeng mah akurat, sedengkeun novel mah teu akurat",
-        "Carita dina dongeng mah biasana pamohalan, sedengkeun dina novel mah logis"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Di handap ieu kaasup struktur kalimah parentah, <i>iwal . . .</i>",
-      "opsi": [
-        "Kalimah Tanya",
-        "Kalimah panyarek",
-        "Kalimah pangurung",
-        "Kalimah pangajak",
-        "Kalimah panggeuri"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "\"Hayu urang balik geus burit!\"<br><br>Kalimah di luhur kaasup kana . . .",
-      "opsi": [
-        "Kalimah Panitah",
-        "Kalimah Panyaram",
-        "Kalimah Pangajak",
-        "Kalimah Parentah",
-        "Kalimah Pamenta"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "\"Budi, tutupkeun eta panto pageur!\"<br><br>Kalimah di luhur kaasup kana . . .",
-      "opsi": [
-        "Kalimah Panitah",
-        "Kalimah Panyaram",
-        "Kalimah Pangajak",
-        "Kalimah Parentah",
-        "Kalimah Pamenta"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "\"Mugia wae kapalay saderek tineukanan\"!<br><br>Kalimah di luhur kaasup kana kalimah . . .",
+      "pertanyaan": "“ Ulah ulin di jalan bisi katabrak”!<br>Kalimah di luhur kaasup kana kalilmah . ..",
       "opsi": [
         "Panitah",
-        "Panghareupan",
-        "Pangjurung",
-        "Panggeuri",
-        "Pangajak"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "\"Ulah ulin di jalan bisi katabrak\"!<br><br>Kalimah di luhur kaasup kana kalimah . . .",
-      "opsi": [
-        "Panitah",
-        "Pangjurung",
         "Panyarek",
+        "Pangjurung",
         "Panggeuri",
         "Pangajak"
       ],
-      "jawaban": "C"
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Di handap ieu kaasup kana wanda kalimah, iwal . . .",
+      "opsi": [
+        "Panitah",
+        "Panyarek",
+        "Pananya",
+        "Panggeuri",
+        "Pangajak"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Ieu di handap anu kaasup kana kalimah pangharepan, nyaeta . . .",
+      "opsi": [
+        "hayu urang rencanakeun we nu leuwih asak!",
+        "Jung bae tiheula, kuring mah aya perlu hela!",
+        "Sigana mah ulah indit ayeuna, bisi macet!",
+        "Tiasa nyuhunkeun cai!",
+        "Muga-muga wae rencana urang bisa laksana!"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Informasi anu patalina jeung kagiatan nu geus lumangsung disebut . . .",
+      "opsi": [
+        "Laporan kagiatan",
+        "Makalah",
+        "Laporan keuangan",
+        "Laporan",
+        "Skripsi"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Di handap ieu anu henteu kaasup struktur laporan kagiatan nyaeta . . .",
+      "opsi": [
+        "Kasang tukang",
+        "Tujuan kagiatan",
+        "Proses kagiatan",
+        "Hasil kagiatan",
+        "Wawancara"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Lengkah-lengkah nyieun laporan kagiatan nyaeta . . .",
+      "opsi": [
+        "Nyiapkeun materi keur laporan",
+        "Nyiapkeun buku keur nyieun laporanna",
+        "Tangtukeun jeung identifikasi kasang tukangna",
+        "Nangtukeun acarana",
+        "Nangtukeun tema keur nyieun laporanna"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Titenan laporan jurnalistik di handap ieu!<br><blockquote>Kiwari remen kabejakeun dina TV atawa koran, aya barudak sakola anu tawuran atawa garelut. Kitu deui, rea kabejakeun siswa anu make internet teu luyu jeung etika. Ku lantaran kitu, perlu ayana atikan karakter ka siswa. Salasahiji kagiatan anu bisa ngamalirkeun bakat, minat jeung kamampuh siswa bari jeung ngalatih karakterna teh ngaliwatan kagiatan atikan kapramukaan atawa gerakan pramuka di sakola.</blockquote><br>Sempalan laporan jurnalistik di luhur bagian tina . . .",
+      "opsi": [
+        "Kasang tukang",
+        "Tujuan kagiatan",
+        "Pedaran",
+        "Pamilon jeung calagara",
+        "Panutup"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Ieu di handap anu henteu kaasup kana rengrengan utama panitia calagara, nyaeta . . .",
+      "opsi": [
+        "Pupuhu",
+        "Wakil pupuhu",
+        "Anggota",
+        "Girang serat",
+        "Panata harta"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Di handap ieu sawatara Ciri anu ngabedakeun laporan jurnalistik jeung laporan kagiatan, iwal . . .",
+      "opsi": [
+        "Perkara anu dilaporkeuna kudu aya mangfaatna keur nu maca",
+        "Judulna kudu pikatajieun nu maca",
+        "Ngagunakeun Bahasa Sunda nu bener tur merenah",
+        "Nuliskeunana sing luyu jeung aturan",
+        "Eusi laporana anu ngandung SARA"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Di handap ieu kaasup kecap rajekan, iwal . . .",
+      "opsi": [
+        "Dwimurni",
+        "Dwireka",
+        "Dwibahasa",
+        "Dwipurwa",
+        "Dwimadya"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Anu ka asup kalimah kecap rajekan Dwimadya, nyaeta . . .",
+      "opsi": [
+        "Bapa guru keur meresan Buku-buku dina lomari.",
+        "Jadi jalma mah ulah sararakah teuing kana kadaharan teh, kudu daek babagi kanu lian.",
+        "Rina keur sasapu di buruan imah.",
+        "Naha cenah itu budak teh ngan bulak-balik we terus.",
+        "Lantaran barudakna sakarola keneh, Bu Nia pak-pik-peuk unggal isuk-isuk."
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "<blockquote><b>Es Lilin</b><br><br>Es lilin mah (ceuceu) Kalapa muda<br>Dibantun mah (ceuceu) ka Sukajadi<br>Abdi isin (ceuceu) samar kaduga<br>Sok sieun mah aduh heunteu ngajadi<br><br>Es lilin mah (ceuceu) buatan bandung<br>Dicandak mah geuning ka Cipaganti<br>Abdi isin jungjunan duh bararingung<br>Sok inggis mah aduh heunteu ngajadi<br><br>Es lilin mah (ceuceu) dikalapaan<br>Raosna mah geuningan kabina-bina<br>Abdi alim dunungan paduduaan<br>Sok sieun mah dibantun kamana-mana</blockquote><br>Nu jadi tema atawa jejer kawih Es Lilin di luhur, nyaeta . . .",
+      "opsi": [
+        "kanyeri",
+        "kamelang",
+        "kaduhung",
+        "kakeuheul",
+        "katresna"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "<blockquote><b>Es Lilin</b><br><br>Es lilin mah (ceuceu) Kalapa muda<br>Dibantun mah (ceuceu) ka Sukajadi<br>Abdi isin (ceuceu) samar kaduga<br>Sok sieun mah aduh heunteu ngajadi<br><br>Es lilin mah (ceuceu) buatan bandung<br>Dicandak mah geuning ka Cipaganti<br>Abdi isin jungjunan duh bararingung<br>Sok inggis mah aduh heunteu ngajadi<br><br>Es lilin mah (ceuceu) dikalapaan<br>Raosna mah geuningan kabina-bina<br>Abdi alim dunungan paduduaan<br>Sok sieun mah dibantun kamana-mana</blockquote><br>Rumpaka kawih Es Lilin di luhur aya . . . pada, tiap pada di wangun ku . . . padalisan",
+      "opsi": [
+        "1 pada, 4 padalisan",
+        "2 pada, 8 padalisan",
+        "4 pada, 6 padalisan",
+        "3 pada, 12 padalisan",
+        "3 pada, 4 padalisan"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Rumpaka kawih teh saenyana mah sarua jeung sajak pedah sok dihaleangkeun. Ieu di handap anu henteu kaasup kana unsur-unsur lahir rumpaka kawih, nyaeta . . .",
+      "opsi": [
+        "Tema",
+        "Tipografi",
+        "Gaya basa",
+        "Purwakanti",
+        "Imaji"
+      ],
+      "jawaban": ""
+    },
+    {
+      "pertanyaan": "Anu kaasup adegan batin rumpaka kawih, nyaeta . . .",
+      "opsi": [
+        "Imaji",
+        "Tipografi",
+        "Gaya basa",
+        "Purwakanti",
+        "Jejer (tema)"
+      ],
+      "jawaban": ""
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Tarjamahkeun kalimah di handap ieu kana Basa Indonesia!<br><br>a. Matahari mulai tenggelam.<br>b. Ada pelangi di atas langit."
+      "pertanyaan": "Pek tarjamahkeun kalimah di handap ieu kana basa Sunda!<ol type='a'><li>“Besok lusa saya dan ibu akan pergi ke Jakarta.”</li><li>“Bulan depan saya akan mengikuti Ujian Akhir Semester.”</li></ol>"
     },
     {
-      "pertanyaan": "Kecap anu henteu bisa ditarjamahkeun kana Bahasa Indonesia disebut kecap?"
+      "pertanyaan": "Naon anu dimaksud dongeng sage? Bere contona!"
     },
     {
-      "pertanyaan": "Jelaskeun naon anu dimaksud dongeng?"
+      "pertanyaan": "Jieun masing-masing 2 kalimah ngagunakeun kecap rajekan :<ol type='a'><li>Dwimurni</li><li>Dwireka</li><li>Dwimadya</li></ol>"
     },
     {
-      "pertanyaan": "Sebutkeun jeung jelaskeun papasingan dongeng!"
+      "pertanyaan": "Naon anu disebut laporan jurnalistik?"
     },
     {
-      "pertanyaan": "Jieun ku hidep masing-masing 2 conto kalimah :<br><br>a. Panggeri<br>b. Pangwawadi<br>c. Panitah"
+      "pertanyaan": "Baca sempalan ieu kawih!<br><blockquote><i>Ngalanglangan pakidulan garut<br>Ombak basisir ketir dina waktu eta<br>Sayangheulang ka karnggajah<br>Los ka jojontor Sancang</i></blockquote>Sebutkeun guru lagu jeung guru wilangan tina rumpaka kawih di luhur!"
     }
   ]
 }
