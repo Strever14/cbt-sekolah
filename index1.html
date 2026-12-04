@@ -614,7 +614,7 @@
       <div class="modal-message">Apakah Anda yakin telah selesai dan ingin mengirim jawaban?</div>
       <div class="modal-buttons">
         <button class="modal-btn modal-btn-cancel" id="btnCancelSubmit" onclick="hideConfirmationModal()">Periksa Lagi</button>
-        <button class="modal-btn modal-btn-confirm" id="btnConfirmSubmit" onclick="()">Ya, Kirim</button>
+        <button class="modal-btn modal-btn-confirm" id="btnConfirmSubmit" onclick="submitForm()">Ya, Kirim</button>
       </div>
     </div>
   </div>
@@ -1031,69 +1031,54 @@
 
     // Handling Pengiriman Jawaban + Anti-Spam
     window.submitForm = function() {
-    if (isSubmitting) return;
+      if (isSubmitting) return;
 
-    isSubmitting = true;
+      isSubmitting = true;
 
-    const btnConfirm = document.getElementById('btnConfirmSubmit');
-    const btnCancel = document.getElementById('btnCancelSubmit');
+      const btnConfirm = document.getElementById('btnConfirmSubmit');
+      const btnCancel = document.getElementById('btnCancelSubmit');
 
-    if (btnConfirm) {
-      btnConfirm.disabled = true;
-      btnConfirm.innerText = "Mengirim...";
-      btnConfirm.style.opacity = "0.6";
-      btnConfirm.style.cursor = "not-allowed";
-    }
-
-    if (btnCancel) {
-      btnCancel.disabled = true;
-      btnCancel.style.opacity = "0.5";
-      btnCancel.style.cursor = "not-allowed";
-    }
-
-    const form = document.getElementById('my-form');
-    const formData = new FormData(form);
-  
-    // Konversi ke URLSearchParams agar terbaca sempurna oleh Google Apps Script (e.parameter)
-    // sekaligus menghindari preflight CORS di dalam Safe Exam Browser
-    const urlEncodedData = new URLSearchParams();
-    for (const [key, value] of formData.entries()) {
-      urlEncodedData.append(key, value);
-    }
-
-    fetch(form.action, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: {
-        'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'
-      },
-      body: urlEncodedData.toString()
-    })
-    .then(() => {
-      // Dengan mode: 'no-cors', respons bersifat opaque namun data sudah terkirim ke server
-      hideConfirmationModal();
-      showSuccessModal();
-      localStorage.clear();
-      setTimeout(() => { goToLogin(); }, 3000);
-    })
-    .catch(err => {
-      console.error("Error saat submit:", err);
-      alert("Gagal mengirim jawaban (" + err.message + "). Cek koneksi internet Anda.");
-
-      isSubmitting = false;
       if (btnConfirm) {
-        btnConfirm.disabled = false;
-        btnConfirm.innerText = "Ya, Kirim";
-        btnConfirm.style.opacity = "1";
-        btnConfirm.style.cursor = "pointer";
+        btnConfirm.disabled = true;
+        btnConfirm.innerText = "Mengirim...";
+        btnConfirm.style.opacity = "0.6";
+        btnConfirm.style.cursor = "not-allowed";
       }
+
       if (btnCancel) {
-        btnCancel.disabled = false;
-        btnCancel.style.opacity = "1";
-        btnCancel.style.cursor = "pointer";
+        btnCancel.disabled = true;
+        btnCancel.style.opacity = "0.5";
+        btnCancel.style.cursor = "not-allowed";
       }
-    });
-  };
+
+      const form = document.getElementById('my-form');
+      const data = new FormData(form);
+
+      fetch(form.action, { method: 'POST', body: data })
+      .then(() => {
+        hideConfirmationModal();
+        showSuccessModal();
+        localStorage.clear();
+        setTimeout(() => { goToLogin(); }, 3000);
+      })
+      .catch(err => {
+        console.error(err);
+        alert("Gagal mengirim jawaban, cek jaringan Anda.");
+
+        isSubmitting = false;
+        if (btnConfirm) {
+          btnConfirm.disabled = false;
+          btnConfirm.innerText = "Ya, Kirim";
+          btnConfirm.style.opacity = "1";
+          btnConfirm.style.cursor = "pointer";
+        }
+        if (btnCancel) {
+          btnCancel.disabled = false;
+          btnCancel.style.opacity = "1";
+          btnCancel.style.cursor = "pointer";
+        }
+      });
+    };
 
     loadSoal().then(() => {
       startTimer();
