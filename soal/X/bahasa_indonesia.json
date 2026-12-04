@@ -1,18 +1,18 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Perhatikan paragraf berikut!<br><br>(1) Belalang sembah merupakan serangga pemangsa yang terampil dalam memburu mangsanya.<br>(2) Ukuran tubuhnya bervariasi antara 2 hingga 15 cm tergantung spesiesnya.<br>(3) Warnanya yang hijau atau cokelat memberikan kamuflase yang sangat efektif di antara dedaunan.<br>(4) Menurut saya, belalang sembah adalah serangga paling menakutkan bagi hama tanaman.<br>(5) Serangga ini memiliki dua mata majemuk yang memungkinkan penglihatan dengan sudut pandang yang luas.<br><br>Kalimat yang menyebabkan teks di atas gugur sebagai teks laporan hasil observasi adalah kalimat nomor...",
+      "pertanyaan": "Bacalah teks berikut!<br><br><blockquote>(1) Lapangan olahraga SMK Itikurih Hibarna Ciparay berukuran 30 × 15 meter dengan permukaan semen yang dilapisi cat khusus lapang. (2) Lapangan ini memiliki garis pembatas berwarna putih tebal yang membagi area permainan basket dan voli. (3) Pada sisi utara dan selatan lapangan, terdapat tiang besi portabel yang difungsikan untuk memasang jaring atau ring. (4) Karena lapangannya sangat bagus dan indah, seluruh siswa pasti merasa sangat bangga ketika berolahraga di sini.</blockquote><br>Kalimat (4) pada teks di atas tidak layak dimasukkan ke dalam Teks LHO karena...",
       "opsi": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5"
+        "Tidak menyantumkan jadwal pelajaran penjas.",
+        "Mengandung ungkapan perasaan dan klaim emosional subjektif (\"sangat bagus\", \"sangat bangga\").",
+        "Menggunakan istilah olahraga yang membingungkan.",
+        "Berada di bagian akhir paragraf.",
+        "Menggunakan perkenalan di awal kalimat."
       ],
-      "jawaban": "D"
+      "jawaban": "B"
     },
     {
-      "pertanyaan": "Bacalah dua kutipan berikut!<br><br><blockquote>Teks A: Lidah buaya (Aloe vera) adalah spesies tumbuhan dengan daun berdagings tebal dari genus Aloe. Tumbuhan ini bersifat menahun, berasal dari Jazirah Arab, dan tanaman liarnya telah menyebar ke kawasan beriklim tropis.<br><br>Teks B: Aku menanam lidah buaya di pekarangan rumah minggu lalu. Daunnya yang hijau segar sangat indah dipandang mata setiap pagi saat aku menyiramnya.</blockquote><br>Perbedaan mendasar dari kedua teks di atas berdasarkan kriteria teks LHO adalah...",
+      "pertanyaan": "Bacalah dua kutipan berikut!<br><br><blockquote><b>Teks A:</b> Lidah buaya (<i>Aloe vera</i>) adalah spesies tumbuhan dengan daun berdaging tebal dari genus Aloe. Tumbuhan ini bersifat menahun, berasal dari Jazirah Arab, dan tanaman liarnya telah menyebar ke kawasan beriklim tropis.<br><b>Teks B:</b> Aku menanam lidah buaya di pekarangan rumah minggu lalu. Daunnya yang hijau segar sangat indah dipandang mata setiap pagi saat aku menyiramnya.</blockquote><br>Perbedaan mendasar dari kedua teks di atas berdasarkan kriteria teks LHO adalah...",
       "opsi": [
         "Teks A memuat kalimat rekaan, sedangkan Teks B memuat hasil laboratorium.",
         "Teks A menggunakan sudut pandang orang pertama, sedangkan Teks B sudut pandang orang ketiga.",
@@ -23,29 +23,7 @@
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Bacalah teks berikut!<br><br><blockquote>Kapur baru atau kamper adalah zat padat berupa lilin berwarna putih atau transparan dengan aroma yang khas dan kuat. Zat ini merupakan senyawa terpenoid yang ditemukan dalam kayu pohon kapur (Dryobalanops aromatica). Kamper juga dapat dibuat secara sintetis dari minyak terpentin.</blockquote><br>Berdasarkan struktur teks LHO, paragraf tersebut dikategorikan sebagai...",
-      "opsi": [
-        "penutup / simpulan",
-        "deskripsi bagian",
-        "deskripsi manfaat",
-        "rekomendasi penulis",
-        "pernyataan umum"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Perhatikan teks berikut!<br><br><blockquote>Sungai Citarum yang melintasi wilayah Ciparay mengalami pendangkalan akibat akumulasi sampah domestik dan sedimentasi lumpur. Kondisi ini memicu luapan air saat curah hujan tinggi.</blockquote><br>Makna kata 'akumulasi' dalam konteks laporan hasil observasi di atas adalah...",
-      "opsi": [
-        "penguraian bahan-bahan organik",
-        "pengumpulan atau penumpukan yang bertambah secara bertahap",
-        "penyebaran secara merata",
-        "pembersihan secara berkala",
-        "pergerakan arus air yang deras"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Berikut adalah petikan laporan LHO:<br><br>(1) Sepeda motor listrik menggunakan baterai sebagai sumber energi utama.<br>(2) Baterai ini menyuplai arus listrik ke motor penggerak untuk diubah menjadi energi mekanik.<br>(3) Penggunaan motor listrik sangat ramah lingkungan karena tidak menghasilkan emisi gas buang.<br>(4) Komponen utama baterai umumnya berbasis lithium-ion.<br><br>Kalimat yang berisi deskripsi manfaat dari objek yang diobservasi ditunjukkan oleh nomor...",
+      "pertanyaan": "Berikut adalah petikan laporan LHO:<br><br><blockquote>(1) Sepeda motor listrik menggunakan baterai sebagai sumber energi utama. (2) Baterai ini menyuplai arus listrik ke motor penggerak untuk diubah menjadi energi mekanik. (3) Penggunaan motor listrik sangat ramah lingkungan karena tidak menghasilkan emisi gas buang. (4) Komponen utama baterai umumnya berbasis lithium-ion.</blockquote><br>Kalimat yang berisi deskripsi manfaat dari objek yang diobservasi ditunjukkan oleh nomor...",
       "opsi": [
         "(3)",
         "(1) dan (4)",
@@ -56,62 +34,7 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Seorang penulis merumuskan judul LHO:<br><br><i>'Laporan Hasil Pengamatan Tentang Masalah Sampah Plastik Yang Sangat Menumpuk Sekali Di Area Sekolah.'</i><br><br>Revisi judul di atas agar menjadi efektif, lugas, dan bernuansa ilmiah adalah...",
-      "opsi": [
-        "Laporan Observasi Sampah Plastik di Lingkungan Sekolah",
-        "Observasi Masalah Penumpukan Sampah-Sampah Plastik Sekolah",
-        "Laporan Observasi Mengenai Akumulasi Sampah Plastik Sekali",
-        "Pengamatan Sampah Plastik Yang Sangat Menumpuk Di Sekolah",
-        "Laporan Pengamatan Terhadap Keberadaan Sampah Plastik Yang Banyak"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Bacalah teks berikut!<br><br><blockquote>'Lalat limbah (Psychodidae) sering ditemukan di area basah seperti saluran pembuangan air. Serangga ini memiliki tubuh berukuran kecil dan tertutup bulu halus sehingga menyerupai nyamuk mini. Lalat ini memakan bahan organik membusuk dan pembentuk lapisan lendir di dalam pipa.'</blockquote><br>Fungsi utama paragraf di atas dalam sebuah laporan LHO adalah...",
-      "opsi": [
-        "memberikan opini subjektif peneliti mengenai kebersihan saluran air.",
-        "menjelaskan ciri fisik dan kebiasaan hidup objek observasi secara objektif.",
-        "membuktikan bahwa lalat limbah adalah penyebab utama penyakit menular.",
-        "menyajikan tahapan eksperimen daur hidup lalat limbah.",
-        "mengajak pembaca untuk membasmi lalat limbah hingga tuntas."
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Siswa SMK Jurusan Akuntansi mengamati proses transaksi kasir di minimarket dan mencatat:<br><br><i>'Kasir memasukkan kode barang -> Komputer memproses harga -> Struk tercetak -> Pembeli membayar.'</i><br><br>Jika informasi pengamatan di atas diubah menjadi paragraf deskripsi bagian teks LHO yang runtut, bentuk paragraf yang paling tepat adalah...",
-      "opsi": [
-        "Kasir mengetik kode lalu harga muncul. Nanti struk keluar dan uang diserahkan oleh pembeli yang mengantre.",
-        "Proses transaksi diawali dengan pemindaian kode barang oleh kasir. Sistem komputer kemudian memproses data harga secara otomatis. Selanjutnya, sistem mencetak struk belanja sebelum pembeli melakukan pembayaran sesuai dengan nominal yang tertera.",
-        "Struk dicetak untuk pembeli membayar, komputer memproses harganya setelah kasir memasukkan kodenya di awal.",
-        "Pembeli membayar barang setelah struk keluar dari mesin printer yang diproses oleh komputer kasir saat mengetik kode barang.",
-        "Mengapa kasir memasukkan kode? Karena komputer harus memproses harga agar struk tercetak lalu pembeli membayar."
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Manakah di antara kalimat berikut yang tergolong ke dalam kalimat definitif?",
-      "opsi": [
-        "Mesin 4-tak adalah mesin pembakaran dalam yang menyelesaikan empat langkah piston dalam satu siklus kerja.",
-        "Mesin 4-tak sangat efisien dan banyak digunakan pada kendaraan modern saat ini.",
-        "Perawatan mesin 4-tak dilakukan dengan mengganti oli secara berkala.",
-        "Di dalam mesin 4-tak terdapat komponen seperti katup isap dan katup buang.",
-        "Jika mesin 4-tak rusak, suara mesin akan terdengar kasar."
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perhatikan teks LHO berikut!<br><br><blockquote>'Hutan mangrove memiliki fungsi ekologis dan ekonomis. Fungsi ekologisnya antara lain sebagai penahan abrasi pantai dan tempat berkembang biak biota laut. Sementara itu, fungsi ekonomisnya meliputi penyedia kayu dan sarana ekowisata.'</blockquote><br>Jika bagian teks tersebut diubah ke dalam bentuk diagram pohon, maka cabang utama di bawah 'Hutan Mangrove' adalah...",
-      "opsi": [
-        "penahan abrasi dan sarana ekowisata",
-        "biota laut dan penyedia kayu",
-        "fungsi ekologis dan fungsi ekonomis",
-        "pantai dan laut",
-        "abrasi dan ekowisata"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Dalam penulisan LHO, peneliti dilarang memasukkan 'prasangka' atau 'keberpihakan'.<br><br>Manakah dari frasa berikut yang menandakan adanya prasangka subjektif?",
+      "pertanyaan": "Dalam penulisan LHO, peneliti dilarang memasukkan 'prasangka' atau 'keberpihakan'.<br>Manakah dari frasa berikut yang menandakan adanya prasangka subjektif?",
       "opsi": [
         "Reaksi kimia menghasilkan gelembung gas dan kenaikan suhu sebesar 3°C.",
         "Berdasarkan pengukuran dengan jangka sorong, diameter poros adalah 12,5 mm.",
@@ -120,17 +43,6 @@
         "Sayangnya, bentuk daun tanaman ini tampak buruk dan tidak menarik sama sekali."
       ],
       "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Bacalah paragraf rumpang berikut!<br><br><blockquote>Tumbuhan kantong semar (Nepenthes) merupakan tanaman karnivora. Tanaman ini [...] serangga dengan memanfaatkan kantong yang berisi cairan pencerna. Mangsa yang masuk akan tergelincir [...] dinding dalam kantong yang licin.</blockquote><br>Kata yang tepat untuk mengisi bagian rumpang tersebut adalah...",
-      "opsi": [
-        "memerangkap, menyusuri",
-        "memerangkap, melintasi",
-        "menjebak, melapisi",
-        "ditangkap, melalui",
-        "menjebak, melintasi"
-      ],
-      "jawaban": "A"
     },
     {
       "pertanyaan": "Manakah di antara opsi berikut yang merupakan kalimat deskripsi bagian yang paling detail dan terukur?",
@@ -144,35 +56,13 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Bacalah kalimat berikut!<br><br><i>'Mesin las listrik memanfaatkan energi listrik untuk menghasilkan panas yang [...] logam baja hingga menyatu.'</i><br><br>Kata yang tepat untuk mengisi titik-titik tersebut adalah...",
-      "opsi": [
-        "melelehkan",
-        "melebarkan",
-        "melunakkan",
-        "membakar",
-        "menghancurkan"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perhatikan fungsi-fungsi berikut!<br><br>(1) Sebagai sumber informasi terpercaya berbasis fakta.<br>(2) Sebagai sarana membujuk masyarakat membeli suatu produk.<br>(3) Sebagai dokumen pertanggungjawaban atas suatu tugas pengamatan.<br>(4) Sebagai media menyalurkan imajinasi dan cerita fiksi ilmiah.<br>(5) Sebagai dasar penyusunan kebijakan atau pemecahan masalah.<br><br>Fungsi utama dari teks laporan hasil observasi ditunjukkan oleh nomor...",
+      "pertanyaan": "Perhatikan fungsi-fungsi berikut!<br><br><blockquote>(1) Sebagai sumber informasi terpercaya berbasis fakta. (2) Sebagai sarana membujuk masyarakat membeli suatu produk. (3) Sebagai dokumen pertanggungjawaban atas suatu tugas pengamatan. (4) Sebagai media menyalurkan imajinasi dan cerita fiksi ilmiah. (5) Sebagai dasar penyusunan kebijakan atau pemecahan masalah.</blockquote><br>Fungsi utama dari teks laporan hasil observasi ditunjukkan oleh nomor...",
       "opsi": [
         "(1), (2), dan (3)",
         "(2), (4), dan (5)",
         "(3), (4), dan (5)",
         "(1), (3), dan (5)",
         "(1), (4), dan (5)"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Seorang penulis merumuskan bagian penutup LHO sebagai berikut:<br><br><i>'Demikianlah laporan ini dibuat. Semoga laporan tentang limbah sekolah ini ada gunanya bagi kita semua dan mohon maaf bila ada kata yang salah.'</i><br><br>Mengapa bagian penutup tersebut dianggap tidak sesuai dengan kaidah Teks LHO dan bagaimana perbaikannya?",
-      "opsi": [
-        "tidak sesuai karena kurang panjang; seharusnya ditambahkan ucapan terima kasih kepada kepala sekolah.",
-        "sudah sesuai karena mengandung rasa rendah hati dari seorang peneliti.",
-        "tidak sesuai karena tidak memuat daftar harga limbah yang diobservasi.",
-        "tidak sesuai karena menggunakan bahasa pidato lisan; seharusnya diganti dengan simpulan umum hasil observasi atau deskripsi manfaat objek secara faktual.",
-        "sudah sesuai asalkan kata 'guna' diganti dengan kata 'manfaat'."
       ],
       "jawaban": "D"
     },
@@ -205,7 +95,7 @@
         "rancangan solusi yang belum diuji coba",
         "kritik terhadap objek yang diamati",
         "pendapat atau opini pribadi penulis",
-        "hanya berdasarkan sudut pandang pribadi"
+        "hanya berdasarkan sudut panda pribadi"
       ],
       "jawaban": "A"
     },
@@ -221,174 +111,242 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Berikut yang merupakan karakteristik teks laporan hasil observasi adalah…",
+      "pertanyaan": "Bacalah teks anekdot berikut untuk menjawab nomor 11-20!<br><br><blockquote><b>Kursi yang Terlalu Nyaman</b><br><br>Suatu siang di ruang tunggu sebuah kantor pemerintahan, dua orang sahabat lama, Budi dan Anton, tidak sengaja bertemu. Keduanya duduk bersebelahan sambil menunggu nomor antrean dipanggil untuk mengurus perpanjangan dokumen.<br><br>\"Ton, coba perhatikan kursi di ruang pelayanan sebelah sana,\" bisik Budi sambil menunjuk ke arah loket yang petugasnya sedang tidak ada di tempat.<br><br>\"Memangnya kenapa dengan kursinya, Bud? Kelihatannya empuk dan bagus,\" jawab Anton polos.<br><br>\"Justru itu masalahnya,\" sahut Budi dengan wajah serius namun nada bercanda. \"Kursi itu dibuat terlalu nyaman oleh negara. Sekali orang duduk di sana, dia bakal lupa caranya berdiri untuk melayani rakyat, apalagi lupa jalan pulang saat jam istirahat sudah selesai.\"<br><br>Anton terkekeh pelan mendengar ucapan sahabatnya itu. \"Ah, kamu bisa saja. Mungkin petugasnya sedang ada rapat penting di ruang belakang.\"<br><br>\"Iya, rapat yang sangat penting,\" balas Budi sambil melirik jam dinding yang sudah menunjukkan pukul 13.45 WIB. \"Saking pentingnya rapat tersebut, sampai-sampai papan tulisan 'Istirahat Pukul 12.00 – 13.00 WIB' di meja itu ikut tertidur dan lupa bangun.\"<br><br>Tidak lama kemudian, seorang petugas keluar dari ruang belakang sambil memegang segelas kopi hangat dan berjalan santai menuju kursi tersebut. Budi dan Anton hanya bisa saling pandang lalu tersenyum kecut melihat pemandangan itu.</blockquote><br>Masalah utama yang dikritik dalam teks anekdot tersebut adalah ...",
       "opsi": [
-        "menggunakan bahasa bermakna kias",
-        "disusun berdasarkan imajinasi penulis",
-        "bersifat objektif dan spesifik",
-        "sebagian besar berisi opini",
-        "bersifat subjektif"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Di bawah ini yang bukan bagian struktur teks laporan hasil observasi adalah…",
-      "opsi": [
-        "pernyataan umum",
-        "deskripsi bagian",
-        "deskripsi manfaat",
-        "deskripsi hasil",
-        "simpulan"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Teks yang berisi informasi atau penjabaran umum mengenai suatu objek yang didapatkan berdasarkan penelitian atau pengamatan merupakan pengertian dari teks…",
-      "opsi": [
-        "teks deskripsi",
-        "teks narasi",
-        "teks eksposisi",
-        "teks laporan hasil observasi",
-        "teks laporan pertanggung jawaban"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Bacalah teks berikut!<br><br><blockquote>Macan tutul adalah salah satu hewan <b>karnivora</b> yang mirip kucing raksasa. Macan tutul terbagi menjadi lima, yaitu macan tutul jawa, macan tutul afrika, macan tutul arab, macan tutul amur dan macan tutul persia.</blockquote><br>Arti istilah teknis yang tercetak tebal dalam teks tersebut adalah..",
-      "opsi": [
-        "hewan pemakan segala",
-        "hewan pemakan daging",
-        "hewan pemakan rumput",
-        "hewan pemakan biji-bijian",
-        "hewan pemakan tumbuhan"
+        "Kualitas fasilitas kursi di ruang tunggu kantor pemerintahan yang kurang memadai.",
+        "Ketidakdisiplinan oknum petugas pelayanan publik terhadap jam istirahat kerja.",
+        "Lamanya proses pembuatan dan perpanjangan dokumen kependudukan.",
+        "Kurangnya jumlah petugas yang berjaga di loket pelayanan masyarakat.",
+        "Kebiasaan masyarakat yang sering mengeluh saat mengantre di kantor pemerintahan."
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Teks disebut juga......",
+      "pertanyaan": "Bagian abstraksi pada teks anekdot di atas ditunjukkan pada paragraf ...",
       "opsi": [
-        "huruf",
-        "aksara",
-        "alfabet",
-        "tulisan",
-        "kata"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Huruf terbagi menjadi.....",
-      "opsi": [
-        "konsonan",
-        "vokal",
-        "vokal dan angka",
-        "vokal dan konsonan",
-        "konsonan dan tanda baca"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Polisi kehutanan Indonesia adalah profesi yang bertugas melindungi dan mengamankan hutan, serta mengawasi peredaran hasil hutan.<br><br>Berapakah jumlah seluruh huruf vokal pada teks di atas...",
-      "opsi": [
-        "37",
-        "57",
-        "47",
-        "50",
-        "38"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Polisi hutan bukan bagian dari Kepolisian Negara Republik Indonesia, melainkan berada di bawah naungan Kementerian Lingkungan Hidup dan Kehutanan atau instansi daerah dan BUMN (perhutani).<br><br>Berapakah jumlah seluruh huruf konsonan pada teks di atas...",
-      "opsi": [
-        "89",
-        "52",
-        "67",
-        "78",
-        "45"
+        "Pertama",
+        "Kedua",
+        "Ketiga",
+        "Kelima",
+        "Ketujuh"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Kumpulan dari beberapa kalimat disebut dengan.....",
+      "pertanyaan": "Kalimat manakah yang menunjukkan bagian krisis (puncak masalah/sindiran) dalam teks tersebut?",
       "opsi": [
-        "huruf",
-        "kalimat",
-        "paragraf",
-        "tulisan",
-        "aksara"
+        "Suatu siang di ruang tunggu sebuah kantor pemerintahan, dua orang sahabat lama tidak sengaja bertemu.",
+        "\"Memangnya kenapa dengan kursinya, Bud? Kelihatannya empuk dan bagus,\" jawab Anton polos.",
+        "\"Kursi itu dibuat terlalu nyaman oleh negara. Sekali orang duduk di sana, dia bakal lupa caranya berdiri untuk melayani rakyat...\"",
+        "Anton terkekeh pelan mendengar ucapan sahabatnya itu.",
+        "Tidak lama kemudian, seorang petugas keluar dari ruang belakang sambil memegang segelas kopi hangat."
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Pernyataan umum dalam struktur LHO disebut juga...",
+      "pertanyaan": "Makna tersirat dari ungkapan \"kursi itu dibuat terlalu nyaman oleh negara\" yang diucapkan oleh Budi adalah ...",
       "opsi": [
-        "klarifikasi",
-        "klasivikasi",
-        "klasifikasi",
-        "klaritas",
-        "klasemen"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perhatikan kalimat-kalimat berikut!<br><br>1) Kucing bakau memiliki selaput di antara jarinya untuk membantu berenang.<br>2) Taman sekolah ini tampak sangat asri dan menenangkan hati siapa saja.<br>3) Kadar oksigen terlarut dalam kolam pengolahan limbah diukur menggunakan DO meter.<br>4) Saya menduga limbah oli ini sengaja dibuang oleh pihak yang tidak bertanggung jawab.<br><br>Kalimat yang tergolong ke dalam kalimat deskripsi faktual laporan hasil observasi ditunjukkan oleh angka...",
-      "opsi": [
-        "1 dan 2",
-        "1 dan 3",
-        "3 dan 4",
-        "4 dan 2",
-        "2 dan 1"
+        "Pemerintah menghabiskan terlalu banyak anggaran untuk membeli perabotan kantor.",
+        "Jabatan atau posisi empuk sering membuat seseorang lalai terhadap tanggung jawabnya.",
+        "Kursi di kantor pemerintahan memiliki desain ergonomis yang membuat penggunanya mengantuk.",
+        "Petugas pelayanan publik membutuhkan kursi yang lebih sederhana agar tetap terjaga.",
+        "Fasilitas kantor pemerintah jauh lebih mewah dibandingkan fasilitas kantor swasta."
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Seorang peserta didik mengamati komponen transmisi matik dan menuliskan kata-kata berikut:<br><br>(1) Otomatis, (2) Hidrolik, (3) Gesekan, (4) Analisa, (5) Kwalitas<br><br>Kata yang penulisan ejaannya tidak baku menurut KBBI VI/EYD terbaru adalah...",
+      "pertanyaan": "Majas yang digunakan dalam kalimat \"Saking pentingnya rapat tersebut, sampai-sampai papan tulisan 'Istirahat Pukul 12.00 – 13.00 WIB' di meja itu ikut tertidur dan lupa bangun\" adalah ...",
       "opsi": [
-        "4 dan 5",
-        "1 dan 2",
-        "1 dan 5",
-        "3 dan 4",
-        "2 dan 3"
+        "Hiperbola dan personifikasi",
+        "Metafora dan litotes",
+        "Eufemisme dan pleonasme",
+        "Simile dan paradoks",
+        "Metonimia dan sinekdoke"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Bacalah teks berikut!<br><br>(1) Router MikroTik yang terpasang pada laboratorium komputer SMK Itikurih Hibarna Ciparay merupakan perangkat keras jaringan yang berfungsi mengarahkan lalu lintas data antarjaringan.<br>(2) Perangkat ini dilengkapi sistem operasi RouterOS yang mendukung fitur routing, firewall, dan bandwidth management.<br>(3) Penggunaan MikroTik sangat bagus dan merupakan router terbaik di dunia karena dapat membuat koneksi internet di sekolah menjadi sangat cepat tanpa kendala.<br>(4) Hasil pengamatan menunjukkan bahwa suhu operasional perangkat berada pada kisaran 35°C–40°C dengan penggunaan CPU rata-rata 15% pada beban kerja normal.<br><br>Kalimat yang melanggar prinsip keobjektifan Teks LHO pada teks di atas ditunjukkan oleh nomor...",
+      "pertanyaan": "Bagian reaksi dalam struktur teks anekdot di atas terdapat pada perilaku tokoh ...",
       "opsi": [
-        "(1)",
-        "(2)",
-        "(3)",
-        "(4)",
-        "(1) dan (4)"
+        "Budi yang menunjuk ke arah loket kosong.",
+        "Anton yang menanyakan alasan Budi memperhatikan kursi.",
+        "Anton yang terkekeh pelan dan Budi yang melirik jam dinding.",
+        "Petugas yang berjalan santai membawa segelas kopi.",
+        "Budi dan Anton yang mengurus perpanjangan dokumen."
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Bacalah teks berikut!<br><br>(1) Mesin penghitung uang (money counter) pada Bank Mini Laboratorium AKL SMK Itikurih Hibarna Ciparay memiliki dimensi panjang 30 cm, lebar 24 cm, dan tinggi 18 cm.<br>(2) Perangkat ini dilengkapi sensor sinar ultraviolet (UV) dan magnetik (MG) untuk mendeteksi keaslian fisik uang kertas rupiah.<br>(3) Dalam pengujian kecepatan, mesin ini mampu menghitung 1.000 lembar uang kertas per menit dengan tingkat akurasi 99,9%.<br>(4) Mesin ini merupakan peralatan paling canggih yang membuat pekerjaan staf akuntansi terasa sangat menyenangkan.<br><br>Pernyataan yang tepat mengenai kaidah kebahasaan kalimat (1) dan (2) pada teks di atas adalah...",
+      "pertanyaan": "Tujuan utama penulis menyajikan cerita anekdot tersebut adalah ...",
       "opsi": [
-        "Kalimat (1) merupakan kalimat definisi, sedangkan kalimat (2) adalah kalimat deskripsi.",
-        "Kalimat (1) merupakan kalimat deskripsi fisik (ukuran), sedangkan kalimat (2) adalah kalimat deskripsi fungsi fitur.",
-        "Kedua kalimat tersebut tergolong sebagai kalimat definisi.",
-        "Kalimat (1) merupakan opini pengamat, sedangkan kalimat (2) adalah kalimat komparasi.",
-        "Kedua kalimat tersebut tergolong sebagai klaim subjektif."
+        "Menghibur pembaca dengan kisah persahabatan Budi dan Anton yang harmonis.",
+        "Menginformasikan jadwal jam istirahat resmi di kantor pelayanan pemerintahan.",
+        "Menyindir kinerja oknum pelayan publik secara halus melalui humor agar lebih disiplin.",
+        "Mengajak masyarakat untuk memaklumi keterlambatan petugas setelah jam istirahat.",
+        "Menceritakan pengalaman pribadi penulis saat mengurus dokumen di kantor pemerintahan."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Kalimat berikut yang merupakan kalimat retoris atau sindiran langsung dalam teks tersebut adalah ...",
+      "opsi": [
+        "\"Ton, coba perhatikan kursi di ruang pelayanan sebelah sana.\"",
+        "\"Memangnya kenapa dengan kursinya, Bud\"",
+        "\"Mungkin petugasnya sedang ada rapat penting di ruang belakang.\"",
+        "\"Sekali orang duduk di sana, dia bakal lupa caranya berdiri untuk melayani rakyat.\"",
+        "\"Keduanya duduk bersebelahan sambil menunggu nomor antrean dipanggil.\""
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Bagian koda (penutup cerita) pada teks anekdot tersebut ditandai dengan peristiwa ...",
+      "opsi": [
+        "Budi menjelaskan alasan mengapa kursi di loket sebelah terlihat sangat nyaman.",
+        "Anton tertawa mendengar sindiran Budi mengenai jadwal istirahat petugas.",
+        "Petugas kembali ke meja kerja pukul 13.45 WIB sambil membawa kopi dan disambut senyum kecut Budi dan Anton.",
+        "Budi dan Anton mengambil nomor antrean untuk mengurus perpanjangan dokumen.",
+        "Papan tulisan jam istirahat diletakkan di atas meja loket pelayanan."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Konjungsi (kata penghubung) yang menyatakan hubungan waktu pada paragraf terakhir teks anekdot tersebut adalah ...",
+      "opsi": [
+        "sambil",
+        "lalu",
+        "tidak lama kemudian",
+        "dan",
+        "untuk"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Bacalah teks hikayatt berikut untuk menjawab nomor 21-30!<br><br><blockquote><b>Hikayat Cermin Kejujuran Raja Indera</b><br><br>Syahdan, pada zaman dahulu kala, tersebutlah sebuah negeri yang aman lagi makmur bernama Negeri Inderapura. Negeri itu diperintah oleh seorang raja yang arif lagi bijaksana, bernama Raja Indera Syah. Adapun baginda memiliki seorang putra mahkota bernama Tengku Alam yang elok parasnya, namun kurang dalam menimbang rasa dan kejujuran.<br><br>Hatta, pada suatu hari, Raja Indera Syah berkehendak menguji segenap hulubalang dan putranya sendiri untuk menentukan siapa yang layak memegang tampuk pemerintahan kelak. Maka bertitahlah baginda di hadapan balairung seri, \"Wahai sekalian menteri, hulubalang, dan anakandaku Tengku Alam. Beta hendak bertolak ke negeri seberang selama tiga purnama. Selama ketiadaan beta, hendaklah kalian menjaga negeri ini serta merawat sebiji benih bunga melur sakti ini hingga berbunga.\"<br><br>Setelah baginda berangkat, berlomba-lombalah para pembesar istana dan Tengku Alam menanam benih tersebut di dalam pasu emas yang bertatahkan permata. Mereka menyiraminya dengan air mawar dan memberinya baja terbaik setiap pagi dan petang. Namun, genap dua purnama berlalu, benih milik Tengku Alam dan para pembesar tiada jua tumbuh, jangankan berbunga, bertunas pun tidak.<br><br>Maka timbullah rasa malu di hati Tengku Alam. Dengan diam-diam, ditukarnya benih dari baginda raja itu dengan benih melur biasa dari taman sari istana. Dalam waktu sebulan, tumbuhlah pohon melur itu dengan subur lagi lebat bunganya. Demikian pula halnya dengan para menteri yang takut dimurkai baginda. Hanya seorang pemuda miskin penjaga taman bernama Si Bujang yang tetap merawat pasu tanah liat miliknya meski tiada sehelai daun pun yang tumbuh.<br><br>Alkisah, tibalah hari ketika Raja Indera Syah kembali ke istana. Semua pembesar dan Tengku Alam menghadap dengan penuh bangga membawa pasu berisi bunga melur yang indah semerbak. Namun, tatkala baginda melihat Si Bujang yang menunduk malu dengan pasu kosong tanpa tanaman, tersenyumlah baginda dengan penuh sukacita.<br><br>\"Wahai sekalian rakyat dan anakandaku,\" titah Raja Indera Syah dengan suara lantang. \"Ketahuilah olehmu, sebelum beta berangkat, seluruh benih melur itu telah beta rebus terlebih dahulu sehingga mustahil ia akan tumbuh! Maka, hanya Si Bujanglah yang memelihara kejujuran di atas segalanya.\"<br><br>Mendengar titah baginda, tertunduk malulah Tengku Alam dan segenap menteri istana. Sejak hari itu, Tengku Alam insaf akan kesalahannya dan belajar bahwa mahkota seorang pemimpin bukanlah pada kemegahan rupa, melainkan pada keteguhan hati menjaga kebenaran.</blockquote><br>Amanat utama yang terkandung dalam penggalan hikayat di atas adalah ...",
+      "opsi": [
+        "Seorang raja harus memiliki kesaktian untuk menguji kesetiaan rakyatnya.",
+        "Kejujuran merupakan sifat mulia yang lebih berharga daripada kemegahan dan jabatan.",
+        "Rakyat jelata memiliki hak yang sama untuk menjadi raja menggantikan putra mahkota.",
+        "Kegagalan dalam merawat tanaman adalah aib besar bagi keluarga kerajaan.",
+        "Kebijaksanaan seorang pemimpin diukur dari kemampuannya menghukum orang yang bersalah."
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Bacalah teks berikut!<br><br>(1) Lapangan olahraga SMK Itikurih Hibarna Ciparay berukuran 30 × 15 meter dengan permukaan semen yang dilapisi cat khusus lapang.<br>(2) Lapangan ini memiliki garis pembatas berwarna putih tebal yang membagi area permainan basket dan voli.<br>(3) Pada sisi utara dan selatan lapangan, terdapat tiang besi portabel yang difungsikan untuk memasang jaring atau ring.<br>(4) Karena lapangannya sangat bagus dan indah, seluruh siswa pasti merasa sangat bangga ketika berolahraga di sini.<br><br>Kalimat (4) pada teks di atas tidak layak dimasukkan ke dalam Teks LHO karena...",
+      "pertanyaan": "Karakteristik kebahasaan hikayat yang tampak dominan pada awal paragraf teks di atas adalah penggunaan kata arkais berupa ...",
       "opsi": [
-        "Tidak menyantumkan jadwal pelajaran penjas.",
-        "Mengandung ungkapan perasaan dan klaim emosional subjektif (\"sangat bagus\", \"sangat bangga\").",
-        "Menggunakan istilah olahraga yang membingungkan.",
-        "Berada di bagian akhir paragraf.",
-        "Menggunakan perkenalan di awal kalimat."
+        "Syahdan, hatta, alkisah",
+        "Baginda, titah, balairung",
+        "Elok, arif, bijaksana",
+        "Purnama, baja, pasu",
+        "Mahkota, tampuk, negeri"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Latar tempat terjadinya peristiwa saat Raja Indera Syah memberikan titah ujian kepada para pembesar dan putranya adalah ...",
+      "opsi": [
+        "Taman sari istana",
+        "Negeri seberang",
+        "Balairung seri",
+        "Pondok Si Bujang",
+        "Gerbang Negeri Inderapura"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Mengapa Tengku Alam dan para menteri menukar benih pemberian Raja Indera Syah dengan benih lain?",
+      "opsi": [
+        "Karena benih pemberian raja dicuri oleh penjaga taman istana.",
+        "Karena mereka ingin menunjukkan kekayaan pasu emas mereka kepada raja.",
+        "Karena mereka merasa malu dan takut dimurkai jika benih tersebut tidak berbunga.",
+        "Karena tanah di taman sari istana lebih subur dibandingkan tanah di dalam pasu.",
+        "Karena mereka tidak mengetahui cara merawat bunga melur sakti dengan benar."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Nilai moral yang ditunjukkan oleh tokoh Si Bujang dalam cerita hikayat tersebut adalah ...",
+      "opsi": [
+        "Kepatuhan buta terhadap perintah atasan tanpa mempertanyakan kebenarannya.",
+        "Keberanian menentang keputusan putra mahkota di hadapan rakyat banyak.",
+        "Ketulusan dan kejujuran dalam menjalankan amanah meskipun hasilnya tampak mengecewakan.",
+        "Kesabaran dalam menerima kemiskinan hidup sebagai penjaga taman istana.",
+        "Kerendahan hati saat dipuji oleh raja di depan seluruh pembesar negeri."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Watak tokoh Raja Indera Syah dalam hikayat tersebut tergambar melalui cara pengarang ...",
+      "opsi": [
+        "Melukiskan bentuk fisik dan pakaian kebesaran raja secara rinci.",
+        "Menceritakan pikiran-pikiran tersembunyi raja saat berada di negeri seberang.",
+        "Menyampaikan secara langsung melalui narasi serta tindakan raja menguji kejujuran.",
+        "Menggambarkan percakapan antara Si Bujang dan para menteri tentang raja.",
+        "Menjelaskan silsilah keturunan raja-raja Negeri Inderapura."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Ciri khas sastra Melayu klasik berupa istanasentris dalam teks hikayat di atas dibuktikan dengan ...",
+      "opsi": [
+        "Penggunaan bahasa Melayu kuno yang sulit dipahami pembaca masa kini.",
+        "Cerita yang berpusat pada kehidupan lingkungan istana, raja, putra mahkota, dan menteri.",
+        "Adanya unsur kemustahilan berupa benih bunga melur sakti yang direbus.",
+        "Tidak diketahuinya nama pengarang asli hikayat tersebut (anonim).",
+        "Penyampaian cerita secara lisan dari generasi ke generasi."
       ],
       "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Peristiwa yang menjadi titik balik (klimaks) terungkapnya kebenaran dalam hikayat tersebut adalah ketika ...",
+      "opsi": [
+        "Tengku Alam menukar benih raja dengan benih dari taman sari istana.",
+        "Si Bujang menyirami pasu tanah liat miliknya dengan sabar setiap hari.",
+        "Raja Indera Syah mengungkapkan bahwa seluruh benih telah direbus sebelum dibagikan.",
+        "Para menteri membawa pasu emas bertatahkan permata ke balairung seri.",
+        "Raja Indera Syah memutuskan pergi ke negeri seberang selama tiga purnama."
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Makna kata \"pasu\" pada kalimat \"menanam benih tersebut di dalam pasu emas yang bertatahkan permata\" adalah ...",
+      "opsi": [
+        "Kotak penyimpanan perhiasan",
+        "Pot bunga yang terbuat dari tanah atau logam",
+        "Kolam kecil di tengah taman",
+        "Kendi tempat menyimpan air mawar",
+        "Peti kayu berlapis emas murni"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Perubahan sikap tokoh Tengku Alam pada akhir cerita menunjukkan nilai edukasi (pendidikan) bahwa ...",
+      "opsi": [
+        "Kesalahan masa lalu tidak dapat diperbaiki jika sudah diketahui orang banyak.",
+        "Seseorang harus selalu menyembunyikan kekurangannya di hadapan orang tua.",
+        "Mengakui kesalahan dan mau belajar memperbaiki diri adalah tanda kedewasaan jiwa.",
+        "Kepemimpinan sejati hanya dapat dimiliki oleh rakyat biasa yang hidup sederhana.",
+        "Ujian dari seorang pemimpin selalu bertujuan untuk mempermalukan bawahannya."
+      ],
+      "jawaban": "C"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Perhatikan teks berikut!<br><br><img src='soal/img/X/indo/Picture1.jpg' width='350'><br><br><blockquote>Kura-kura merupakan hewan bersisik dan berkaki empat yang termasuk golongan reptil. Hewan ini memiliki ciri khusus dan mudah dikenali karena memiliki \"rumah\" atau batok (bony shell) yang keras dan kaku di bagian atas tubuhnya.<br><br>Dalam bahasa Indonesia, kita mengenal tiga kelompok hewan yang termasuk bangsa ini, yaitu penyu (sea turtles), labi-labi atau bulus (freshwater turtles), dan kura-kura (tortoises). Sementara dalam bahasa Inggris, bangsa kura-kura dibedakan menjadi kura-kura darat (land tortoises) dan kura-kura air tawar (freshwater tortoises atau terrapins).<br><br>Kura-kura hidup di berbagai tempat, mulai dari daerah gurun, padang rumput, hutan, rawa, sungai, hingga laut. Sebagian jenisnya hidup sepenuhnya akuatik, baik di air tawar maupun di lautan. Kura-kura ada yang bersifat pemakan tumbuhan (herbivora), pemakan daging (karnivora), atau campuran (omnivora). Kura-kura tidak memiliki gigi. Akan tetapi, pengerasan tulang di moncong kura-kura sanggup memotong apa saja yang menjadi makanannya.<br><br>Ukuran tubuh kura-kura bermacam-macam, ada yang kecil dan ada yang besar. Biasanya, hal tersebut dapat dilihat dari panjang karapasnya. Jenis kura-kura terbesar adalah penyu belimbing yang panjang karapasnya dapat mencapai 3 meter. Labi-labi terbesar adalah labi-labi moncong babi dengan panjang karapas sekitar 0,7 meter. Sementara itu, jenis kura-kura yang terkecil adalah kura-kura mini dari Afrika Selatan dengan panjang karapas tidak melebihi 8 sentimeter.<br><br>Kura-kura berkembang biak dengan cara bertelur (ovipar). Sekali bertelur, kura-kura darat bisa mengeluarkan beberapa telur. Beberapa jenis penyu bahkan bisa bertelur hingga lebih dari seratus butir. Biasanya, telur-telur tersebut diletakkan pada lubang pasir di tepi sungai atau laut untuk kemudian ditimbun dan dibiarkan menetas dengan bantuan panas matahari. Telur penyu akan menetas kurang lebih setelah dua bulan (50-70 hari) tersimpan di pasir.<br><br>Jenis kelamin anak kura-kura yang akan menetas salah satunya ditentukan oleh suhu pasir tempat telur-telur itu tersimpan. Pada kebanyakan jenis kura-kura, suhu di atas rata-rata kebiasaan akan menghasilkan hewan betina. Sebaliknya, suhu di bawah rata-rata cenderung menghasilkan hewan jantan.<br><br>Kura-kura memiliki sifat yang tenang dan santai, sehingga dapat memberikan rasa damai dan menenangkan untuk diamati, menjadikannya hewan peliharaan ideal bagi yang mencari ketenangan.</blockquote><br><br>1. Analisislah struktur teks laporan hasil observasi di atas!<br>2. Tuliskan kata teknis berdasarkan teks laporan hasil observasi di atas!<br>3. Tuliskan kata definitif yang terdapat pada teks laporan hasil observasi di atas!<br>4. Tuliskan kalimat fakta yang terdapat pada teks laporan hasil observasi di atas!<br>5. Lengkapi sesuai urutan nomor penulisan teks/tulisan yang tepat!<br><br><img src='soal/img/X/indo/Picture2.png' width='300'>"
+      "pertanyaan": "Sebutkan struktur teks laporan hasil observasi dengan tepat!"
+    },
+    {
+      "pertanyaan": "Sebutkan struktur teks anekdot dengan tepat!"
+    },
+    {
+      "pertanyaan": "Apa kritik yang dapat kalian simpulkan dari gambar anekdot berikut?<br><br><img src='soal/img/X/indo/Picture1.jpg' width='500'>"
+    },
+    {
+      "pertanyaan": "Sebutkan unsur intrinsik dan unsur ekstrinsik hikayat!"
+    },
+    {
+      "pertanyaan": "Buatlah masing-masing 1 kalimat yang di dalamnya terdapat:<ol type='a'><li>Majas hiperbola</li><li>Majas Personifikasi</li><li>Majas Metafora</li><li>Majas Antonomasia</li><li>Majas Simile</li></ol>"
     }
   ]
 }
+```[cite: 15]
