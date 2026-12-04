@@ -1,29 +1,7 @@
 {
   "pilihan_ganda": [
     {
-      "pertanyaan": "Ilmu yang mempelajari hubungan antara makhluk hidup dengan lingkungannya disebut....",
-      "opsi": [
-        "Biologi",
-        "Ekologi",
-        "Genetika",
-        "Anatomi",
-        "Geologi"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Tumbuhan memerlukan unsur hara dan air agar dapat melakukan proses fotosintesis. Komponen abiotik yang dibutuhkan untuk proses tersebut adalah....",
-      "opsi": [
-        "Cahaya matahari",
-        "Kelembapan",
-        "Udara",
-        "Tanah",
-        "Iklim"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Perhatikan gambar di bawah ini!<br><br><img src='soal/img/X/pipas/Picture1.jpg' width='300'><br><br>Komponen biotik pada ekosistem akuarium adalah ....",
+      "pertanyaan": "Perhatikan gambar di bawah ini!<br><br><img src='soal/img/X/pipas/Picture1.jpg' width='300'><br><br>Klasifikasikan komponen yang termasuk biotik pada ekosistem akuarium yaitu....",
       "opsi": [
         "Tumbuhan, air dan pasir",
         "Ikan, tumbuhan dan cacing",
@@ -34,238 +12,62 @@
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Faktor yang memengaruhi ketersediaan air di bumi yang berhubungan dengan kadar garam pada sumber mata air disebut....",
-      "opsi": [
-        "Curah hujan",
-        "Arus air",
-        "Transpirasi",
-        "Evaporasi",
-        "Salinitas"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Makhluk hidup di bawah ini yang termasuk ke dalam produsen yang merujuk kepada organisme yang memiliki sifat autotrof atau dapat membuat zat makanan sendiri yaitu....",
-      "opsi": [
-        "Manusia",
-        "Hewan",
-        "Tumbuhan",
-        "Bakteri",
-        "Detrivor"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Kelompok berikut yang semuanya termasuk komponen biotik adalah...",
-      "opsi": [
-        "Tanah, air, udara",
-        "Padi, tikus, ular, alga",
-        "Batu, mineral, garam",
-        "Pupuk, pestisida, plastik",
-        "Suhu, kelembapan, Cahaya"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Kelompok organisme yang makanannya berasal dari tumbuhan dan hewan disebut...",
-      "opsi": [
-        "Autotrof",
-        "Herbivora",
-        "Karnivora",
-        "Omnivora",
-        "Detritivora"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Perhatikan gambar di bawah ini!<br><br><img src='soal/img/X/pipas/Picture2.jpg' width='300'><br><br>Berdasarkan rantai makanan di atas, yang termasuk ke dalam dekomposer atau pengurai adalah…",
-      "opsi": [
-        "Rumput",
-        "Belalang",
-        "Jamur",
-        "Katak",
-        "Ular"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Hiu dan ikan remora. Ikan remora menempel di tubuh hiu untuk sisa makanan, hiu tidak diuntungkan dan tidak dirugikan. Ini adalah...",
-      "opsi": [
-        "Predasi",
-        "Mutualisme",
-        "Parasitisme",
-        "Amensalisme",
-        "Komensalisme"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Urutan tingkatan organisasi kehidupan dari yang terkecil yang benar adalah....",
+      "pertanyaan": "Tingkatan organisasi kehidupan dari urutan terkecil yang benar adalah....",
       "opsi": [
         "Populasi–Individu–Ekosistem–Komunitas",
         "Komunitas–Ekosistem–Populasi–Individu",
         "Individu–Populasi–Komunitas–Ekosistem",
-        "Individu–Komunitas–Populasi–Ekosistem",
-        "Populasi–Ekosistem–Komunitas–Individu"
+        "Populasi–Ekosistem–Komunitas–Individu",
+        "Individu–Komunitas–Populasi–Ekosistem"
       ],
       "jawaban": "C"
     },
     {
-      "pertanyaan": "Dua ekor jantan rusa bertarung memperebutkan betina. Interaksi ini disebut...",
+      "pertanyaan": "Pemakan sisa makhluk hidup yang sudah mati merupakan pengertian dari....",
+      "opsi": [
+        "Detrivor",
+        "Pengurai",
+        "Produsen",
+        "Konsumen",
+        "Dekomposer"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Seekor elang memangsa ular, merupakan contoh interaksi....",
       "opsi": [
         "Netral",
-        "Kompetisi",
-        "Parasitisme",
         "Predasi",
+        "Simbiosis",
+        "Parasitisme",
         "Mutualisme"
       ],
       "jawaban": "B"
     },
     {
-      "pertanyaan": "Perhatikan rantai makanan di bawah ini!<br><br><img src='soal/img/X/pipas/Picture3.jpg' width='300'><br><br>Jika petani membasmi ular, maka yang paling mungkin terjadi adalah...",
+      "pertanyaan": "Perhatikan rantai makanan di bawah ini!<br><br><img src='soal/img/X/pipas/Picture2.jpg' width='350'><br><br>Jika petani membasmi ular, maka yang paling mungkin terjadi adalah....",
       "opsi": [
+        "Tidak ada perubahan pada ekosistem",
+        "Populasi padi dan tikus sama-sama meningkat",
         "Populasi padi meningkat, populasi elang meningkat",
         "Populasi elang meningkat, populasi tikus menurun",
-        "Populasi padi dan tikus sama-sama meningkat",
-        "Populasi tikus meningkat, populasi padi menurun",
-        "Tidak ada perubahan pada ekosistem"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Interaksi antara anggrek yang menempel di pohon mangga tanpa merugikan inangnya disebut...",
-      "opsi": [
-        "Predasi",
-        "Parasitisme",
-        "Mutualisme",
-        "Amensalisme",
-        "Komensalisme"
+        "Populasi tikus meningkat, populasi padi menurun"
       ],
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Pada daur air, proses perubahan air laut menjadi uap air karena panas matahari disebut...",
+      "pertanyaan": "Seorang siswa membakar kertas hingga menjadi abu. Setelah dibakar, kertas tidak dapat kembali menjadi kertas seperti semula.Hal ini membuktikan bahwa pembakaran kertas termasuk....",
       "opsi": [
-        "Kondensasi",
-        "Presipitasi",
-        "Transpirasi",
-        "Evaporasi",
-        "Infiltrasi"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Upaya yang paling tepat untuk menjaga keseimbangan daur biogeokimia di lingkungan adalah...",
-      "opsi": [
-        "Menggunakan pupuk 3x lipat dosis",
-        "Membuang limbah langsung ke sungai",
-        "Menebang pohon untuk perluasan lahan",
-        "Menggunakan pestisida kimia terus menerus",
-        "Reboisasi, pengolahan limbah, dan pertanian berkelanjutan"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Pencemaran yang disebabkan oleh masuknya zat kimia berbahaya ke dalam air sehingga mengganggu kehidupan biota air disebut...",
-      "opsi": [
-        "Pencemaran air",
-        "Pencemaran udara",
-        "Pencemaran tanah",
-        "Pencemaran suara",
-        "Pencemaran radiasi"
+        "Perubahan kimia, karena menghasilkan zat baru yang tidak dapat kembali",
+        "Perubahan wujud, karena kertas berubah dari padat menjadi abu",
+        "Perubahan sementara, karena abu bisa diubah lagi menjadi kertas",
+        "Perubahan fisika, karena kertas masih bisa digunakan",
+        "Perubahan fisika, karena hanya berubah bentuk"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Contoh ekosistem alami di bawah ini adalah...",
-      "opsi": [
-        "Taiga",
-        "Kebun",
-        "Sawah",
-        "Akuarium",
-        "Kolam ikan"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Ekosistem yang ditandai dengan daerah yang tandus dan tertutup oleh padang pasir yang luas merupakan ekosistem....",
-      "opsi": [
-        "Tundra",
-        "Gurun",
-        "Sabana",
-        "Hutan gugur",
-        "Padang rumput"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Ekosistem buatan yang bertujuan untuk konservasi dan rekreasi adalah...",
-      "opsi": [
-        "Sawah",
-        "Kolam",
-        "Ladang",
-        "Tambak",
-        "Kebun Raya"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Wujud zat yang memiliki volume tetap tetapi bentuk berubah sesuai wadahnya adalah...",
-      "opsi": [
-        "Padat",
-        "Cair",
-        "Gas",
-        "Plasma",
-        "Kristal"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Peristiwa kabut yang muncul di pagi hari di kebun terjadi karena uap air......",
-      "opsi": [
-        "Mencair",
-        "Menguap",
-        "Membeku",
-        "Menyublim",
-        "Mengembun"
-      ],
-      "jawaban": "E"
-    },
-    {
-      "pertanyaan": "Es yang dipanaskan berubah menjadi air. Peristiwa ini disebut...",
-      "opsi": [
-        "Mencair",
-        "Menguap",
-        "Membeku",
-        "Menyublim",
-        "Mengembun"
-      ],
-      "jawaban": "A"
-    },
-    {
-      "pertanyaan": "Pernyataan yang benar tentang larutan garam adalah...",
-      "opsi": [
-        "Garam dan air dapat dipisahkan dengan penyaringan",
-        "Larutan garam termasuk campuran heterogen",
-        "Garam adalah zat terlarut, air adalah pelarut",
-        "Komposisi larutan garam tidak merata",
-        "Garam tidak dapat menguap"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perubahan yang tidak menghasilkan zat baru disebut perubahan...",
-      "opsi": [
-        "Kimia",
-        "Fisika",
-        "Biologi",
-        "Nuklir",
-        "Eksoterm"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Peristiwa pemotongan kayu untuk menghasilkan sebuah kursi ataupun meja termasuk perubahan...",
+      "pertanyaan": "Peristiwa pemotongan kayu untuk menghasilkan sebuah kursi ataupun meja termasuk perubahan....",
       "opsi": [
         "Fisika, karena zatnya tetap",
         "Kimia, karena terbentuk zat baru",
@@ -276,51 +78,7 @@
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Berikut ini yang termasuk perubahan kimia adalah...",
-      "opsi": [
-        "Air membeku menjadi es",
-        "Gula dilarutkan dalam air",
-        "Kertas digunting",
-        "Besi berkarat",
-        "Lilin meleleh"
-      ],
-      "jawaban": "D"
-    },
-    {
-      "pertanyaan": "Ciri perubahan kimia adalah...",
-      "opsi": [
-        "Dapat kembali ke bentuk semula dengan mudah",
-        "Menghasilkan zat baru dengan sifat berbeda",
-        "Hanya terjadi perubahan wujud",
-        "Tidak menghasilkan zat baru",
-        "Tidak memerlukan energi"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Peristiwa berikut yang merupakan perubahan fisika adalah...",
-      "opsi": [
-        "Fotosintesis pada tanaman",
-        "Beras menjadi nasi",
-        "Air menguap",
-        "Besi terbakar",
-        "Susu basi"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Handphone yang dicas terasa hangat. Perubahan energi listrik jadi kalor ini termasuk...",
-      "opsi": [
-        "Perubahan kimia",
-        "Perubahan fisika",
-        "Perubahan biologi",
-        "Perubahan nuklir",
-        "Bukan perubahan"
-      ],
-      "jawaban": "B"
-    },
-    {
-      "pertanyaan": "Zat tunggal yang tidak dapat diuraikan lagi menjadi zat yang lebih sederhana dengan reaksi kimia biasa disebut...",
+      "pertanyaan": "Zat tunggal yang tidak dapat diuraikan lagi menjadi zat yang lebih sederhana dengan reaksi kimia biasa disebut....",
       "opsi": [
         "Campuran",
         "Senyawa",
@@ -331,18 +89,18 @@
       "jawaban": "D"
     },
     {
-      "pertanyaan": "Perbedaan unsur logam dan nonlogam adalah...",
+      "pertanyaan": "Perhatikan Lambang unsur di bawah ini!<br><br><img src='soal/img/X/pipas/Picture3.jpg' width='150'><br><br>Pada zaman Alkimia, lambang unsur di atar menyatakan nama unsur....",
       "opsi": [
-        "Logam penghantar listrik yang baik, nonlogam penghantar yang buruk",
-        "Logam penghantar listrik yang buruk, nonlogam penghantar yang baik",
-        "Logam tidak dapat ditempa, nonlogam dapat ditempa",
-        "Logam berwujud gas, nonlogam padat",
-        "Logam selalu berwarna"
+        "Tembaga",
+        "Belerang",
+        "Merkuri",
+        "Emas",
+        "Perak"
       ],
-      "jawaban": "A"
+      "jawaban": "D"
     },
     {
-      "pertanyaan": "Lambang unsur Besi adalah...",
+      "pertanyaan": "Lambang unsur Besi adalah....",
       "opsi": [
         "Be",
         "Bi",
@@ -353,54 +111,241 @@
       "jawaban": "E"
     },
     {
-      "pertanyaan": "Kelompok unsur berikut yang termasuk unsur logam adalah...",
+      "pertanyaan": "Perhatikan data hasil pengukuran seorang siswa saat praktikum berikut!<br><ol><li>Panjang meja = 1,2 m</li><li>Waktu tempuh mobil = 10 sekon</li><li>Luas lapangan = 400 m²</li><li>Suhu air = 80°C</li><li>Kecepatan lari = 5 m/s</li><li>Massa batu = 2 kg</li></ol>Siswa tersebut diminta mengelompokkan hasil pengukuran yang termasuk besaran pokok. Kelompok besaran pokok yang tepat ditunjukkan oleh nomor....",
       "opsi": [
-        "Oksigen, Nitrogen, Karbon",
-        "Klor, Belerang, Fosfor",
-        "Emas, Tembaga, Besi",
-        "Neon, Argon, Helium",
-        "Brom, Iodin, Astatin"
-      ],
-      "jawaban": "C"
-    },
-    {
-      "pertanyaan": "Perhatikan Lambang unsur di bawah ini!<br><br><img src='soal/img/X/pipas/Picture4.png' width='100'><br><br>Pada zaman Alkimia, lambang unsur di atas menyatakan nama unsur....",
-      "opsi": [
-        "Emas",
-        "Perak",
-        "Tembaga",
-        "Besi",
-        "Timah"
+        "1, 2 dan 6",
+        "1, 3, dan 5",
+        "3, 5, dan 6",
+        "2, 4, dan 5",
+        "1, 3, dan 6"
       ],
       "jawaban": "A"
     },
     {
-      "pertanyaan": "Perbedaan utama senyawa dengan campuran adalah...",
+      "pertanyaan": "Seorang siswa SMK mengukur arus yang mengalir pada rangkaian listrik menggunakan amperemeter dan hasilnya 2 Ampere. Besaran pokok yang diukur siswa tersebut adalah....",
       "opsi": [
-        "Senyawa dapat dipisahkan secara fisika, campuran tidak",
-        "Senyawa memiliki komposisi tetap, campuran tidak tetap",
-        "Senyawa tidak memiliki sifat baru, campuran memiliki",
-        "Senyawa dan campuran sama",
-        "Campuran selalu homogen"
+        "Waktu",
+        "Panjang",
+        "Jumlah zat",
+        "Kuat arus listrik",
+        "Intensitas cahaya"
+      ],
+      "jawaban": "D"
+    },
+    {
+      "pertanyaan": "Sebuah sekolah akan mengadakan lomba desain ruang baca. Panitia ingin memastikan ruang baca tersebut memiliki pencahayaan yang cukup dan tidak membuat mata cepat lelah, sehingga mereka harus mengukur seberapa terang cahaya lampu di setiap sudut ruangan.Untuk mendapatkan data yang akurat tentang terang-redupnya cahaya lampu tersebut, alat ukur yang paling tepat digunakan panitia adalah....",
+      "opsi": [
+        "Amperemeter, karena dapat mengukur kuat arus listrik yang mengalir pada lampu",
+        "Jangka sorong, karena dapat mengukur diameter lampu dengan teliti",
+        "Termometer, karena dapat mengukur panas yang dihasilkan oleh lampu",
+        "Stopwatch, karena dapat mengukur lama waktu lampu menyala",
+        "Luxmeter, karena dapat mengukur besaran pokok intensitas cahaya dalam satuan lux"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Besaran turunan adalah besaran yang...",
+      "opsi": [
+        "Ditetapkan langsung dan tidak bergantung besaran lain",
+        "Diturunkan dari besaran pokok",
+        "Tidak memiliki satuan",
+        "Hanya ada 7 macam",
+        "Tidak dapat diukur"
       ],
       "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Hasta adalah satuan tak baku yang diukur dari....",
+      "opsi": [
+        "Ujung jari telunjuk sampai ujung jari kelingking saat tangan direntangkan",
+        "Ujung ibu jari sampai ujung jari telunjuk",
+        "Ujung siku sampai ujung jari tengah",
+        "Telapak kaki sampai ujung jari kaki",
+        "Ujung kepala sampai ujung kaki"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Gaya diturunkan dari massa x percepatan, dimana percepatan = panjang / waktu².Dimensi gaya adalah....",
+      "opsi": [
+        "[M][L][T]⁻²",
+        "[M][L][T]⁻¹",
+        "[M][L]²[T]⁻²",
+        "[M][T]⁻²",
+        "[L][T]⁻²"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Dalam fisika, seseorang dikatakan melakukan usaha jika....",
+      "opsi": [
+        "Berolahraga hingga berkeringat",
+        "Mengeluarkan tenaga yang besar",
+        "Merasa lelah setelah melakukan kegiatan",
+        "Berdiri lama sambil memegang benda berat",
+        "Memberikan gaya pada benda hingga benda tersebut berpindah"
+      ],
+      "jawaban": "E"
+    },
+    {
+      "pertanyaan": "Sigit Purnomo mendorong tembok sekolah dengan sekuat tenaga, tetapi tembok tidak bergerak sama sekali. Menurut konsep fisika, Andi...",
+      "opsi": [
+        "Melakukan usaha yang sangat besar karena tenaganya habis",
+        "Tidak melakukan usaha karena tidak ada perpindahan",
+        "Melakukan usaha karena tembok menjadi panas",
+        "Melakukan usaha karena Andi merasa lelah",
+        "Melakukan usaha karena ada gaya"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Seorang pekerja mendorong sebuah peti dengan gaya 50 N, hingga berpindah sejauh 4 m. Besar usaha yang dilakukannya adalah....",
+      "opsi": [
+        "200 J",
+        "54 J",
+        "45 J",
+        "12, 5 J",
+        "2,54 J"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Sebuah daun yang berada di atas pohon memiliki energi karena posisinya yang tinggi. Energi tersebut disebut...",
+      "opsi": [
+        "Energi potensial",
+        "Energi kinetik",
+        "Energi listrik",
+        "Energi bunyi",
+        "Energi kalor"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Perhatikan perubahan energi berikut:<br>Makanan yang kita makan -> Energi untuk beraktivitas<br>Perubahan energi yang terjadi adalah...",
+      "opsi": [
+        "Energi kimia menjadi energi gerak",
+        "Energi gerak menjadi energi kimia",
+        "Energi kalor menjadi energi listrik",
+        "Energi listrik menjadi energi cahaya",
+        "Energi potensial menjadi energi kinetik"
+      ],
+      "jawaban": "A"
+    },
+    {
+      "pertanyaan": "Lampu yang menyala mengubah energi listrik menjadi energi...",
+      "opsi": [
+        "Gerak",
+        "Cahaya",
+        "Kimia",
+        "Bunyi",
+        "Potensial"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Saat kita menggosok kedua telapak tangan, tangan menjadi hangat. Ini membuktikan bahwa energi gerak dapat berubah menjadi energi...",
+      "opsi": [
+        "Listrik",
+        "Cahaya",
+        "Kalor",
+        "Bunyi",
+        "Kimia"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Baterai pada remote TV menyimpan energi dalam bentuk...",
+      "opsi": [
+        "Energi gerak",
+        "Energi kalor",
+        "Energi kimia",
+        "Energi bunyi",
+        "Energi potensial"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Energi mekanik adalah perhitungan dari...",
+      "opsi": [
+        "Energi kalor + energi listrik",
+        "Energi kimia + energi bunyi",
+        "Energi kinetik + energi potensial",
+        "Energi potensial - energi kinetik",
+        "Energi kinetik - energi potensial"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Galaksi tempat tata surya kita berada disebut...",
+      "opsi": [
+        "Andromeda",
+        "Bima Sakti",
+        "Triangulum",
+        "Magellan",
+        "Sombrero"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Matahari termasuk benda langit jenis...",
+      "opsi": [
+        "Planet",
+        "Bintang",
+        "Komet",
+        "Asteroid",
+        "Satelit"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Urutan planet dari yang paling dekat dengan Matahari adalah...",
+      "opsi": [
+        "Venus - Merkurius - Bumi - Mars - Jupiter - Saturnus - Uranus - Neptunus",
+        "Merkurius - Venus - Bumi - Mars - Jupiter - Saturnus - Uranus - Neptunus",
+        "Bumi - Merkurius - Venus - Mars - Jupiter - Saturnus - Uranus - Neptunus",
+        "Merkurius - Bumi - Venus - Mars - Jupiter - Saturnus - Uranus - Neptunus",
+        "Neptunus - Uranus - Saturnus - Jupiter - Mars - Bumi - Venus – Merkurius"
+      ],
+      "jawaban": "B"
+    },
+    {
+      "pertanyaan": "Benda langit yang mengelilingi Matahari, memiliki ekor yang terang saat mendekati Matahari, dan terbuat dari es dan debu adalah...",
+      "opsi": [
+        "Asteroid",
+        "Meteor",
+        "Komet",
+        "Satelit",
+        "Planet"
+      ],
+      "jawaban": "C"
+    },
+    {
+      "pertanyaan": "Teori yang menyatakan bahwa jagat raya berasal dari ledakan dahsyat dari satu titik yang sangat padat dan panas adalah...",
+      "opsi": [
+        "Teori Keadaan Tetap",
+        "Teori Pasang Surut",
+        "Teori Oscillating",
+        "Teori Big Bang",
+        "Teori Kabut"
+      ],
+      "jawaban": "D"
     }
   ],
   "essay": [
     {
-      "pertanyaan": "Di sebuah kolam, terdapat air, ikan nila, enceng gondok, bakteri, lumpur, dan diterangi sinar matahari.<br><br>Dari pernyataan tersebut, tentukan:<br><br>a) Sebutkan yang termasuk produsen, konsumen, dan pengurai!<br>b) Sebutkan faktor abiotiknya!"
+      "pertanyaan": "Buatlah rantai makanan perumput!"
     },
     {
-      "pertanyaan": "Di lingkungan sekolah terjadi pencemaran udara akibat asap kendaraan dan pembakaran sampah. Jelaskan 2 upaya yang dapat dilakukan siswa SMK untuk mengurangi pencemaran tersebut agar lingkungan tetap seimbang!"
+      "pertanyaan": "Berikan contoh benda yang mengalami perubahan energi yang terjadi di lingkungan SMK Itikurih Hibarna!"
     },
     {
-      "pertanyaan": "Jelaskan simbiosis mutualisme dan berikan contohnya dalam kehidupan sehari-hari!"
+      "pertanyaan": "Hitunglah pengukuran yang diukur oleh mikrometer sekrup ini!<br><br><img src='soal/img/X/pipas/Picture4.jpg' width='350'>"
     },
     {
-      "pertanyaan": "Berikan masing-masing dua contoh perubahan fisika dan perubahan kimia dalam kehidupan sehari-hari!"
+      "pertanyaan": "Sebuah mesin bermassa 25 kg diletakkan di atas platform setinggi 12 m dari tanah. Berapakah energi potensial gravitasi mesin tersebut terhadap tanah jika diketahui bera gravitasi sebesar 9,8 m/s2?"
     },
     {
-      "pertanyaan": "Setarakan reaksi kimia berikut:<br><br>$AgNO_{3(aq)} + CaCl_{2(aq)} \\rightarrow AgCl_{(s)} + Ca(NO_{3})_{2(aq)}$"
+      "pertanyaan": "Jelaskan mengapa matahari tergolong sebagai bintang?"
     }
   ]
 }
